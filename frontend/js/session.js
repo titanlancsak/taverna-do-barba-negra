@@ -81,7 +81,13 @@ function buildNav() {
     ['メールアドレス抽出', `${prefix}extract-emails.html`],
     ['パスフレーズ・ジェネレーター', `${prefix}passphrase-generator.html`],
     ['ランダム文字列ジェネレーター', `${prefix}random-string.html`],
-    ['シークレットキー・ジェネレーター', `${prefix}secret-key.html`]
+    ['シークレットキー・ジェネレーター', `${prefix}secret-key.html`],
+    ['単位変換', `${prefix}unit-converter.html`],
+    ['アスペクト比計算機', `${prefix}aspect-ratio.html`],
+    ['複利計算機', `${prefix}compound-interest.html`],
+    ['パーセント計算機', `${prefix}percentage-calculator.html`],
+    ['日付の差', `${prefix}date-diff.html`],
+    ['ローマ数字変換', `${prefix}roman-numeral.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado

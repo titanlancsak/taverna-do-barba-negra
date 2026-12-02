@@ -2911,3 +2911,18 @@ main.tool-page input[type="range"] {
 @media (max-width: 620px) {
   .io-grid { grid-template-columns: 1fr; }
 }
+
+/* ----- Calculadora de porcentagem ----- */
+.pc-calc { margin-bottom: 18px; }
+.pc-line { display: flex; align-items: center; gap: 10px; }
+.pc-line input { flex: 1; min-width: 0; }
+.pc-eq { color: var(--text-faint); font-weight: 700; }
+.pc-res {
+  min-width: 88px;
+  text-align: right;
+  font-family: var(--font-mono, monospace);
+  font-weight: 800;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.pc-suffix { color: var(--text-dim); font-weight: 700; margin-left: 2px; }

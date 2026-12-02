@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>パーセント計算機 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="📊">パーセント計算機</h2>
+    <p>よく使う3つのパーセント計算を一度に。</p>
+
+    <div id="pc-root">
+      <div class="pc-calc">
+        <label>AのB%</label>
+        <div class="pc-line">
+          <input type="number" id="pc-a1" placeholder="A" value="200">
+          <input type="number" id="pc-b1" placeholder="B" value="15">
+          <span class="pc-eq">=</span>
+          <span class="pc-res" id="pc-r1">—</span>
+        </div>
+      </div>
+
+      <div class="pc-calc">
+        <label>AはBの何%</label>
+        <div class="pc-line">
+          <input type="number" id="pc-a2" placeholder="A" value="30">
+          <input type="number" id="pc-b2" placeholder="B" value="200">
+          <span class="pc-eq">=</span>
+          <span class="pc-res" id="pc-r2">—</span><span class="pc-suffix">%</span>
+        </div>
+      </div>
+
+      <div class="pc-calc">
+        <label>AからBへの変化率</label>
+        <div class="pc-line">
+          <input type="number" id="pc-a3" placeholder="A" value="100">
+          <input type="number" id="pc-b3" placeholder="B" value="150">
+          <span class="pc-eq">=</span>
+          <span class="pc-res" id="pc-r3">—</span><span class="pc-suffix">%</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/percentage-calculator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

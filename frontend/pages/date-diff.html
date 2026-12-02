@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日付の差 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="📆">日付の差</h2>
+    <p>2つの日付の間の日数を計算します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="dd-start">開始日</label>
+        <input type="date" id="dd-start">
+      </div>
+      <div class="tool-field grow">
+        <label for="dd-end">終了日</label>
+        <input type="date" id="dd-end">
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label>日数</label>
+      <div class="ct-ratio" id="dd-days">—</div>
+    </div>
+    <div class="tool-field">
+      <label>週・日</label>
+      <div class="tool-result" id="dd-weeks"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/date-diff.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

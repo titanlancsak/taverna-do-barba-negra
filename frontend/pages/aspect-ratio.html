@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>アスペクト比計算機 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🖥️">アスペクト比計算機</h2>
+    <p>幅と高さからアスペクト比を計算します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="ar-w">幅</label>
+        <input type="number" id="ar-w" value="1920" min="1">
+      </div>
+      <div class="tool-field grow">
+        <label for="ar-h">高さ</label>
+        <input type="number" id="ar-h" value="1080" min="1">
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label>比率</label>
+      <div class="ct-ratio" id="ar-ratio">—</div>
+    </div>
+    <div class="tool-field">
+      <label>小数</label>
+      <div class="tool-result" id="ar-dec"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/aspect-ratio.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
