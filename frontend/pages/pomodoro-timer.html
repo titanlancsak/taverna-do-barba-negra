@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ポモドーロタイマー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🍅">ポモドーロタイマー</h2>
+    <p>25分の集中と5分の休憩を繰り返します。</p>
+
+    <div style="text-align:center; margin-bottom:4px; font-weight:800" id="po-phase">集中</div>
+    <div class="timer" id="po-display">25:00</div>
+
+    <div class="tool-actions">
+      <button type="button" id="po-start">スタート</button>
+      <button type="button" id="po-reset" class="btn-ghost">リセット</button>
+    </div>
+
+    <div class="kv-list">
+      <div class="kv-row"><span class="kv-label">サイクル</span><span class="kv-val" id="po-cycles">0</span></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/pomodoro-timer.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WiFi QRコード - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="📲">WiFi QRコード</h2>
+    <p>Wi-Fiの接続情報からQRコードを生成します。</p>
+
+    <div class="tool-field">
+      <label for="wq-ssid">SSID</label>
+      <input type="text" id="wq-ssid" spellcheck="false" placeholder="MyNetwork">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="wq-pass">パスワード</label>
+        <input type="text" id="wq-pass" spellcheck="false" autocomplete="off">
+      </div>
+      <div class="tool-field">
+        <label for="wq-auth">認証方式</label>
+        <select id="wq-auth">
+          <option value="WPA">WPA/WPA2</option>
+          <option value="WEP">WEP</option>
+          <option value="nopass">None</option>
+        </select>
+      </div>
+    </div>
+    <div class="tool-field">
+      <label>オプション</label>
+      <label class="flag-chip"><input type="checkbox" id="wq-hidden"> 非表示</label>
+    </div>
+
+    <div class="img-preview"><img id="wq-image" alt="QR" style="display:none"></div>
+    <a id="wq-download" download="wifi-qr.png"><button type="button" class="btn-ghost">ダウンロード</button></a>
+    <p class="tool-status" id="wq-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/vendor/qrcode.js"></script>
+  <script src="../js/wifi-qr.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>タイマー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🔔">タイマー</h2>
+    <p>指定した時間のカウントダウンタイマーです。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="ct-min">分</label>
+        <input type="number" id="ct-min" value="5" min="0">
+      </div>
+      <div class="tool-field grow">
+        <label for="ct-sec">秒</label>
+        <input type="number" id="ct-sec" value="0" min="0" max="59">
+      </div>
+    </div>
+
+    <div class="timer" id="ct-display">05:00</div>
+
+    <div class="tool-actions">
+      <button type="button" id="ct-start">スタート</button>
+      <button type="button" id="ct-reset" class="btn-ghost">リセット</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/countdown-timer.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

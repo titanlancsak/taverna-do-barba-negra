@@ -169,7 +169,12 @@ function buildNav() {
     ['電気代計算機', `${prefix}electricity-cost-calculator.html`],
     ['DPI計算機', `${prefix}dpi-calculator.html`],
     ['解像度スケーラー', `${prefix}resolution-scaler.html`],
-    ['タイムゾーン変換', `${prefix}timezone-converter.html`]
+    ['タイムゾーン変換', `${prefix}timezone-converter.html`],
+    ['ストップウォッチ', `${prefix}stopwatch.html`],
+    ['タイマー', `${prefix}countdown-timer.html`],
+    ['ポモドーロタイマー', `${prefix}pomodoro-timer.html`],
+    ['WiFi QRコード', `${prefix}wifi-qr.html`],
+    ['バーコード生成', `${prefix}barcode-generator.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado
