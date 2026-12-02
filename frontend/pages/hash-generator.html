@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ハッシュジェネレーター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main>
+    <h2>ハッシュジェネレーター</h2>
+    <p>テキストのSHAハッシュをブラウザ内で計算します。</p>
+
+    <label for="hash-input">入力</label>
+    <textarea id="hash-input" rows="6" placeholder="テキストを入力…" spellcheck="false"></textarea>
+
+    <label for="hash-algo">アルゴリズム</label>
+    <select id="hash-algo">
+      <option value="SHA-256" selected>SHA-256</option>
+      <option value="SHA-1">SHA-1</option>
+      <option value="SHA-384">SHA-384</option>
+      <option value="SHA-512">SHA-512</option>
+    </select>
+
+    <div class="tool-actions">
+      <button type="button" id="hash-compute">計算</button>
+    </div>
+
+    <label for="hash-output">結果</label>
+    <textarea id="hash-output" rows="3" readonly spellcheck="false"></textarea>
+    <button type="button" id="hash-copy">コピー</button>
+    <p id="status-message"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/hash-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

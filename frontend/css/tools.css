@@ -2550,3 +2550,34 @@ textarea:focus,
   flex: 1;
   font-family: var(--font-mono, monospace);
 }
+
+/* ----- Diff checker ----- */
+.diff-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.diff-inputs textarea { width: 100%; font-family: var(--font-mono, monospace); }
+#diff-output {
+  margin-top: 14px;
+  padding: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-family: var(--font-mono, monospace);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-x: auto;
+}
+#diff-output .diff-add,
+#diff-output .diff-del,
+#diff-output .diff-same { display: block; }
+#diff-output .diff-add { background: rgba(52, 211, 153, 0.14); color: #86efac; }
+#diff-output .diff-del { background: rgba(229, 86, 91, 0.16); color: #fca5a5; }
+#diff-output .diff-same { color: var(--text-dim); }
+
+@media (max-width: 640px) {
+  .diff-inputs { grid-template-columns: 1fr; }
+}

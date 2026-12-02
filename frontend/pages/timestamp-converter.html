@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>タイムスタンプ変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main>
+    <h2>タイムスタンプ変換</h2>
+    <p>Unix時間と日付を相互変換します。</p>
+
+    <label for="ts-unix">Unixタイムスタンプ（秒）</label>
+    <input type="number" id="ts-unix" placeholder="1700000000">
+    <div class="tool-actions">
+      <button type="button" id="ts-to-date">日付に変換</button>
+      <button type="button" id="ts-now">現在時刻を使う</button>
+    </div>
+    <input type="text" id="ts-date-out" readonly>
+
+    <label for="ts-date">日付</label>
+    <input type="datetime-local" id="ts-date">
+    <div class="tool-actions">
+      <button type="button" id="ts-to-unix">Unixに変換</button>
+    </div>
+    <input type="text" id="ts-unix-out" readonly>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/timestamp-converter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

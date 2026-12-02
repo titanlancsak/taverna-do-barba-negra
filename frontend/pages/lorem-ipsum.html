@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lorem Ipsum ジェネレーター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main>
+    <h2>Lorem Ipsum ジェネレーター</h2>
+    <p>ダミーテキストを生成します。</p>
+
+    <form id="lorem-form">
+      <label for="lorem-count">段落数</label>
+      <input type="number" id="lorem-count" min="1" max="50" value="3">
+      <button type="submit">生成</button>
+    </form>
+
+    <textarea id="lorem-output" rows="10" readonly></textarea>
+    <button type="button" id="lorem-copy">コピー</button>
+    <p id="status-message"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/lorem-ipsum.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

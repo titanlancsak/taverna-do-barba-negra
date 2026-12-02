@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>差分チェッカー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main>
+    <h2>差分チェッカー</h2>
+    <p>2つのテキストを比較して違いを表示します。</p>
+
+    <div class="diff-inputs">
+      <div>
+        <label for="diff-a">元のテキスト</label>
+        <textarea id="diff-a" rows="8" spellcheck="false"></textarea>
+      </div>
+      <div>
+        <label for="diff-b">変更後</label>
+        <textarea id="diff-b" rows="8" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="diff-run">比較</button>
+      <button type="button" id="diff-clear">クリア</button>
+    </div>
+
+    <p id="diff-status"></p>
+    <pre id="diff-output" aria-live="polite"></pre>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/diff-checker.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

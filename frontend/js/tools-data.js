@@ -15,10 +15,11 @@ if (!window.TAVERNA_TOOLS_META) {
     network: { label: 'ネットワーク',   color: '#6c8cff' }, // azul
     dev:     { label: '開発・Linux',    color: '#b8f34a' }, // lima
     learn:   { label: '学習',           color: '#c9b24a' }, // olive
-    utility: { label: 'ユーティリティ', color: '#b8a7ff' }, // lavanda
-    text:    { label: 'テキスト',       color: '#4fd1c5' }, // teal
-    design:  { label: 'デザイン',       color: '#ff8fc7' }, // rosa
-    sns:     { label: 'コミュニティ',   color: '#ff7a6e' }, // coral
+    utility:  { label: 'ユーティリティ', color: '#b8a7ff' }, // lavanda
+    security: { label: 'セキュリティ',   color: '#34d399' }, // esmeralda
+    text:     { label: 'テキスト',       color: '#4fd1c5' }, // teal
+    design:   { label: 'デザイン',       color: '#ff8fc7' }, // rosa
+    sns:      { label: 'コミュニティ',   color: '#ff7a6e' }, // coral
   };
 
   // Metadados por nome de arquivo (sem .html). cat precisa existir em CATEGORIES.
@@ -34,11 +35,17 @@ if (!window.TAVERNA_TOOLS_META) {
     'linux-distros':     { cat: 'learn',   icon: '🐧', desc: 'Linuxディストロ一覧' },
     'linux-lab':         { cat: 'dev',     icon: '💻', desc: 'ブラウザでLinux' },
     'scripts':           { cat: 'dev',     icon: '📜', desc: '便利なスクリプト集' },
-    'password-generator':{ cat: 'utility', icon: '🔑', desc: '安全なパスワードを生成' },
+    'password-generator':{ cat: 'security',icon: '🔑', desc: '安全なパスワードを生成' },
     'json-formatter':    { cat: 'dev',     icon: '🧩', desc: 'JSONを整形・検証' },
     'base64':            { cat: 'dev',     icon: '🔤', desc: 'Base64に変換' },
     'char-counter':      { cat: 'text',    icon: '📝', desc: '文字数・単語数を数える' },
     'color-picker':      { cat: 'design',  icon: '🎨', desc: 'HEX・RGB・HSLを取得' },
+    'uuid-generator':    { cat: 'dev',     icon: '🆔', desc: 'UUIDを生成' },
+    'timestamp-converter':{ cat: 'dev',    icon: '⏱️', desc: 'Unix時間を変換' },
+    'hash-generator':    { cat: 'security',icon: '🔒', desc: 'SHAハッシュを生成' },
+    'case-converter':    { cat: 'text',    icon: '🔡', desc: '大文字・小文字を変換' },
+    'lorem-ipsum':       { cat: 'text',    icon: '📄', desc: 'ダミーテキストを生成' },
+    'diff-checker':      { cat: 'dev',     icon: '🔀', desc: '2つのテキストを比較' },
     'friends':           { cat: 'sns',     icon: '💬', desc: 'フレンドとチャット' },
     'events':            { cat: 'sns',     icon: '📅', desc: 'イベントを見る' },
     'campus':            { cat: 'sns',     icon: '🏫', desc: 'バーチャルキャンパス' },

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大文字・小文字変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main>
+    <h2>大文字・小文字変換</h2>
+    <p>テキストの大文字・小文字を変換します。</p>
+
+    <label for="case-input">入力</label>
+    <textarea id="case-input" rows="6"></textarea>
+
+    <div class="tool-actions">
+      <button type="button" data-case="upper">大文字</button>
+      <button type="button" data-case="lower">小文字</button>
+      <button type="button" data-case="title">各単語を大文字</button>
+      <button type="button" id="case-clear">クリア</button>
+    </div>
+
+    <label for="case-output">結果</label>
+    <textarea id="case-output" rows="6" readonly></textarea>
+    <button type="button" id="case-copy">コピー</button>
+    <p id="status-message"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/case-converter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

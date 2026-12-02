@@ -9,7 +9,7 @@
   const root = document.getElementById('tool-dashboard');
   if (!root || typeof window.tavernaGetCatalog !== 'function') return;
 
-  const CAT_ORDER = ['media', 'network', 'dev', 'learn', 'utility', 'text', 'design', 'sns'];
+  const CAT_ORDER = ['media', 'network', 'dev', 'learn', 'utility', 'security', 'text', 'design', 'sns'];
 
   function catalog() { return window.tavernaGetCatalog(); }
   function byBase(base) { return catalog().find((t) => t.base === base); }

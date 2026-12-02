@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UUIDジェネレーター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main>
+    <h2>UUIDジェネレーター</h2>
+    <p>UUID (v4) をブラウザ内で生成します。</p>
+
+    <form id="uuid-form">
+      <label for="uuid-count">個数</label>
+      <input type="number" id="uuid-count" min="1" max="100" value="5">
+      <button type="submit">生成</button>
+    </form>
+
+    <textarea id="uuid-output" rows="8" readonly spellcheck="false"></textarea>
+    <button type="button" id="uuid-copy">コピー</button>
+    <p id="status-message"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/uuid-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

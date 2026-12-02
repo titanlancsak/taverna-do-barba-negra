@@ -54,7 +54,13 @@ function buildNav() {
     ['JSONフォーマッター', `${prefix}json-formatter.html`],
     ['Base64エンコーダー', `${prefix}base64.html`],
     ['文字数カウンター', `${prefix}char-counter.html`],
-    ['カラーピッカー', `${prefix}color-picker.html`]
+    ['カラーピッカー', `${prefix}color-picker.html`],
+    ['UUIDジェネレーター', `${prefix}uuid-generator.html`],
+    ['タイムスタンプ変換', `${prefix}timestamp-converter.html`],
+    ['ハッシュジェネレーター', `${prefix}hash-generator.html`],
+    ['大文字・小文字変換', `${prefix}case-converter.html`],
+    ['Lorem Ipsum ジェネレーター', `${prefix}lorem-ipsum.html`],
+    ['差分チェッカー', `${prefix}diff-checker.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado
@@ -275,7 +281,7 @@ function groupToolsPanel() {
   const panel = document.querySelector('.nav-right .nav-panel');
   if (!panel) return;
 
-  const order = ['media', 'network', 'dev', 'learn', 'utility', 'text', 'design'];
+  const order = ['media', 'network', 'dev', 'learn', 'utility', 'security', 'text', 'design'];
   const byCat = {};
   NAV.tools.forEach(([label, href]) => {
     const b = window.tavernaBasename ? window.tavernaBasename(href) : href;
