@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ファイル→Base64 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="📤">ファイル→Base64</h2>
+    <p>ファイルをBase64に変換します。</p>
+
+    <div class="tool-field">
+      <label for="fb-file">ファイル</label>
+      <input type="file" id="fb-file">
+    </div>
+
+    <div class="tool-field">
+      <label for="fb-output">結果</label>
+      <textarea id="fb-output" rows="7" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="fb-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="fb-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/file-to-base64.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

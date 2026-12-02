@@ -19,6 +19,7 @@ if (!window.TAVERNA_TOOLS_META) {
     security: { label: 'セキュリティ',   color: '#34d399' }, // esmeralda
     text:     { label: 'テキスト',       color: '#4fd1c5' }, // teal
     data:     { label: 'データ',         color: '#38bdf8' }, // sky
+    files:    { label: 'ファイル',       color: '#a855f7' }, // violeta
     design:   { label: 'デザイン',       color: '#ff8fc7' }, // rosa
     sns:      { label: 'コミュニティ',   color: '#ff7a6e' }, // coral
   };
@@ -91,6 +92,11 @@ if (!window.TAVERNA_TOOLS_META) {
     'csv-to-markdown':   { cat: 'data',    icon: '📋', desc: 'CSVをMarkdown表に変換' },
     'json-to-yaml':      { cat: 'data',    icon: '🧬', desc: 'JSONをYAMLに変換' },
     'sql-insert':        { cat: 'data',    icon: '🛢️', desc: 'CSVをSQLに変換' },
+    'file-type-detector':{ cat: 'files',   icon: '🔬', desc: 'ファイルの形式を判定' },
+    'file-hash':         { cat: 'files',   icon: '🔏', desc: 'ファイルのハッシュを計算' },
+    'file-to-base64':    { cat: 'files',   icon: '📤', desc: 'ファイルをBase64に変換' },
+    'base64-to-file':    { cat: 'files',   icon: '📦', desc: 'Base64をファイルに変換' },
+    'text-to-file':      { cat: 'files',   icon: '💾', desc: 'テキストをファイルで保存' },
     'friends':           { cat: 'sns',     icon: '💬', desc: 'フレンドとチャット' },
     'events':            { cat: 'sns',     icon: '📅', desc: 'イベントを見る' },
     'campus':            { cat: 'sns',     icon: '🏫', desc: 'バーチャルキャンパス' },

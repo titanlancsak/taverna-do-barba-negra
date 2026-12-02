@@ -104,7 +104,12 @@ function buildNav() {
     ['消費税計算機', `${prefix}vat-calculator.html`],
     ['チップ計算機', `${prefix}tip-calculator.html`],
     ['損益分岐点計算機', `${prefix}break-even.html`],
-    ['ローン返済計算機', `${prefix}loan-payment.html`]
+    ['ローン返済計算機', `${prefix}loan-payment.html`],
+    ['ファイル形式判定', `${prefix}file-type-detector.html`],
+    ['ファイルハッシュ', `${prefix}file-hash.html`],
+    ['ファイル→Base64', `${prefix}file-to-base64.html`],
+    ['Base64→ファイル', `${prefix}base64-to-file.html`],
+    ['テキスト→ファイル', `${prefix}text-to-file.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado
@@ -325,7 +330,7 @@ function groupToolsPanel() {
   const panel = document.querySelector('.nav-right .nav-panel');
   if (!panel) return;
 
-  const order = ['media', 'network', 'dev', 'learn', 'utility', 'security', 'text', 'data', 'design'];
+  const order = ['media', 'network', 'dev', 'learn', 'utility', 'security', 'text', 'data', 'files', 'design'];
   const byCat = {};
   NAV.tools.forEach(([label, href]) => {
     const b = window.tavernaBasename ? window.tavernaBasename(href) : href;

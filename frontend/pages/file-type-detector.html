@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ファイル形式判定 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🔬">ファイル形式判定</h2>
+    <p>マジックナンバーでファイル形式を判定します。</p>
+
+    <div class="tool-field">
+      <label for="ft-file">ファイル</label>
+      <input type="file" id="ft-file">
+    </div>
+
+    <div class="kv-list">
+      <div class="kv-row"><span class="kv-label">判定結果</span><span class="kv-val" id="ft-type">—</span></div>
+      <div class="kv-row"><span class="kv-label">先頭バイト</span><span class="kv-val" id="ft-bytes">—</span></div>
+      <div class="kv-row"><span class="kv-label">MIMEタイプ</span><span class="kv-val" id="ft-mime">—</span></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/file-type-detector.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
