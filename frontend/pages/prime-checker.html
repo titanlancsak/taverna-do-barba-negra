@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>素数判定 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="#️⃣">素数判定</h2>
+    <p>数が素数かを判定し、因数分解します。</p>
+
+    <div class="tool-field">
+      <label for="pr-input">値</label>
+      <input type="number" id="pr-input" value="97" min="1">
+    </div>
+
+    <div class="kv-list">
+      <div class="kv-row"><span class="kv-label">素数</span><span class="kv-val" id="pr-prime">—</span></div>
+      <div class="kv-row"><span class="kv-label">因数分解</span><span class="kv-val" id="pr-factors"></span></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/prime-checker.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

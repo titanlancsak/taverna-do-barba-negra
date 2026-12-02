@@ -157,7 +157,13 @@ function buildNav() {
     ['カウントダウン', `${prefix}countdown.html`],
     ['BMI計算機', `${prefix}bmi-calculator.html`],
     ['比の簡約', `${prefix}ratio-simplifier.html`],
-    ['期間変換', `${prefix}duration-converter.html`]
+    ['期間変換', `${prefix}duration-converter.html`],
+    ['CAGR計算機', `${prefix}cagr-calculator.html`],
+    ['インフレ計算機', `${prefix}inflation-calculator.html`],
+    ['素数判定', `${prefix}prime-checker.html`],
+    ['階乗計算機', `${prefix}factorial-calculator.html`],
+    ['比例計算機', `${prefix}proportion-calculator.html`],
+    ['ランニングペース計算機', `${prefix}running-pace-calculator.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAGR計算機 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🌱">CAGR計算機</h2>
+    <p>開始値・終了値・年数から年平均成長率を計算します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="cg-begin">開始値</label>
+        <input type="number" id="cg-begin" value="1000" step="any">
+      </div>
+      <div class="tool-field grow">
+        <label for="cg-end">終了値</label>
+        <input type="number" id="cg-end" value="2000" step="any">
+      </div>
+      <div class="tool-field">
+        <label for="cg-years">年数</label>
+        <input type="number" id="cg-years" value="5" min="1">
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label>CAGR</label>
+      <div class="ct-ratio" id="cg-cagr">—</div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/cagr-calculator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

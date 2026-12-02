@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>比例計算機 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="⚖️">比例計算機</h2>
+    <p>A : B = C : X の X を求めます。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="pp-a">A</label>
+        <input type="number" id="pp-a" value="2" step="any">
+      </div>
+      <div class="tool-field grow">
+        <label for="pp-b">B</label>
+        <input type="number" id="pp-b" value="3" step="any">
+      </div>
+      <div class="tool-field grow">
+        <label for="pp-c">C</label>
+        <input type="number" id="pp-c" value="10" step="any">
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label>X</label>
+      <div class="ct-ratio" id="pp-x">—</div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/proportion-calculator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

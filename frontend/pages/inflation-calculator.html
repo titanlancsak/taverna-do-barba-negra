@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>インフレ計算機 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="💹">インフレ計算機</h2>
+    <p>インフレ率から将来価値と購買力を計算します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="in-amount">金額</label>
+        <input type="number" id="in-amount" value="1000" step="any">
+      </div>
+      <div class="tool-field grow">
+        <label for="in-rate">年率 (%)</label>
+        <input type="number" id="in-rate" value="3" step="any">
+      </div>
+      <div class="tool-field">
+        <label for="in-years">年数</label>
+        <input type="number" id="in-years" value="10" min="0">
+      </div>
+    </div>
+
+    <div class="kv-list">
+      <div class="kv-row"><span class="kv-label">将来価値</span><span class="kv-val" id="in-future">—</span></div>
+      <div class="kv-row"><span class="kv-label">購買力</span><span class="kv-val" id="in-power">—</span></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/inflation-calculator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
