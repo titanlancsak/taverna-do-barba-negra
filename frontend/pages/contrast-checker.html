@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>コントラストチェッカー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🌗">コントラストチェッカー</h2>
+    <p>2色のWCAGコントラスト比を計算します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field">
+        <label for="ct-fg">前景色</label>
+        <input type="color" id="ct-fg" value="#f0eef8">
+      </div>
+      <div class="tool-field">
+        <label for="ct-bg">背景色</label>
+        <input type="color" id="ct-bg" value="#1b1738">
+      </div>
+    </div>
+
+    <div class="ct-preview" id="ct-preview">サンプルテキスト — Aa 123</div>
+
+    <div class="tool-field">
+      <label>コントラスト比</label>
+      <div class="ct-ratio" id="ct-ratio">0 : 1</div>
+    </div>
+
+    <div id="ct-results"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/contrast-checker.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

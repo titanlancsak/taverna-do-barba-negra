@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>パレット・ジェネレーター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🖌️">パレット・ジェネレーター</h2>
+    <p>ベースカラーから調和の取れた配色を生成します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field">
+        <label for="pal-base">ベースカラー</label>
+        <input type="color" id="pal-base" value="#f2a65c">
+      </div>
+      <div class="tool-field grow">
+        <label for="pal-scheme">配色</label>
+        <select id="pal-scheme">
+          <option value="monochrome">単色</option>
+          <option value="complementary">補色</option>
+          <option value="analogous">類似色</option>
+          <option value="triadic">三色配色</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="pal-grid" id="pal-out"></div>
+    <p class="tool-status" id="pal-status">クリックでコピー</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/palette-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

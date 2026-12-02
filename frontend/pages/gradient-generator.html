@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>グラデーション・ジェネレーター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🌈">グラデーション・ジェネレーター</h2>
+    <p>CSSのグラデーションを作ってコードをコピーします。</p>
+
+    <div class="tool-preview" id="grad-preview"></div>
+
+    <div class="tool-row">
+      <div class="tool-field">
+        <label for="grad-c1">色1</label>
+        <input type="color" id="grad-c1" value="#f2a65c">
+      </div>
+      <div class="tool-field">
+        <label for="grad-c2">色2</label>
+        <input type="color" id="grad-c2" value="#1b1738">
+      </div>
+      <div class="tool-field grow">
+        <label for="grad-type">タイプ</label>
+        <select id="grad-type">
+          <option value="linear">線形</option>
+          <option value="radial">円形</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label for="grad-angle">角度</label>
+      <div class="range-row">
+        <input type="range" id="grad-angle" min="0" max="360" value="135">
+        <span class="range-val" id="grad-angle-val">135°</span>
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label for="grad-css">結果</label>
+      <textarea id="grad-css" rows="2" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="grad-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="grad-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/gradient-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

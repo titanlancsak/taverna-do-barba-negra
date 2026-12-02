@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ボックスシャドウ・ジェネレーター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🌑">ボックスシャドウ・ジェネレーター</h2>
+    <p>box-shadow を調整してコードをコピーします。</p>
+
+    <div class="tool-preview"><div class="preview-box" id="sh-preview"></div></div>
+
+    <div class="tool-field">
+      <label for="sh-x">横位置</label>
+      <div class="range-row"><input type="range" id="sh-x" min="-50" max="50" value="0"><span class="range-val" id="sh-x-val">0px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="sh-y">縦位置</label>
+      <div class="range-row"><input type="range" id="sh-y" min="-50" max="50" value="8"><span class="range-val" id="sh-y-val">8px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="sh-blur">ぼかし</label>
+      <div class="range-row"><input type="range" id="sh-blur" min="0" max="100" value="24"><span class="range-val" id="sh-blur-val">24px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="sh-spread">広がり</label>
+      <div class="range-row"><input type="range" id="sh-spread" min="-50" max="50" value="0"><span class="range-val" id="sh-spread-val">0px</span></div>
+    </div>
+
+    <div class="tool-row">
+      <div class="tool-field">
+        <label for="sh-color">色</label>
+        <input type="color" id="sh-color" value="#1b1738">
+      </div>
+      <div class="tool-field grow">
+        <label>オプション</label>
+        <label class="flag-chip"><input type="checkbox" id="sh-inset"> 内側</label>
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label for="sh-css">結果</label>
+      <textarea id="sh-css" rows="2" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="sh-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="sh-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/shadow-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

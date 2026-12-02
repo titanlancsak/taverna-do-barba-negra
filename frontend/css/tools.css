@@ -2761,3 +2761,146 @@ main.tool-page .tool-actions button { padding: 10px 20px; }
   main.tool-page { padding: 22px 18px 26px; margin: 20px auto 40px; }
   main.tool-page > h2 { font-size: 1.3rem; }
 }
+
+/* ============================================================================
+   FERRAMENTAS DE DESIGN (gradiente, paleta, sombra, raio, contraste, escala)
+   Mantém a paleta: só usa os tokens existentes.
+   ========================================================================== */
+
+/* Inputs de cor bonitos */
+main.tool-page input[type="color"] {
+  width: 100%;
+  height: 46px;
+  padding: 4px;
+  cursor: pointer;
+  background: rgba(19, 16, 38, 0.55);
+}
+
+/* Sliders limpos (sem a caixa dos inputs de texto) */
+main.tool-page input[type="range"] {
+  padding: 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.range-row { display: flex; align-items: center; gap: 12px; }
+.range-row input[type="range"] { flex: 1; }
+.range-val {
+  min-width: 54px;
+  text-align: right;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.85rem;
+  color: var(--accent-2);
+}
+
+/* Caixa de preview (gradiente / sombra / raio) */
+.tool-preview {
+  height: 150px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 4px 0 18px;
+  background: rgba(19, 16, 38, 0.5);
+  overflow: hidden;
+}
+.preview-box {
+  width: 108px;
+  height: 108px;
+  border-radius: 16px;
+  background: var(--accent-grad);
+}
+
+/* Paleta — swatches clicáveis */
+.pal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+  gap: 10px;
+  margin: 10px 0 6px;
+}
+.pal-swatch {
+  height: 90px;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 8px;
+  box-shadow: none !important;
+  transition: transform 0.14s ease;
+}
+.pal-swatch span {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.72rem;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  padding: 2px 7px;
+  border-radius: var(--pill);
+}
+
+/* Grade de 4 cantos (border-radius) */
+.corner-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; }
+
+/* Verificador de contraste */
+.ct-preview {
+  padding: 22px 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 4px 0 16px;
+}
+.ct-ratio {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.ct-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  font-size: 0.95rem;
+  color: var(--text-dim);
+}
+.ct-line > span:first-child { width: 130px; color: var(--text-faint); }
+.ct-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-right: 10px;
+}
+.ct-badge.pass { background: rgba(52, 211, 153, 0.2); color: #86efac; }
+.ct-badge.fail { background: rgba(229, 86, 91, 0.2); color: #fca5a5; }
+
+/* Escala tipográfica */
+.ts-row {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.ts-size {
+  width: 66px;
+  flex: 0 0 auto;
+  color: var(--text-faint);
+  font-family: var(--font-mono, monospace);
+  font-size: 0.85rem;
+}
+.ts-sample { color: var(--text); line-height: 1; font-weight: 700; }
+
+@media (max-width: 480px) {
+  .corner-grid { grid-template-columns: 1fr; }
+}
