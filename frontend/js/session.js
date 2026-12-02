@@ -98,7 +98,13 @@ function buildNav() {
     ['画像リサイザー', `${prefix}image-resizer.html`],
     ['画像圧縮', `${prefix}image-compressor.html`],
     ['画像カラー抽出', `${prefix}image-color-extractor.html`],
-    ['画像情報', `${prefix}image-metadata.html`]
+    ['画像情報', `${prefix}image-metadata.html`],
+    ['利益率計算機', `${prefix}profit-margin.html`],
+    ['割引計算機', `${prefix}discount-calculator.html`],
+    ['消費税計算機', `${prefix}vat-calculator.html`],
+    ['チップ計算機', `${prefix}tip-calculator.html`],
+    ['損益分岐点計算機', `${prefix}break-even.html`],
+    ['ローン返済計算機', `${prefix}loan-payment.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado

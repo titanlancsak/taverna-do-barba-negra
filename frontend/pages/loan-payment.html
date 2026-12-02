@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ローン返済計算機 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🏦">ローン返済計算機</h2>
+    <p>元本・年利・期間から毎月の返済額を計算します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="lp-principal">元本</label>
+        <input type="number" id="lp-principal" value="100000" step="0.01">
+      </div>
+      <div class="tool-field grow">
+        <label for="lp-rate">年利 (%)</label>
+        <input type="number" id="lp-rate" value="5" step="0.01">
+      </div>
+      <div class="tool-field grow">
+        <label for="lp-months">期間 (月)</label>
+        <input type="number" id="lp-months" value="36" min="1">
+      </div>
+    </div>
+
+    <div class="kv-list">
+      <div class="kv-row"><span class="kv-label">毎月の返済額</span><span class="kv-val" id="lp-monthly">—</span></div>
+      <div class="kv-row"><span class="kv-label">返済総額</span><span class="kv-val" id="lp-total">—</span></div>
+      <div class="kv-row"><span class="kv-label">利息合計</span><span class="kv-val" id="lp-interest">—</span></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/loan-payment.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
