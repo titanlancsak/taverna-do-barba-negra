@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>クレジットカード検証 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="💳">クレジットカード検証</h2>
+    <p>Luhnでカード番号の形式を検証します。</p>
+
+    <div class="tool-field">
+      <label for="cc-input">入力</label>
+      <input type="text" id="cc-input" class="tool-out" spellcheck="false" autocomplete="off" placeholder="4111 1111 1111 1111">
+    </div>
+
+    <div class="kv-list">
+      <div class="kv-row"><span class="kv-label">Luhn</span><span class="kv-val" id="cc-luhn">—</span></div>
+      <div class="kv-row"><span class="kv-label">カード種類</span><span class="kv-val" id="cc-brand">—</span></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/credit-card-validator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -133,7 +133,13 @@ function buildNav() {
     ['HTTPステータスコード', `${prefix}http-status.html`],
     ['MIMEタイプ検索', `${prefix}mime-lookup.html`],
     ['MACアドレス生成', `${prefix}mac-generator.html`],
-    ['ユーザーエージェント解析', `${prefix}user-agent-parser.html`]
+    ['ユーザーエージェント解析', `${prefix}user-agent-parser.html`],
+    ['パスワード強度', `${prefix}password-strength.html`],
+    ['クレジットカード検証', `${prefix}credit-card-validator.html`],
+    ['ULIDジェネレーター', `${prefix}ulid-generator.html`],
+    ['乱数ジェネレーター', `${prefix}random-number.html`],
+    ['ダイスローラー', `${prefix}dice-roller.html`],
+    ['リストシャッフル', `${prefix}list-shuffle.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado

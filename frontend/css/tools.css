@@ -3045,3 +3045,9 @@ main.tool-page input[type="file"]::file-selector-button {
 .hs-s3 { border-left-color: #c9b24a; } .hs-s3 .hs-code { color: #c9b24a; }
 .hs-s4 { border-left-color: #f2a65c; } .hs-s4 .hs-code { color: #f2a65c; }
 .hs-s5 { border-left-color: #e5565b; } .hs-s5 .hs-code { color: #fca5a5; }
+
+/* ----- Medidor de força de senha + validação de cartão ----- */
+.ps-meter { display: flex; gap: 6px; margin: 12px 0 18px; }
+.ps-meter span { flex: 1; height: 8px; border-radius: 4px; background: var(--surface-hover); transition: background 0.25s; }
+.cc-ok { color: #86efac; font-weight: 800; font-size: 1.1rem; }
+.cc-bad { color: #fca5a5; font-weight: 800; font-size: 1.1rem; }
