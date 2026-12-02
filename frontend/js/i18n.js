@@ -207,6 +207,8 @@
       '余分なスペースや空行を整理します。': 'Clean up extra spaces and blank lines.',
       '置換': 'Replace', '正規表現': 'Regex', '回数': 'Count', '行をトリム': 'Trim lines',
       'スペースをまとめる': 'Collapse spaces', '改行': 'Newline',
+      // ---- Lote 12: diversos (filtro de categorias) ----
+      'カテゴリで絞り込む': 'Filter by category',
       '必要なものすべて。': 'Everything you need.', 'ブラウザの中に。': 'Right in your browser.',
       '画像・動画・音声・ネットワーク・開発ツール。すべてここに。': 'Images, video, audio, network and dev tools. All here.',
       'ツールを検索…': 'Search tools…', '🔍 ツールを検索…': '🔍 Search tools…', 'ツール検索': 'Tool search',
@@ -737,6 +739,8 @@
       '余分なスペースや空行を整理します。': 'Limpe espaços e linhas em branco em excesso.',
       '置換': 'Substituir', '正規表現': 'Regex', '回数': 'Vezes', '行をトリム': 'Aparar linhas',
       'スペースをまとめる': 'Juntar espaços', '改行': 'Nova linha',
+      // ---- Lote 12: diversos (filtro de categorias) ----
+      'カテゴリで絞り込む': 'Filtrar por categoria',
       '必要なものすべて。': 'Tudo o que você precisa.', 'ブラウザの中に。': 'Direto no seu navegador.',
       '画像・動画・音声・ネットワーク・開発ツール。すべてここに。': 'Imagens, vídeo, áudio, rede e ferramentas de dev. Tudo aqui.',
       'ツールを検索…': 'Buscar ferramentas…', '🔍 ツールを検索…': '🔍 Buscar ferramentas…', 'ツール検索': 'Busca de ferramentas',
@@ -1261,6 +1265,8 @@
       '余分なスペースや空行を整理します。': 'Limpia espacios y líneas en blanco de más.',
       '置換': 'Reemplazar', '正規表現': 'Regex', '回数': 'Veces', '行をトリム': 'Recortar líneas',
       'スペースをまとめる': 'Unir espacios', '改行': 'Nueva línea',
+      // ---- Lote 12: diversos (filtro de categorias) ----
+      'カテゴリで絞り込む': 'Filtrar por categoría',
       '必要なものすべて。': 'Todo lo que necesitas.', 'ブラウザの中に。': 'Justo en tu navegador.',
       '画像・動画・音声・ネットワーク・開発ツール。すべてここに。': 'Imágenes, vídeo, audio, red y herramientas de desarrollo. Todo aquí.',
       'ツールを検索…': 'Buscar herramientas…', '🔍 ツールを検索…': '🔍 Buscar herramientas…', 'ツール検索': 'Búsqueda de herramientas',

@@ -57,17 +57,40 @@
   }
 
   // Barra de filtro por categoria (só na página completa).
+  const CAT_KEY = 'taverna_tools_cat';
+
+  function chip(filter, label, n, color) {
+    const accent = color ? ` style="--card-accent:${color}"` : '';
+    const dot = color ? `<span class="tv-catdot" style="background:${color}"></span>` : '';
+    return `<button type="button" class="tv-catchip" aria-pressed="false" data-filter="${filter}"${accent}>` +
+      `${dot}${label} <span class="tv-catn">${n}</span></button>`;
+  }
+
   function catnav(cats, all) {
-    let chips = `<button type="button" class="tv-catchip active" data-filter="all">すべて <span class="tv-catn">${all.length}</span></button>`;
+    let chips = chip('all', 'すべて', all.length, null);
     for (const key of CAT_ORDER) {
       const meta = cats[key];
       if (!meta) continue;
       const n = all.filter((t) => t.cat === key).length;
       if (!n) continue;
-      chips += `<button type="button" class="tv-catchip" data-filter="${key}" style="--card-accent:${meta.color}">` +
-        `<span class="tv-catdot" style="background:${meta.color}"></span>${meta.label} <span class="tv-catn">${n}</span></button>`;
+      chips += chip(key, meta.label, n, meta.color);
     }
-    return `<div class="tv-catnav">${chips}</div>`;
+    return `<div class="tv-catnav" role="group" aria-label="カテゴリで絞り込む">${chips}</div>`;
+  }
+
+  function filterValid(scope, key) {
+    return key === 'all' || !!scope.querySelector('.tv-catchip[data-filter="' + key + '"]');
+  }
+
+  function applyFilter(scope, key) {
+    scope.querySelectorAll('.tv-catchip').forEach((c) => {
+      const on = c.dataset.filter === key;
+      c.classList.toggle('active', on);
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    scope.querySelectorAll('.tv-sec').forEach((sec) => {
+      sec.style.display = (key === 'all' || sec.dataset.cat === key) ? '' : 'none';
+    });
   }
 
   // Linha compacta (sidebar da home).
@@ -111,6 +134,13 @@
 
     fullRoot.innerHTML = html;
     wire(fullRoot);
+    // Restaura o filtro: hash da URL > última escolha salva > tudo.
+    let restore = (location.hash || '').replace(/^#/, '');
+    if (!filterValid(fullRoot, restore)) {
+      restore = '';
+      try { const s = localStorage.getItem(CAT_KEY); if (s && filterValid(fullRoot, s)) restore = s; } catch (_) {}
+    }
+    applyFilter(fullRoot, restore || 'all');
     positionCatnav();
   }
 
@@ -155,15 +185,16 @@
       if (typeof window.tavernaOpenLauncher === 'function') window.tavernaOpenLauncher();
     });
 
-    // Filtro por categoria (barra de chips, só na página completa).
-    const chips = scope.querySelectorAll('.tv-catchip');
-    chips.forEach((chip) => {
-      chip.addEventListener('click', () => {
-        chips.forEach((c) => c.classList.toggle('active', c === chip));
-        const f = chip.dataset.filter;
-        scope.querySelectorAll('.tv-sec').forEach((sec) => {
-          sec.style.display = (f === 'all' || sec.dataset.cat === f) ? '' : 'none';
-        });
+    // Filtro por categoria: aplica, guarda a escolha e reflete na URL (deep-link).
+    scope.querySelectorAll('.tv-catchip').forEach((c) => {
+      c.addEventListener('click', () => {
+        const f = c.dataset.filter;
+        applyFilter(scope, f);
+        try { localStorage.setItem(CAT_KEY, f); } catch (_) {}
+        try {
+          if (f === 'all') history.replaceState(null, '', location.pathname + location.search);
+          else history.replaceState(null, '', '#' + f);
+        } catch (_) {}
       });
     });
 
