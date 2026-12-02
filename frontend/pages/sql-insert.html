@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSV→SQL変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🛢️">CSV→SQL変換</h2>
+    <p>CSVからINSERT文を生成します。</p>
+
+    <div class="tool-field">
+      <label for="sq-table">テーブル名</label>
+      <input type="text" id="sq-table" value="my_table" spellcheck="false">
+    </div>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="sq-input">入力</label>
+        <textarea id="sq-input" rows="9" spellcheck="false" placeholder="name,age&#10;Alice,30&#10;Bob,25"></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="sq-output">結果</label>
+        <textarea id="sq-output" rows="9" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="sq-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="sq-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="sq-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/sql-insert.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSV→JSON変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🧾">CSV→JSON変換</h2>
+    <p>CSVをJSONに変換します。</p>
+
+    <div class="tool-field">
+      <label>オプション</label>
+      <label class="flag-chip"><input type="checkbox" id="cj-header" checked> ヘッダー行</label>
+    </div>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="cj-input">入力</label>
+        <textarea id="cj-input" rows="10" spellcheck="false" placeholder="name,age&#10;Alice,30&#10;Bob,25"></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="cj-output">結果</label>
+        <textarea id="cj-output" rows="10" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="cj-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="cj-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="cj-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/csv-to-json.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

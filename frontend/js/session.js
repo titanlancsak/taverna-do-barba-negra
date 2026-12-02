@@ -87,7 +87,13 @@ function buildNav() {
     ['複利計算機', `${prefix}compound-interest.html`],
     ['パーセント計算機', `${prefix}percentage-calculator.html`],
     ['日付の差', `${prefix}date-diff.html`],
-    ['ローマ数字変換', `${prefix}roman-numeral.html`]
+    ['ローマ数字変換', `${prefix}roman-numeral.html`],
+    ['CSV→JSON変換', `${prefix}csv-to-json.html`],
+    ['JSON→CSV変換', `${prefix}json-to-csv.html`],
+    ['CSVビューア', `${prefix}csv-viewer.html`],
+    ['CSV→Markdown変換', `${prefix}csv-to-markdown.html`],
+    ['JSON→YAML変換', `${prefix}json-to-yaml.html`],
+    ['CSV→SQL変換', `${prefix}sql-insert.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado
@@ -308,7 +314,7 @@ function groupToolsPanel() {
   const panel = document.querySelector('.nav-right .nav-panel');
   if (!panel) return;
 
-  const order = ['media', 'network', 'dev', 'learn', 'utility', 'security', 'text', 'design'];
+  const order = ['media', 'network', 'dev', 'learn', 'utility', 'security', 'text', 'data', 'design'];
   const byCat = {};
   NAV.tools.forEach(([label, href]) => {
     const b = window.tavernaBasename ? window.tavernaBasename(href) : href;

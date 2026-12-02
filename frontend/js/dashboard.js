@@ -13,7 +13,7 @@
   const root = fullRoot || miniRoot;
   if (!root || typeof window.tavernaGetCatalog !== 'function') return;
 
-  const CAT_ORDER = ['media', 'network', 'dev', 'learn', 'utility', 'security', 'text', 'design', 'sns'];
+  const CAT_ORDER = ['media', 'network', 'dev', 'learn', 'utility', 'security', 'text', 'data', 'design', 'sns'];
   const MINI_MAX = 7;
 
   function catalog() { return window.tavernaGetCatalog(); }

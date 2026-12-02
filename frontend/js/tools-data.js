@@ -18,6 +18,7 @@ if (!window.TAVERNA_TOOLS_META) {
     utility:  { label: 'ユーティリティ', color: '#b8a7ff' }, // lavanda
     security: { label: 'セキュリティ',   color: '#34d399' }, // esmeralda
     text:     { label: 'テキスト',       color: '#4fd1c5' }, // teal
+    data:     { label: 'データ',         color: '#38bdf8' }, // sky
     design:   { label: 'デザイン',       color: '#ff8fc7' }, // rosa
     sns:      { label: 'コミュニティ',   color: '#ff7a6e' }, // coral
   };
@@ -73,6 +74,12 @@ if (!window.TAVERNA_TOOLS_META) {
     'percentage-calculator': { cat: 'utility', icon: '📊', desc: 'パーセントを計算' },
     'date-diff':         { cat: 'utility', icon: '📆', desc: '2つの日付の差を計算' },
     'roman-numeral':     { cat: 'utility', icon: '🏛️', desc: 'ローマ数字を変換' },
+    'csv-to-json':       { cat: 'data',    icon: '🧾', desc: 'CSVをJSONに変換' },
+    'json-to-csv':       { cat: 'data',    icon: '📑', desc: 'JSONをCSVに変換' },
+    'csv-viewer':        { cat: 'data',    icon: '🗂️', desc: 'CSVを表で表示' },
+    'csv-to-markdown':   { cat: 'data',    icon: '📋', desc: 'CSVをMarkdown表に変換' },
+    'json-to-yaml':      { cat: 'data',    icon: '🧬', desc: 'JSONをYAMLに変換' },
+    'sql-insert':        { cat: 'data',    icon: '🛢️', desc: 'CSVをSQLに変換' },
     'friends':           { cat: 'sns',     icon: '💬', desc: 'フレンドとチャット' },
     'events':            { cat: 'sns',     icon: '📅', desc: 'イベントを見る' },
     'campus':            { cat: 'sns',     icon: '🏫', desc: 'バーチャルキャンパス' },
