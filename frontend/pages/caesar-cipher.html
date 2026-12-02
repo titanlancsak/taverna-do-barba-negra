@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>シーザー暗号 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🎩">シーザー暗号</h2>
+    <p>シフト量を指定してシーザー暗号で変換します。</p>
+
+    <div class="tool-field">
+      <label for="cz-shift">シフト</label>
+      <div class="range-row"><input type="range" id="cz-shift" min="0" max="25" value="3"><span class="range-val" id="cz-shift-val">3</span></div>
+    </div>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="cz-input">入力</label>
+        <textarea id="cz-input" rows="8" spellcheck="false"></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="cz-output">結果</label>
+        <textarea id="cz-output" rows="8" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="cz-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="cz-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="cz-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/caesar-cipher.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

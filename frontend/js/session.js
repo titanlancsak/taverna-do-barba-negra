@@ -145,7 +145,13 @@ function buildNav() {
     ['JSON→クエリ文字列', `${prefix}json-to-query.html`],
     ['JSON差分', `${prefix}json-diff.html`],
     ['数値統計', `${prefix}number-stats.html`],
-    ['CSV転置', `${prefix}csv-transpose.html`]
+    ['CSV転置', `${prefix}csv-transpose.html`],
+    ['モールス信号', `${prefix}morse-code.html`],
+    ['バイナリ変換', `${prefix}binary-text.html`],
+    ['ROT13', `${prefix}rot13.html`],
+    ['シーザー暗号', `${prefix}caesar-cipher.html`],
+    ['NATOフォネティック', `${prefix}nato-phonetic.html`],
+    ['Leet変換', `${prefix}leetspeak.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado
