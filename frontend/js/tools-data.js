@@ -16,6 +16,8 @@ if (!window.TAVERNA_TOOLS_META) {
     dev:     { label: '開発・Linux',    color: '#b8f34a' }, // lima
     learn:   { label: '学習',           color: '#c9b24a' }, // olive
     utility: { label: 'ユーティリティ', color: '#b8a7ff' }, // lavanda
+    text:    { label: 'テキスト',       color: '#4fd1c5' }, // teal
+    design:  { label: 'デザイン',       color: '#ff8fc7' }, // rosa
     sns:     { label: 'コミュニティ',   color: '#ff7a6e' }, // coral
   };
 
@@ -32,6 +34,11 @@ if (!window.TAVERNA_TOOLS_META) {
     'linux-distros':     { cat: 'learn',   icon: '🐧', desc: 'Linuxディストロ一覧' },
     'linux-lab':         { cat: 'dev',     icon: '💻', desc: 'ブラウザでLinux' },
     'scripts':           { cat: 'dev',     icon: '📜', desc: '便利なスクリプト集' },
+    'password-generator':{ cat: 'utility', icon: '🔑', desc: '安全なパスワードを生成' },
+    'json-formatter':    { cat: 'dev',     icon: '🧩', desc: 'JSONを整形・検証' },
+    'base64':            { cat: 'dev',     icon: '🔤', desc: 'Base64に変換' },
+    'char-counter':      { cat: 'text',    icon: '📝', desc: '文字数・単語数を数える' },
+    'color-picker':      { cat: 'design',  icon: '🎨', desc: 'HEX・RGB・HSLを取得' },
     'friends':           { cat: 'sns',     icon: '💬', desc: 'フレンドとチャット' },
     'events':            { cat: 'sns',     icon: '📅', desc: 'イベントを見る' },
     'campus':            { cat: 'sns',     icon: '🏫', desc: 'バーチャルキャンパス' },

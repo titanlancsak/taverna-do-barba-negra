@@ -2472,3 +2472,81 @@ textarea:focus,
   .conversation-item:hover,
   button:hover { transform: none; }
 }
+
+/* ============================================================================
+   Ferramentas client-side novas (password gen, json, base64, counter, color).
+   ========================================================================== */
+.tool-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+/* Password generator — saída + copiar lado a lado */
+#pw-result {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+#pw-output {
+  flex: 1;
+  font-family: var(--font-mono, monospace);
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+
+/* Contador de caracteres */
+.cc-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.cc-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.cc-num {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.cc-label { font-size: 0.8rem; color: var(--text-faint); }
+
+/* Color picker */
+#cp-input {
+  width: 100%;
+  height: 72px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: transparent;
+  cursor: pointer;
+}
+#cp-preview {
+  height: 10px;
+  border-radius: var(--pill);
+  margin: 10px 0 16px;
+}
+.cp-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.cp-row label {
+  width: 48px;
+  font-weight: 700;
+  color: var(--text-dim);
+}
+.cp-row input {
+  flex: 1;
+  font-family: var(--font-mono, monospace);
+}

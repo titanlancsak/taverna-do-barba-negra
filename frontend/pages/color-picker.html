@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カラーピッカー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main>
+    <h2>カラーピッカー</h2>
+    <p>色を選んで HEX・RGB・HSL を取得します。</p>
+
+    <input type="color" id="cp-input" value="#f2a65c">
+    <div id="cp-preview"></div>
+
+    <div class="cp-row">
+      <label>HEX</label><input type="text" id="cp-hex" readonly>
+      <button type="button" data-copy="cp-hex">コピー</button>
+    </div>
+    <div class="cp-row">
+      <label>RGB</label><input type="text" id="cp-rgb" readonly>
+      <button type="button" data-copy="cp-rgb">コピー</button>
+    </div>
+    <div class="cp-row">
+      <label>HSL</label><input type="text" id="cp-hsl" readonly>
+      <button type="button" data-copy="cp-hsl">コピー</button>
+    </div>
+    <p id="status-message"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/color-picker.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

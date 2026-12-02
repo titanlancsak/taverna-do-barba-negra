@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSONフォーマッター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main>
+    <h2>JSONフォーマッター</h2>
+    <p>JSONを整形・検証します。すべてブラウザ内で処理されます。</p>
+
+    <label for="json-input">入力</label>
+    <textarea id="json-input" rows="8" placeholder="JSONを貼り付け…" spellcheck="false"></textarea>
+
+    <div class="tool-actions">
+      <button type="button" id="json-format">整形</button>
+      <button type="button" id="json-minify">圧縮</button>
+      <button type="button" id="json-clear">クリア</button>
+    </div>
+
+    <p id="status-message"></p>
+
+    <label for="json-output">結果</label>
+    <textarea id="json-output" rows="8" readonly spellcheck="false"></textarea>
+    <button type="button" id="json-copy">コピー</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/json-formatter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -49,7 +49,12 @@ function buildNav() {
     ['Linuxディストロ', `${prefix}linux-distros.html`],
     ['便利なスクリプト', `${prefix}scripts.html`],
     ['Linuxラボ', `${prefix}linux-lab.html`],
-    ['Ciscoラボ', `${prefix}cisco-lab.html`]
+    ['Ciscoラボ', `${prefix}cisco-lab.html`],
+    ['パスワードジェネレーター', `${prefix}password-generator.html`],
+    ['JSONフォーマッター', `${prefix}json-formatter.html`],
+    ['Base64エンコーダー', `${prefix}base64.html`],
+    ['文字数カウンター', `${prefix}char-counter.html`],
+    ['カラーピッカー', `${prefix}color-picker.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado

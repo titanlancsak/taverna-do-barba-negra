@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文字数カウンター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main>
+    <h2>文字数カウンター</h2>
+    <p>文字数・単語数・行数をリアルタイムで数えます。</p>
+
+    <textarea id="cc-input" rows="10" placeholder="ここに入力…"></textarea>
+
+    <div class="cc-stats">
+      <div class="cc-stat"><span class="cc-num" id="cc-chars">0</span><span class="cc-label">文字数</span></div>
+      <div class="cc-stat"><span class="cc-num" id="cc-chars-ns">0</span><span class="cc-label">文字数（空白なし）</span></div>
+      <div class="cc-stat"><span class="cc-num" id="cc-words">0</span><span class="cc-label">単語数</span></div>
+      <div class="cc-stat"><span class="cc-num" id="cc-lines">0</span><span class="cc-label">行数</span></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/char-counter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

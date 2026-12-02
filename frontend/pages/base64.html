@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Base64エンコーダー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main>
+    <h2>Base64エンコーダー</h2>
+    <p>テキストをBase64に変換します（日本語対応）。ブラウザ内で処理されます。</p>
+
+    <label for="b64-input">入力</label>
+    <textarea id="b64-input" rows="6" placeholder="テキストを入力…" spellcheck="false"></textarea>
+
+    <div class="tool-actions">
+      <button type="button" id="b64-encode">エンコード</button>
+      <button type="button" id="b64-decode">デコード</button>
+      <button type="button" id="b64-clear">クリア</button>
+    </div>
+
+    <p id="status-message"></p>
+
+    <label for="b64-output">結果</label>
+    <textarea id="b64-output" rows="6" readonly spellcheck="false"></textarea>
+    <button type="button" id="b64-copy">コピー</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/base64.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
