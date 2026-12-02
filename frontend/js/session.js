@@ -139,7 +139,13 @@ function buildNav() {
     ['ULIDジェネレーター', `${prefix}ulid-generator.html`],
     ['乱数ジェネレーター', `${prefix}random-number.html`],
     ['ダイスローラー', `${prefix}dice-roller.html`],
-    ['リストシャッフル', `${prefix}list-shuffle.html`]
+    ['リストシャッフル', `${prefix}list-shuffle.html`],
+    ['JSONフラット化', `${prefix}json-flatten.html`],
+    ['JSONネスト化', `${prefix}json-unflatten.html`],
+    ['JSON→クエリ文字列', `${prefix}json-to-query.html`],
+    ['JSON差分', `${prefix}json-diff.html`],
+    ['数値統計', `${prefix}number-stats.html`],
+    ['CSV転置', `${prefix}csv-transpose.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado

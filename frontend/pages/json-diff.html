@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON差分 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🆚">JSON差分</h2>
+    <p>2つのJSONの差分（追加・削除・変更）を表示します。</p>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="jd-a">A</label>
+        <textarea id="jd-a" rows="8" spellcheck="false" placeholder='{"a":1,"b":2}'></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="jd-b">B</label>
+        <textarea id="jd-b" rows="8" spellcheck="false" placeholder='{"a":1,"b":3,"c":4}'></textarea>
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label for="jd-output">結果</label>
+      <div class="tool-result" id="jd-output" aria-live="polite"></div>
+    </div>
+    <p class="tool-status" id="jd-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/json-diff.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

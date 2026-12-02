@@ -3051,3 +3051,11 @@ main.tool-page input[type="file"]::file-selector-button {
 .ps-meter span { flex: 1; height: 8px; border-radius: 4px; background: var(--surface-hover); transition: background 0.25s; }
 .cc-ok { color: #86efac; font-weight: 800; font-size: 1.1rem; }
 .cc-bad { color: #fca5a5; font-weight: 800; font-size: 1.1rem; }
+
+/* ----- JSON diff (realce por tipo de mudança) ----- */
+.tool-result .diff-add, .tool-result .diff-del,
+.tool-result .diff-chg, .tool-result .diff-same { display: block; }
+.tool-result .diff-add { background: rgba(52, 211, 153, 0.14); color: #86efac; }
+.tool-result .diff-del { background: rgba(229, 86, 91, 0.16); color: #fca5a5; }
+.tool-result .diff-chg { background: rgba(201, 178, 74, 0.16); color: #e9d27a; }
+.tool-result .diff-same { color: var(--text-dim); }

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSONフラット化 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🪺">JSONフラット化</h2>
+    <p>ネストしたJSONをドット記法に平坦化します。</p>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="jf-input">入力</label>
+        <textarea id="jf-input" rows="10" spellcheck="false" placeholder='{"a":{"b":1},"c":[2,3]}'></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="jf-output">結果</label>
+        <textarea id="jf-output" rows="10" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="jf-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="jf-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="jf-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/json-flatten.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

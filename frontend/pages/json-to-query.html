@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON→クエリ文字列 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="⛓️">JSON→クエリ文字列</h2>
+    <p>JSONオブジェクトをクエリ文字列に変換します。</p>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="jq-input">入力</label>
+        <textarea id="jq-input" rows="8" spellcheck="false" placeholder='{"a":1,"b":[2,3]}'></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="jq-output">結果</label>
+        <textarea id="jq-output" rows="8" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="jq-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="jq-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="jq-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/json-to-query.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
