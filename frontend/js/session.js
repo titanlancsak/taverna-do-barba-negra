@@ -258,6 +258,19 @@ function buildNav() {
 
 buildNav();
 
+// A11y: faz leitores de tela anunciarem status e resultados das ferramentas.
+// Uma passada única cobre as caixas estáticas de todas as páginas de tool.
+function enhanceToolA11y() {
+  document.querySelectorAll('.tool-status').forEach((el) => {
+    if (!el.hasAttribute('role')) el.setAttribute('role', 'status');
+    if (!el.hasAttribute('aria-live')) el.setAttribute('aria-live', 'polite');
+  });
+  document.querySelectorAll('.tool-result, #ct-results, #im-info').forEach((el) => {
+    if (!el.hasAttribute('aria-live')) el.setAttribute('aria-live', 'polite');
+  });
+}
+enhanceToolA11y();
+
 
 // Fundo de vídeo (taverna) em loop — só na página de perfil, atrás de tudo e escurecido pelo CSS
 function addSiteBackground() {

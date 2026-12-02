@@ -93,6 +93,10 @@ body {
   box-shadow: var(--ring);
   border-radius: var(--radius-sm);
 }
+/* Em modo de alto contraste o box-shadow não aparece: usa outline real */
+@media (forced-colors: active) {
+  :focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
+}
 
 a { color: var(--accent); }
 

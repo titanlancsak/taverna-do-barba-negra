@@ -302,3 +302,35 @@ main.home-main {
   .home-layout { grid-template-columns: 1fr; gap: 20px; max-width: 640px; }
   .home-tools { position: static; justify-self: stretch; width: auto; }
 }
+
+/* ----- Filtro por categoria (pages/tools.html) ----- */
+.tv-catnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 24px;
+}
+.tv-catchip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: var(--pill);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.14s, color 0.14s, background 0.14s;
+}
+.tv-catchip:hover { border-color: var(--border-strong); color: var(--text); }
+.tv-catchip.active {
+  background: var(--surface-hover);
+  border-color: var(--card-accent, var(--accent));
+  color: var(--text);
+}
+.tv-catdot { width: 9px; height: 9px; border-radius: 50%; flex: 0 0 auto; }
+.tv-catn { font-size: 0.72rem; color: var(--text-faint); font-variant-numeric: tabular-nums; }
+.tv-catchip.active .tv-catn { color: var(--card-accent, var(--accent)); }

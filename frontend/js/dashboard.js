@@ -48,11 +48,26 @@
       ? `<span class="tv-count" style="background:${opts.color}">${tools.length}</span>`
       : (opts.count ? `<span class="tv-count">${tools.length}</span>` : '');
     const dot = opts.color ? `<span class="tv-dot" style="background:${opts.color}"></span>` : '';
+    const cat = opts.cat ? ` data-cat="${opts.cat}"` : '';
     return `
-      <section class="tv-sec">
+      <section class="tv-sec"${cat}>
         <h2 class="tv-sec-title">${dot}${title}${badge}</h2>
         <div class="tv-grid">${tools.map(card).join('')}</div>
       </section>`;
+  }
+
+  // Barra de filtro por categoria (só na página completa).
+  function catnav(cats, all) {
+    let chips = `<button type="button" class="tv-catchip active" data-filter="all">すべて <span class="tv-catn">${all.length}</span></button>`;
+    for (const key of CAT_ORDER) {
+      const meta = cats[key];
+      if (!meta) continue;
+      const n = all.filter((t) => t.cat === key).length;
+      if (!n) continue;
+      chips += `<button type="button" class="tv-catchip" data-filter="${key}" style="--card-accent:${meta.color}">` +
+        `<span class="tv-catdot" style="background:${meta.color}"></span>${meta.label} <span class="tv-catn">${n}</span></button>`;
+    }
+    return `<div class="tv-catnav">${chips}</div>`;
   }
 
   // Linha compacta (sidebar da home).
@@ -85,12 +100,13 @@
         </button>
       </div>`;
 
-    html += section('⭐ お気に入り', favs);
-    html += section('🕑 最近使ったツール', recent);
+    html += catnav(cats, all);
+    html += section('⭐ お気に入り', favs, { cat: 'fav' });
+    html += section('🕑 最近使ったツール', recent, { cat: 'recent' });
     for (const key of CAT_ORDER) {
       const meta = cats[key];
       if (!meta) continue;
-      html += section(meta.label, all.filter((t) => t.cat === key), { color: meta.color });
+      html += section(meta.label, all.filter((t) => t.cat === key), { color: meta.color, cat: key });
     }
 
     fullRoot.innerHTML = html;
@@ -129,6 +145,18 @@
     const btn = scope.querySelector('.js-tool-search');
     if (btn) btn.addEventListener('click', () => {
       if (typeof window.tavernaOpenLauncher === 'function') window.tavernaOpenLauncher();
+    });
+
+    // Filtro por categoria (barra de chips, só na página completa).
+    const chips = scope.querySelectorAll('.tv-catchip');
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        chips.forEach((c) => c.classList.toggle('active', c === chip));
+        const f = chip.dataset.filter;
+        scope.querySelectorAll('.tv-sec').forEach((sec) => {
+          sec.style.display = (f === 'all' || sec.dataset.cat === f) ? '' : 'none';
+        });
+      });
     });
 
     // Estrela de favorito — não navega, só alterna e re-renderiza.
