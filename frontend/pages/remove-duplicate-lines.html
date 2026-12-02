@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>重複行の削除 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🧹">重複行の削除</h2>
+    <p>重複した行を削除します。</p>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="dl-input">入力</label>
+        <textarea id="dl-input" rows="10" spellcheck="false"></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="dl-output">結果</label>
+        <textarea id="dl-output" rows="10" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="dl-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="dl-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="dl-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/remove-duplicate-lines.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

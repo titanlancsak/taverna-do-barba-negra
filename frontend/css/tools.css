@@ -2904,3 +2904,10 @@ main.tool-page input[type="range"] {
 @media (max-width: 480px) {
   .corner-grid { grid-template-columns: 1fr; }
 }
+
+/* Entrada | saída lado a lado (ferramentas de texto por linha / extração) */
+.io-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.io-grid .tool-field { margin-bottom: 0; }
+@media (max-width: 620px) {
+  .io-grid { grid-template-columns: 1fr; }
+}

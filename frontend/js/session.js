@@ -72,7 +72,16 @@ function buildNav() {
     ['ボックスシャドウ・ジェネレーター', `${prefix}shadow-generator.html`],
     ['角丸ジェネレーター', `${prefix}radius-generator.html`],
     ['コントラストチェッカー', `${prefix}contrast-checker.html`],
-    ['タイプスケール', `${prefix}type-scale.html`]
+    ['タイプスケール', `${prefix}type-scale.html`],
+    ['行の並べ替え', `${prefix}sort-lines.html`],
+    ['重複行の削除', `${prefix}remove-duplicate-lines.html`],
+    ['空行の削除', `${prefix}remove-empty-lines.html`],
+    ['行の逆順', `${prefix}reverse-lines.html`],
+    ['URL抽出', `${prefix}extract-urls.html`],
+    ['メールアドレス抽出', `${prefix}extract-emails.html`],
+    ['パスフレーズ・ジェネレーター', `${prefix}passphrase-generator.html`],
+    ['ランダム文字列ジェネレーター', `${prefix}random-string.html`],
+    ['シークレットキー・ジェネレーター', `${prefix}secret-key.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado
