@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DPI計算機 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🖨️">DPI計算機</h2>
+    <p>ピクセルとDPIから印刷サイズを計算します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="dp-w">幅</label>
+        <input type="number" id="dp-w" value="1920" placeholder="px">
+      </div>
+      <div class="tool-field grow">
+        <label for="dp-h">高さ</label>
+        <input type="number" id="dp-h" value="1080" placeholder="px">
+      </div>
+      <div class="tool-field">
+        <label for="dp-dpi">DPI</label>
+        <input type="number" id="dp-dpi" value="300">
+      </div>
+    </div>
+
+    <div class="kv-list">
+      <div class="kv-row"><span class="kv-label">inch</span><span class="kv-val" id="dp-inch">—</span></div>
+      <div class="kv-row"><span class="kv-label">cm</span><span class="kv-val" id="dp-cm">—</span></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/dpi-calculator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -163,7 +163,13 @@ function buildNav() {
     ['素数判定', `${prefix}prime-checker.html`],
     ['階乗計算機', `${prefix}factorial-calculator.html`],
     ['比例計算機', `${prefix}proportion-calculator.html`],
-    ['ランニングペース計算機', `${prefix}running-pace-calculator.html`]
+    ['ランニングペース計算機', `${prefix}running-pace-calculator.html`],
+    ['カロリー計算機', `${prefix}calorie-calculator.html`],
+    ['燃料費計算機', `${prefix}fuel-cost-calculator.html`],
+    ['電気代計算機', `${prefix}electricity-cost-calculator.html`],
+    ['DPI計算機', `${prefix}dpi-calculator.html`],
+    ['解像度スケーラー', `${prefix}resolution-scaler.html`],
+    ['タイムゾーン変換', `${prefix}timezone-converter.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado
