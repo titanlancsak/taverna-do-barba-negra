@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PX・REM変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔁">PX・REM変換</h2>
+    <p>px・rem・emを相互に変換します。</p>
+
+    <div class="tool-field">
+      <label for="pr-root">ルートサイズ</label>
+      <input type="number" id="pr-root" value="16" min="1">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow"><label for="pr-px">px</label><input type="number" id="pr-px" value="16"></div>
+      <div class="tool-field grow"><label for="pr-rem">rem</label><input type="number" id="pr-rem" value="1"></div>
+    </div>
+    <div class="tool-field">
+      <label for="pr-out">結果</label>
+      <input type="text" id="pr-out" readonly class="tool-out">
+    </div>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/px-rem-converter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

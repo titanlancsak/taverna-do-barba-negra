@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>スペーシングスケール - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="↔️">スペーシングスケール</h2>
+    <p>余白のCSSトークンを生成します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow"><label for="sp-base">基準値</label><input type="number" id="sp-base" value="4" min="1"></div>
+      <div class="tool-field grow"><label for="sp-steps">ステップ数</label><input type="number" id="sp-steps" value="8" min="1" max="24"></div>
+      <div class="tool-field grow"><label for="sp-root">ルートサイズ</label><input type="number" id="sp-root" value="16" min="1"></div>
+    </div>
+    <div class="tool-field">
+      <label for="sp-out">結果</label>
+      <textarea id="sp-out" rows="10" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="sp-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="sp-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/spacing-scale.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

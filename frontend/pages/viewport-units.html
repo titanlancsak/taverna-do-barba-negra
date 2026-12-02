@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ビューポート単位 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="📱">ビューポート単位</h2>
+    <p>vw・vh・vmin・vmaxをpxに変換します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow"><label for="vp-w">ビューポート幅</label><input type="number" id="vp-w" value="1440"></div>
+      <div class="tool-field grow"><label for="vp-h">ビューポート高さ</label><input type="number" id="vp-h" value="900"></div>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow"><label for="vp-val">値</label><input type="number" id="vp-val" value="50"></div>
+      <div class="tool-field"><label for="vp-unit">単位</label>
+        <select id="vp-unit">
+          <option value="vw">vw</option>
+          <option value="vh">vh</option>
+          <option value="vmin">vmin</option>
+          <option value="vmax">vmax</option>
+        </select>
+      </div>
+    </div>
+    <div class="tool-field">
+      <label for="vp-out">結果</label>
+      <input type="text" id="vp-out" readonly class="tool-out">
+    </div>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/viewport-units.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

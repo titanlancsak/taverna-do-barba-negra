@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS clamp生成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🪟">CSS clamp生成</h2>
+    <p>2つの画面幅の間で変化するclamp()を生成します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow"><label for="cl-minvw">最小ビューポート</label><input type="number" id="cl-minvw" value="320"></div>
+      <div class="tool-field grow"><label for="cl-maxvw">最大ビューポート</label><input type="number" id="cl-maxvw" value="1280"></div>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow"><label for="cl-minsz">最小サイズ</label><input type="number" id="cl-minsz" value="16"></div>
+      <div class="tool-field grow"><label for="cl-maxsz">最大サイズ</label><input type="number" id="cl-maxsz" value="24"></div>
+    </div>
+    <div class="tool-field">
+      <label for="cl-root">ルートサイズ</label>
+      <input type="number" id="cl-root" value="16" min="1">
+    </div>
+    <div class="tool-field">
+      <label for="cl-out">結果</label>
+      <textarea id="cl-out" rows="2" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="cl-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="cl-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/css-clamp.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
