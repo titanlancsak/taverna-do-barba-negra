@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>画像カラー抽出 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="💧">画像カラー抽出</h2>
+    <p>画像から主要な色を抽出します。</p>
+
+    <div class="tool-field">
+      <label for="ie-file">画像</label>
+      <input type="file" id="ie-file" accept="image/*">
+    </div>
+
+    <div class="img-preview" id="ie-preview"></div>
+    <div class="pal-grid" id="ie-out"></div>
+    <p class="tool-status" id="ie-status">クリックでコピー</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/image-color-extractor.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

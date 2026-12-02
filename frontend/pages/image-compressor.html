@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>画像圧縮 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🗜️">画像圧縮</h2>
+    <p>JPEG画質を調整して画像を圧縮します。</p>
+
+    <div class="tool-field">
+      <label for="ic-file">画像</label>
+      <input type="file" id="ic-file" accept="image/*">
+    </div>
+
+    <div class="img-preview" id="ic-preview"></div>
+
+    <div class="tool-field">
+      <label for="ic-quality">画質</label>
+      <div class="range-row">
+        <input type="range" id="ic-quality" min="0.1" max="1" step="0.05" value="0.7">
+        <span class="range-val" id="ic-quality-val">70%</span>
+      </div>
+    </div>
+
+    <div class="kv-list">
+      <div class="kv-row"><span class="kv-label">元のサイズ</span><span class="kv-val" id="ic-orig">—</span></div>
+      <div class="kv-row"><span class="kv-label">圧縮後</span><span class="kv-val" id="ic-comp">—</span></div>
+    </div>
+
+    <button type="button" id="ic-download" disabled>ダウンロード</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/image-compressor.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -93,7 +93,12 @@ function buildNav() {
     ['CSVビューア', `${prefix}csv-viewer.html`],
     ['CSV→Markdown変換', `${prefix}csv-to-markdown.html`],
     ['JSON→YAML変換', `${prefix}json-to-yaml.html`],
-    ['CSV→SQL変換', `${prefix}sql-insert.html`]
+    ['CSV→SQL変換', `${prefix}sql-insert.html`],
+    ['画像→Base64変換', `${prefix}image-to-base64.html`],
+    ['画像リサイザー', `${prefix}image-resizer.html`],
+    ['画像圧縮', `${prefix}image-compressor.html`],
+    ['画像カラー抽出', `${prefix}image-color-extractor.html`],
+    ['画像情報', `${prefix}image-metadata.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado
