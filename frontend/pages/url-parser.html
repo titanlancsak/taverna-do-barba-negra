@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URLパーサー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🧭">URLパーサー</h2>
+    <p>URLをパーツに分解します。</p>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="up-input">入力</label>
+        <textarea id="up-input" rows="8" spellcheck="false" placeholder="https://user@host.com:8080/path?a=1&b=2#frag"></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="up-output">結果</label>
+        <textarea id="up-output" rows="8" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="up-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="up-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="up-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/url-parser.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

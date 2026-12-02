@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPアドレス変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="📡">IPアドレス変換</h2>
+    <p>IPv4を10進数・2進数・16進数に変換します。</p>
+
+    <div class="tool-field">
+      <label for="ip-input">IPアドレス</label>
+      <input type="text" id="ip-input" value="192.168.1.1" class="tool-out" spellcheck="false">
+    </div>
+    <div class="tool-field">
+      <label for="ip-dec">10進数 (DEC)</label>
+      <input type="text" id="ip-dec" readonly class="tool-out">
+    </div>
+    <div class="tool-field">
+      <label for="ip-bin">2進数 (BIN)</label>
+      <input type="text" id="ip-bin" readonly class="tool-out">
+    </div>
+    <div class="tool-field">
+      <label for="ip-hex">16進数 (HEX)</label>
+      <input type="text" id="ip-hex" readonly class="tool-out">
+    </div>
+    <p class="tool-status" id="ip-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/ip-converter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

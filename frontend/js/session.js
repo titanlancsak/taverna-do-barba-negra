@@ -127,7 +127,13 @@ function buildNav() {
     ['テキストシャドウ', `${prefix}text-shadow.html`],
     ['ニューモーフィズム', `${prefix}neumorphism.html`],
     ['グラスモーフィズム', `${prefix}glassmorphism.html`],
-    ['HEX不透明度', `${prefix}hex-opacity.html`]
+    ['HEX不透明度', `${prefix}hex-opacity.html`],
+    ['IPアドレス変換', `${prefix}ip-converter.html`],
+    ['URLパーサー', `${prefix}url-parser.html`],
+    ['HTTPステータスコード', `${prefix}http-status.html`],
+    ['MIMEタイプ検索', `${prefix}mime-lookup.html`],
+    ['MACアドレス生成', `${prefix}mac-generator.html`],
+    ['ユーザーエージェント解析', `${prefix}user-agent-parser.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado

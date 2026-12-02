@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ユーザーエージェント解析 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🕵️">ユーザーエージェント解析</h2>
+    <p>ユーザーエージェント文字列を解析します。</p>
+
+    <div class="tool-field">
+      <label for="ua-input">入力</label>
+      <textarea id="ua-input" rows="3" spellcheck="false" placeholder="Mozilla/5.0 ..."></textarea>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="ua-mine">自分のUA</button>
+      <button type="button" id="ua-copy" class="btn-ghost">コピー</button>
+    </div>
+
+    <div class="tool-field">
+      <label for="ua-output">結果</label>
+      <textarea id="ua-output" rows="6" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <p class="tool-status" id="ua-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/user-agent-parser.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
