@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSSノイズ生成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🌫️">CSSノイズ生成</h2>
+    <p>小さなSVGで粒状のテクスチャを作ります。</p>
+
+    <div class="tool-preview" id="cn-box"></div>
+
+    <div class="tool-field">
+      <label for="cn-opacity">不透明度</label>
+      <div class="range-row"><input type="range" id="cn-opacity" min="2" max="60" value="18"><span class="range-val" id="cn-opacity-val">18%</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="cn-freq">粗さ</label>
+      <div class="range-row"><input type="range" id="cn-freq" min="20" max="120" value="80"><span class="range-val" id="cn-freq-val">0.80</span></div>
+    </div>
+
+    <div class="tool-field">
+      <label for="cn-css">結果</label>
+      <textarea id="cn-css" rows="4" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="cn-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="cn-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/css-noise.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

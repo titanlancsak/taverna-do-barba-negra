@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSSボタン生成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔘">CSSボタン生成</h2>
+    <p>ボタンのスタイルを作ってCSSをコピーします。</p>
+
+    <div class="tool-preview center"><button type="button" id="cb-demo" class="btn-demo">Button</button></div>
+
+    <div class="tool-field">
+      <label for="cb-text">テキスト</label>
+      <input type="text" id="cb-text" value="Button">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field"><label for="cb-bg">背景色</label><input type="color" id="cb-bg" value="#f2a65c"></div>
+      <div class="tool-field"><label for="cb-fg">文字色</label><input type="color" id="cb-fg" value="#1b1738"></div>
+      <div class="tool-field grow"><label for="cb-style">スタイル</label>
+        <select id="cb-style">
+          <option value="solid">Solid</option>
+          <option value="outline">Outline</option>
+          <option value="soft">Soft</option>
+          <option value="neo">Neo</option>
+        </select>
+      </div>
+    </div>
+    <div class="tool-field">
+      <label for="cb-radius">半径</label>
+      <div class="range-row"><input type="range" id="cb-radius" min="0" max="40" value="10"><span class="range-val" id="cb-radius-val">10px</span></div>
+    </div>
+
+    <div class="tool-field">
+      <label for="cb-css">結果</label>
+      <textarea id="cb-css" rows="12" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="cb-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="cb-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/css-button.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

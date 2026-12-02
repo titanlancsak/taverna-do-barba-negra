@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSSブロブ生成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🫠">CSSブロブ生成</h2>
+    <p>border-radiusだけで有機的な形を作ります。</p>
+
+    <div class="tool-preview center"><div class="gen-box" id="bl-box"></div></div>
+
+    <div class="tool-field">
+      <label for="bl-var">ばらつき</label>
+      <div class="range-row"><input type="range" id="bl-var" min="5" max="45" value="25"><span class="range-val" id="bl-var-val">25%</span></div>
+    </div>
+    <button type="button" id="bl-random" class="btn-ghost">ランダム</button>
+
+    <div class="tool-field">
+      <label for="bl-css">結果</label>
+      <textarea id="bl-css" rows="2" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="bl-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="bl-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/css-blob.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

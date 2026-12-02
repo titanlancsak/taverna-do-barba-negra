@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSSパターン生成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔲">CSSパターン生成</h2>
+    <p>ドット・グリッド・ストライプなどをCSSで作ります。</p>
+
+    <div class="tool-preview" id="cp-box"></div>
+
+    <div class="tool-row">
+      <div class="tool-field grow"><label for="cp-type">タイプ</label>
+        <select id="cp-type">
+          <option value="dots">ドット</option>
+          <option value="grid">グリッド</option>
+          <option value="stripes">ストライプ</option>
+          <option value="checks">チェック</option>
+        </select>
+      </div>
+      <div class="tool-field"><label for="cp-fg">前景色</label><input type="color" id="cp-fg" value="#f2a65c"></div>
+      <div class="tool-field"><label for="cp-bg">背景色</label><input type="color" id="cp-bg" value="#1b1738"></div>
+    </div>
+    <div class="tool-field">
+      <label for="cp-size">サイズ</label>
+      <div class="range-row"><input type="range" id="cp-size" min="8" max="60" value="24"><span class="range-val" id="cp-size-val">24px</span></div>
+    </div>
+
+    <div class="tool-field">
+      <label for="cp-css">結果</label>
+      <textarea id="cp-css" rows="5" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="cp-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="cp-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/css-pattern.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

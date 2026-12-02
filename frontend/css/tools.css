@@ -3075,3 +3075,8 @@ main.tool-page input[type="file"]::file-selector-button {
 @keyframes timer-flash { 50% { opacity: 0.3; } }
 #bc-svg { width: 100%; max-height: 220px; margin: 10px 0; }
 #wq-image { display: block; max-width: 240px; margin: 10px auto; border-radius: var(--radius-sm); }
+
+/* ----- Geradores CSS (botão, blob, neo, pattern, mesh, noise) ----- */
+.tool-preview.center { display: flex; align-items: center; justify-content: center; min-height: 200px; }
+.gen-box { width: 170px; height: 170px; background: var(--accent); border-radius: 14px; }
+.btn-demo { padding: 10px 22px; font-weight: 600; cursor: pointer; font-size: 1rem; }

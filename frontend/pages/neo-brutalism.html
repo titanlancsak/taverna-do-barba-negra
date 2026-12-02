@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ネオブルータリズム生成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🟥">ネオブルータリズム生成</h2>
+    <p>太い枠線と硬い影のカードを作ります。</p>
+
+    <div class="tool-preview center"><div class="gen-box" id="nb-box"></div></div>
+
+    <div class="tool-row">
+      <div class="tool-field"><label for="nb-bg">背景色</label><input type="color" id="nb-bg" value="#f2a65c"></div>
+      <div class="tool-field"><label for="nb-border">枠線色</label><input type="color" id="nb-border" value="#111111"></div>
+    </div>
+    <div class="tool-field">
+      <label for="nb-bw">枠線の太さ</label>
+      <div class="range-row"><input type="range" id="nb-bw" min="1" max="8" value="3"><span class="range-val" id="nb-bw-val">3px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="nb-offset">オフセット</label>
+      <div class="range-row"><input type="range" id="nb-offset" min="0" max="16" value="6"><span class="range-val" id="nb-offset-val">6px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="nb-radius">半径</label>
+      <div class="range-row"><input type="range" id="nb-radius" min="0" max="30" value="4"><span class="range-val" id="nb-radius-val">4px</span></div>
+    </div>
+
+    <div class="tool-field">
+      <label for="nb-css">結果</label>
+      <textarea id="nb-css" rows="7" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="nb-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="nb-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/neo-brutalism.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
