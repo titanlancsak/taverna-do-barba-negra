@@ -2581,3 +2581,183 @@ textarea:focus,
 @media (max-width: 640px) {
   .diff-inputs { grid-template-columns: 1fr; }
 }
+
+/* ============================================================================
+   CASCA UNIFICADA DAS FERRAMENTAS  —  <main class="tool-page">
+   Só usa tokens já existentes (indigo/apricot/olive): não troca a paleta.
+   Eleva cada ferramenta a um "card" com cabeçalho + ícone, deixando todas
+   as páginas de tool com o mesmo visual caprichado.
+   ========================================================================== */
+main.tool-page {
+  max-width: 680px;
+  width: 100%;
+  margin: 34px auto 56px;
+  padding: 30px 32px 34px;
+  background: var(--surface);
+  backdrop-filter: blur(10px) saturate(120%);
+  -webkit-backdrop-filter: blur(10px) saturate(120%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+/* Cabeçalho: ícone num "chip" + título */
+main.tool-page > h2 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 6px;
+  font-size: 1.55rem;
+  line-height: 1.2;
+}
+main.tool-page > h2[data-icon]::before {
+  content: attr(data-icon);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 46px;
+  height: 46px;
+  font-size: 1.35rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-hover);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Subtítulo = primeiro <p> logo após o título */
+main.tool-page > h2 + p {
+  margin: 0 0 24px;
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+/* Rótulos dos campos (só os <label> diretos de .tool-field, para não mexer
+   nos layouts inline de páginas antigas — color-picker, password-generator…) */
+main.tool-page .tool-field > label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin: 4px 0 7px;
+}
+
+/* Campos ocupam a largura do card */
+main.tool-page textarea,
+main.tool-page input:not([type="file"]):not([type="checkbox"]):not([type="radio"]),
+main.tool-page select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 13px;
+}
+main.tool-page textarea { resize: vertical; line-height: 1.5; min-height: 96px; }
+
+/* Grupo de campo com espaçamento vertical uniforme */
+main.tool-page .tool-field { margin-bottom: 16px; }
+
+/* Linha de opções (flags, tamanho, algoritmo…) */
+.tool-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+.tool-row > .tool-field { margin-bottom: 0; }
+.tool-row .grow { flex: 1 1 160px; }
+
+/* Resultado monoespaçado (readonly) */
+.tool-out,
+main.tool-page textarea.tool-out {
+  font-family: var(--font-mono, 'Courier New', monospace);
+  font-size: 0.92rem;
+  background: rgba(19, 16, 38, 0.72);
+}
+
+/* Bloco de resultado "renderizado" (JWT, matches…) */
+.tool-result {
+  margin-top: 6px;
+  padding: 14px 16px;
+  background: rgba(19, 16, 38, 0.72);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono, 'Courier New', monospace);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-x: auto;
+  color: var(--text);
+}
+.tool-result:empty { display: none; }
+
+/* Marca de uma correspondência (regex) dentro do texto */
+.tool-result mark,
+.re-hit {
+  background: rgba(242, 166, 92, 0.28);
+  color: var(--text);
+  border-radius: 3px;
+  padding: 0 1px;
+}
+
+/* Status / mensagens (sucesso em oliva, erro em coral) */
+main.tool-page #status-message,
+.tool-status {
+  min-height: 1.25em;
+  margin: 12px 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-2);
+}
+.tool-status.error { color: #fca5a5; }
+
+/* Botão secundário (limpar/copiar) — superfície, não dourado */
+.btn-ghost {
+  background: var(--surface-hover) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: none !important;
+}
+.btn-ghost:hover:not(:disabled) {
+  background: rgba(58, 50, 104, 0.85) !important;
+  border-color: var(--border-strong) !important;
+  color: var(--accent) !important;
+}
+
+/* Botões dentro da casca: padding confortável */
+main.tool-page .tool-actions button { padding: 10px 20px; }
+
+/* "Chips" de flags (regex) */
+.flag-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.flag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: var(--pill);
+  background: var(--surface-hover);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  user-select: none;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.flag-chip input { width: auto !important; margin: 0; }
+.flag-chip:has(input:checked) {
+  background: rgba(242, 166, 92, 0.16);
+  border-color: var(--border-strong);
+  color: var(--accent);
+}
+
+/* Linhas de saída do conversor de base */
+.nb-grid { display: grid; gap: 14px; }
+
+@media (max-width: 560px) {
+  main.tool-page { padding: 22px 18px 26px; margin: 20px auto 40px; }
+  main.tool-page > h2 { font-size: 1.3rem; }
+}

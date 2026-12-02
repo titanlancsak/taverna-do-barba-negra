@@ -60,7 +60,13 @@ function buildNav() {
     ['ハッシュジェネレーター', `${prefix}hash-generator.html`],
     ['大文字・小文字変換', `${prefix}case-converter.html`],
     ['Lorem Ipsum ジェネレーター', `${prefix}lorem-ipsum.html`],
-    ['差分チェッカー', `${prefix}diff-checker.html`]
+    ['差分チェッカー', `${prefix}diff-checker.html`],
+    ['正規表現テスター', `${prefix}regex-tester.html`],
+    ['JWTデコーダー', `${prefix}jwt-decoder.html`],
+    ['URLエンコーダー', `${prefix}url-encoder.html`],
+    ['HTMLエンティティ変換', `${prefix}html-encoder.html`],
+    ['Nano ID ジェネレーター', `${prefix}nano-id.html`],
+    ['基数変換', `${prefix}number-base.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado

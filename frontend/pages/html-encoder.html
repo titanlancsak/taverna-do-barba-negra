@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTMLエンティティ変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🏷️">HTMLエンティティ変換</h2>
+    <p>HTMLの特殊文字をエンティティに変換・復元します。</p>
+
+    <div class="tool-field">
+      <label for="html-input">入力</label>
+      <textarea id="html-input" rows="4" placeholder="<div class=&quot;x&quot;> 5 &gt; 3 </div>" spellcheck="false"></textarea>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="html-encode">エンコード</button>
+      <button type="button" id="html-decode">デコード</button>
+      <button type="button" id="html-clear" class="btn-ghost">クリア</button>
+    </div>
+
+    <p class="tool-status" id="html-status"></p>
+
+    <div class="tool-field">
+      <label for="html-output">結果</label>
+      <textarea id="html-output" rows="4" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="html-copy" class="btn-ghost">コピー</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/html-encoder.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

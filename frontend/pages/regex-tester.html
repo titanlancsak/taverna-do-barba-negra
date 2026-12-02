@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>正規表現テスター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🔍">正規表現テスター</h2>
+    <p>正規表現をテストして一致を強調表示します。</p>
+
+    <div class="tool-field">
+      <label for="re-pattern">パターン</label>
+      <input type="text" id="re-pattern" placeholder="\d+" spellcheck="false">
+    </div>
+
+    <div class="tool-field">
+      <label>フラグ</label>
+      <div class="flag-chips">
+        <label class="flag-chip"><input type="checkbox" value="g" checked> g</label>
+        <label class="flag-chip"><input type="checkbox" value="i"> i</label>
+        <label class="flag-chip"><input type="checkbox" value="m"> m</label>
+        <label class="flag-chip"><input type="checkbox" value="s"> s</label>
+        <label class="flag-chip"><input type="checkbox" value="u"> u</label>
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label for="re-text">テスト文字列</label>
+      <textarea id="re-text" rows="7" spellcheck="false"></textarea>
+    </div>
+
+    <p class="tool-status" id="re-status"><span>0</span> <span>一致</span></p>
+    <div class="tool-result" id="re-output" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/regex-tester.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
