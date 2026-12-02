@@ -1,12 +1,19 @@
 /* ============================================================================
    Dashboard da home (launcher de ferramentas). Usa os tokens de style.css.
    ========================================================================== */
-/* Página completa de ferramentas (pages/tools.html) */
-#all-tools {
-  max-width: 1100px;
-  margin: 0 auto 8px;
-  padding: 0 16px;
+/* Página completa de ferramentas (pages/tools.html): ocupa a página toda */
+main.tools-page-main {
+  max-width: none;
+  width: 100%;
+  text-align: left;
 }
+#all-tools {
+  max-width: none;
+  margin: 0;
+  padding: 8px clamp(16px, 4vw, 56px) 32px;
+}
+/* Na página completa o hero não precisa de tanta altura */
+#all-tools .tv-hero { padding: 28px 16px 24px; }
 
 /* ----- Hero ----- */
 .tv-hero {
