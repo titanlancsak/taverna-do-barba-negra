@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVGインスペクター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔎">SVGインスペクター</h2>
+    <p>viewBox・寸法・要素数・安全性を確認します。</p>
+
+    <div class="tool-field">
+      <label for="si-input">SVGコード</label>
+      <textarea id="si-input" rows="5" class="tool-out" spellcheck="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><circle cx="50" cy="50" r="40" fill="#f2a65c"/><rect x="10" y="10" width="20" height="20" fill="#e05780"/></svg></textarea>
+    </div>
+
+    <div class="tool-field">
+      <label>レポート</label>
+      <div class="kv-list svg-report" id="si-out"></div>
+    </div>
+    <p class="tool-status" id="si-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/svg-inspector.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

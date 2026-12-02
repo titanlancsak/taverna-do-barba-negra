@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVGビューア - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="👁️">SVGビューア</h2>
+    <p>SVGコードを安全にプレビューします（スクリプトは除去）。</p>
+
+    <div class="tool-field">
+      <label for="sv-input">SVGコード</label>
+      <textarea id="sv-input" rows="5" class="tool-out" spellcheck="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#f2a65c"/></svg></textarea>
+    </div>
+
+    <div class="tool-field">
+      <label>プレビュー</label>
+      <div class="tool-preview center" id="sv-preview"></div>
+    </div>
+    <p class="tool-status" id="sv-info"></p>
+    <p class="tool-status" id="sv-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/svg-viewer.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文字・絵文字ファビコン - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔠">文字・絵文字ファビコン</h2>
+    <p>文字・イニシャル・絵文字からファビコンを作成します。</p>
+
+    <div class="tool-field">
+      <label for="fv-text">文字</label>
+      <input type="text" id="fv-text" value="B" maxlength="4">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field"><label for="fv-bg">背景色</label><input type="color" id="fv-bg" value="#1b1738"></div>
+      <div class="tool-field"><label for="fv-fg">文字色</label><input type="color" id="fv-fg" value="#f2a65c"></div>
+      <div class="tool-field grow"><label for="fv-shape">形</label>
+        <select id="fv-shape">
+          <option value="rounded">角丸</option>
+          <option value="circle">丸</option>
+          <option value="square">四角</option>
+        </select>
+      </div>
+      <div class="tool-field"><label for="fv-size">サイズ</label>
+        <select id="fv-size">
+          <option value="256">256</option>
+          <option value="128">128</option>
+          <option value="64">64</option>
+          <option value="32">32</option>
+        </select>
+      </div>
+    </div>
+
+    <canvas id="fv-canvas" class="tool-canvas" style="max-width:180px"></canvas>
+    <a id="fv-download"><button type="button" class="btn-ghost">ダウンロード</button></a>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/favicon-letter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

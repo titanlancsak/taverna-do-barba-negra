@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVG最適化 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🧹">SVG最適化</h2>
+    <p>コメントやエディタのメタデータを削除して軽量化します。</p>
+
+    <div class="tool-field">
+      <label for="so-input">SVGコード</label>
+      <textarea id="so-input" rows="6" class="tool-out" spellcheck="false"><?xml version="1.0"?>
+<!-- made with an editor -->
+<svg xmlns="http://www.w3.org/2000/svg"  xmlns:inkscape="http://www.inkscape.org/ns"  viewBox="0 0 100 100">
+  <metadata>junk</metadata>
+  <circle cx="50" cy="50" r="40" inkscape:label="a"  fill="#f2a65c"/>
+</svg></textarea>
+    </div>
+
+    <div class="tool-field">
+      <label for="so-output">結果</label>
+      <textarea id="so-output" rows="4" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <p class="tool-status" id="so-stat"></p>
+    <button type="button" id="so-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="so-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/svg-optimizer.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

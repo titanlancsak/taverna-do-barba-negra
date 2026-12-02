@@ -27,6 +27,12 @@ if (!window.TAVERNA_TOOLS_META) {
   // Metadados por nome de arquivo (sem .html). cat precisa existir em CATEGORIES.
   window.TAVERNA_TOOLS_META = {
     'image-converter':   { cat: 'media',   icon: '🖼️', desc: '画像フォーマットを変換' },
+    'svg-viewer':        { cat: 'media',   icon: '👁️', desc: 'SVGを安全に表示' },
+    'svg-optimizer':     { cat: 'media',   icon: '🧹', desc: 'SVGを軽量化' },
+    'svg-to-png':        { cat: 'media',   icon: '📸', desc: 'SVGを画像に変換' },
+    'svg-inspector':     { cat: 'media',   icon: '🔎', desc: 'SVGを解析' },
+    'placeholder-image': { cat: 'media',   icon: '🏞️', desc: 'ダミー画像を作成' },
+    'favicon-letter':    { cat: 'media',   icon: '🔠', desc: 'ファビコンを作成' },
     'video-downloader':  { cat: 'media',   icon: '🎬', desc: '動画・音声をダウンロード' },
     'audio-converter':   { cat: 'media',   icon: '🎵', desc: '音声フォーマットを変換' },
     'music-player':      { cat: 'media',   icon: '🎧', desc: '音楽を再生' },

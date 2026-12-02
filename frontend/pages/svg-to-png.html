@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVGをPNGに変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="📸">SVGをPNGに変換</h2>
+    <p>SVGを好きなサイズのPNG画像に変換します。</p>
+
+    <div class="tool-field">
+      <label for="sp-input">SVGコード</label>
+      <textarea id="sp-input" rows="5" class="tool-out" spellcheck="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1b1738"/><circle cx="50" cy="50" r="30" fill="#f2a65c"/></svg></textarea>
+    </div>
+    <div class="tool-field">
+      <label for="sp-w">幅</label>
+      <input type="number" id="sp-w" value="512" min="1" max="4096">
+    </div>
+    <button type="button" id="sp-render">変換</button>
+
+    <canvas id="sp-canvas" class="tool-canvas"></canvas>
+    <a id="sp-download" style="display:none"><button type="button" class="btn-ghost">ダウンロード</button></a>
+    <p class="tool-status" id="sp-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/svg-to-png.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

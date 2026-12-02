@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プレースホルダー画像 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🏞️">プレースホルダー画像</h2>
+    <p>好きなサイズのダミー画像を作成します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow"><label for="pi-w">幅</label><input type="number" id="pi-w" value="600" min="1" max="4096"></div>
+      <div class="tool-field grow"><label for="pi-h">高さ</label><input type="number" id="pi-h" value="400" min="1" max="4096"></div>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field"><label for="pi-bg">背景色</label><input type="color" id="pi-bg" value="#2a2350"></div>
+      <div class="tool-field"><label for="pi-fg">文字色</label><input type="color" id="pi-fg" value="#f2a65c"></div>
+      <div class="tool-field grow"><label for="pi-fmt">フォーマット</label>
+        <select id="pi-fmt">
+          <option value="png">PNG</option>
+          <option value="jpg">JPG</option>
+          <option value="webp">WebP</option>
+          <option value="svg">SVG</option>
+        </select>
+      </div>
+    </div>
+    <div class="tool-field">
+      <label for="pi-text">テキスト</label>
+      <input type="text" id="pi-text" placeholder="600×400">
+    </div>
+
+    <canvas id="pi-canvas" class="tool-canvas"></canvas>
+    <a id="pi-download"><button type="button" class="btn-ghost">ダウンロード</button></a>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/placeholder-image.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

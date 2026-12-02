@@ -40,6 +40,12 @@ function buildNav() {
   // Ferramentas (menu da direita) — sempre disponíveis
   const tools = [
     ['画像コンバーター', `${prefix}image-converter.html`],
+    ['SVGビューア', `${prefix}svg-viewer.html`],
+    ['SVG最適化', `${prefix}svg-optimizer.html`],
+    ['SVGをPNGに変換', `${prefix}svg-to-png.html`],
+    ['SVGインスペクター', `${prefix}svg-inspector.html`],
+    ['プレースホルダー画像', `${prefix}placeholder-image.html`],
+    ['文字・絵文字ファビコン', `${prefix}favicon-letter.html`],
     ['動画・音声ダウンローダー', `${prefix}video-downloader.html`],
     ['音声コンバーター', `${prefix}audio-converter.html`],
     ['音楽プレーヤー', `${prefix}music-player.html`],
