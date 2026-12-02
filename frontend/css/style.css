@@ -44,9 +44,11 @@
   box-sizing: border-box;
 }
 
-html, body {
+html {
   height: 100%;
 }
+/* body cresce com o conteúdo (min-height, não height) para que o header
+   `position: sticky` grude de verdade ao rolar, não só por uma tela. */
 
 html {
   /* fundo premium fixo (atrás de tudo); o vídeo do perfil cobre isso quando existe */

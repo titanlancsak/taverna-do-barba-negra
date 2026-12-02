@@ -303,12 +303,19 @@ main.home-main {
   .home-tools { position: static; justify-self: stretch; width: auto; }
 }
 
-/* ----- Filtro por categoria (pages/tools.html) ----- */
+/* ----- Filtro por categoria (pages/tools.html) — fixo ao rolar ----- */
 .tv-catnav {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  position: sticky;
+  top: 64px; /* fallback; ajustado p/ a altura real do header via JS */
+  z-index: 15;
   margin: 4px 0 24px;
+  padding: 12px 0;
+  background: rgba(27, 23, 56, 0.92);
+  backdrop-filter: blur(10px) saturate(120%);
+  -webkit-backdrop-filter: blur(10px) saturate(120%);
 }
 .tv-catchip {
   display: inline-flex;

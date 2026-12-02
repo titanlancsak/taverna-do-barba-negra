@@ -111,6 +111,14 @@
 
     fullRoot.innerHTML = html;
     wire(fullRoot);
+    positionCatnav();
+  }
+
+  // Ancora a barra de filtro logo abaixo do header fixo (altura real).
+  function positionCatnav() {
+    const nav = fullRoot && fullRoot.querySelector('.tv-catnav');
+    const header = document.querySelector('header');
+    if (nav && header) nav.style.top = header.offsetHeight + 'px';
   }
 
   // ---- Modo compacto (home) ----
@@ -175,5 +183,10 @@
     });
   }
 
-  if (fullRoot) renderFull(); else renderCompact();
+  if (fullRoot) {
+    renderFull();
+    window.addEventListener('resize', positionCatnav);
+  } else {
+    renderCompact();
+  }
 })();
