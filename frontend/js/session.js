@@ -151,7 +151,13 @@ function buildNav() {
     ['ROT13', `${prefix}rot13.html`],
     ['シーザー暗号', `${prefix}caesar-cipher.html`],
     ['NATOフォネティック', `${prefix}nato-phonetic.html`],
-    ['Leet変換', `${prefix}leetspeak.html`]
+    ['Leet変換', `${prefix}leetspeak.html`],
+    ['年齢計算', `${prefix}age-calculator.html`],
+    ['日付計算', `${prefix}date-add.html`],
+    ['カウントダウン', `${prefix}countdown.html`],
+    ['BMI計算機', `${prefix}bmi-calculator.html`],
+    ['比の簡約', `${prefix}ratio-simplifier.html`],
+    ['期間変換', `${prefix}duration-converter.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado
