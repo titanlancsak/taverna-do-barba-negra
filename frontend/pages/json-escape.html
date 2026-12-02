@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSONエスケープ - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🪢">JSONエスケープ</h2>
+    <p>文字列をJSON用にエスケープ・復元します。</p>
+
+    <div class="tool-field">
+      <label for="je-input">入力</label>
+      <textarea id="je-input" rows="5" spellcheck="false"></textarea>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="je-escape">エスケープ</button>
+      <button type="button" id="je-unescape">復元</button>
+      <button type="button" id="je-clear" class="btn-ghost">クリア</button>
+    </div>
+
+    <div class="tool-field">
+      <label for="je-output">結果</label>
+      <textarea id="je-output" rows="5" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="je-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="je-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/json-escape.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

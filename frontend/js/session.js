@@ -115,7 +115,13 @@ function buildNav() {
     ['アクセント除去', `${prefix}remove-accents.html`],
     ['テキスト繰り返し', `${prefix}text-repeat.html`],
     ['検索と置換', `${prefix}find-replace.html`],
-    ['空白の整理', `${prefix}whitespace-cleaner.html`]
+    ['空白の整理', `${prefix}whitespace-cleaner.html`],
+    ['カラー変換', `${prefix}color-converter.html`],
+    ['クエリ文字列パーサー', `${prefix}query-string.html`],
+    ['JSONエスケープ', `${prefix}json-escape.html`],
+    ['HTML→テキスト', `${prefix}html-to-text.html`],
+    ['Unicodeインスペクター', `${prefix}unicode-inspector.html`],
+    ['JSONキーのソート', `${prefix}json-sort-keys.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado

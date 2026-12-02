@@ -313,9 +313,7 @@ main.home-main {
   z-index: 15;
   margin: 4px 0 24px;
   padding: 12px 0;
-  background: rgba(27, 23, 56, 0.92);
-  backdrop-filter: blur(10px) saturate(120%);
-  -webkit-backdrop-filter: blur(10px) saturate(120%);
+  background: transparent; /* sem retângulo/contorno; os chips flutuam */
 }
 .tv-catchip {
   display: inline-flex;
@@ -323,7 +321,7 @@ main.home-main {
   gap: 7px;
   padding: 8px 14px;
   border-radius: var(--pill);
-  background: var(--surface);
+  background: var(--surface-solid);
   border: 1px solid var(--border);
   color: var(--text-dim);
   font-family: inherit;

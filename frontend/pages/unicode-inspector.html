@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unicodeインスペクター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🔣">Unicodeインスペクター</h2>
+    <p>各文字のコードポイントとUTF-8を表示します。</p>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="ui-input">入力</label>
+        <textarea id="ui-input" rows="9" spellcheck="false" placeholder="Aあ🏴‍☠️"></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="ui-output">結果</label>
+        <textarea id="ui-output" rows="9" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="ui-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="ui-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="ui-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/unicode-inspector.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

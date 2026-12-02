@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML→テキスト - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="📰">HTML→テキスト</h2>
+    <p>HTMLタグを除去してテキストにします。</p>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="ht-input">入力</label>
+        <textarea id="ht-input" rows="9" spellcheck="false" placeholder="<p>Olá <b>mundo</b></p>"></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="ht-output">結果</label>
+        <textarea id="ht-output" rows="9" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="ht-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="ht-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="ht-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/html-to-text.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

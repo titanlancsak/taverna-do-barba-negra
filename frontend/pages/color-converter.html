@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カラー変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🖍️">カラー変換</h2>
+    <p>HEX・RGB・HSLを相互変換します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field">
+        <label for="co-pick">色</label>
+        <input type="color" id="co-pick" value="#f2a65c">
+      </div>
+      <div class="tool-field grow">
+        <label for="co-hex">HEX</label>
+        <input type="text" id="co-hex" value="#f2a65c" class="tool-out" spellcheck="false">
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label for="co-rgb">RGB</label>
+      <input type="text" id="co-rgb" readonly class="tool-out">
+    </div>
+    <div class="tool-field">
+      <label for="co-hsl">HSL</label>
+      <input type="text" id="co-hsl" readonly class="tool-out">
+    </div>
+    <p class="tool-status" id="co-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/color-converter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
