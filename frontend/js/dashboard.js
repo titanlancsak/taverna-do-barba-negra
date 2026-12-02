@@ -1,20 +1,33 @@
 /* ============================================================================
-   Dashboard da home — launcher de ferramentas estilo Jellykit.
-   Renderiza em #tool-dashboard: hero + busca (⌘K), favoritos, recentes e
-   as categorias com contadores. Só roda na index.
+   Launcher de ferramentas. Dois modos:
+   - COMPACTO (#tool-dashboard, na home): poucas ferramentas em destaque na
+     coluna esquerda + link "すべてのツール →" para a página completa.
+   - COMPLETO (#all-tools, em pages/tools.html): hero + favoritos + recentes +
+     todas as categorias com contadores.
    Depende de tools-data.js (catálogo/favoritos/recentes) e de
    window.TAVERNA_NAV (session.js, já setado de forma síncrona).
    ========================================================================== */
 (function () {
-  const root = document.getElementById('tool-dashboard');
+  const fullRoot = document.getElementById('all-tools');
+  const miniRoot = document.getElementById('tool-dashboard');
+  const root = fullRoot || miniRoot;
   if (!root || typeof window.tavernaGetCatalog !== 'function') return;
 
   const CAT_ORDER = ['media', 'network', 'dev', 'learn', 'utility', 'security', 'text', 'design', 'sns'];
+  const MINI_MAX = 7;
 
   function catalog() { return window.tavernaGetCatalog(); }
   function byBase(base) { return catalog().find((t) => t.base === base); }
 
-  // Card de uma ferramenta. `faded` deixa a estrela só aparecer no hover.
+  // Caminho para as ferramentas (ex.: "pages/" na home, "" dentro de pages/).
+  function toolsPrefix() {
+    const all = catalog();
+    if (!all.length) return 'pages/';
+    const h = all[0].href;
+    return h.slice(0, h.lastIndexOf('/') + 1);
+  }
+
+  // Card grande (página completa). `faded` deixa a estrela só no hover.
   function card(tool) {
     const cats = window.TAVERNA_CATEGORIES || {};
     const color = (cats[tool.cat] || {}).color || 'var(--accent)';
@@ -42,20 +55,31 @@
       </section>`;
   }
 
-  function render() {
+  // Linha compacta (sidebar da home).
+  function miniRow(tool) {
+    const cats = window.TAVERNA_CATEGORIES || {};
+    const color = (cats[tool.cat] || {}).color || 'var(--accent)';
+    return `
+      <a class="tv-mini" href="${tool.href}" data-base="${tool.base}" style="--card-accent:${color}">
+        <span class="tv-mini-icon">${tool.icon || '🔧'}</span>
+        <span class="tv-mini-label">${tool.label}</span>
+      </a>`;
+  }
+
+  // ---- Modo completo (pages/tools.html) ----
+  function renderFull() {
     const all = catalog();
     const cats = window.TAVERNA_CATEGORIES || {};
-
     const favs = window.tavernaFavs().map(byBase).filter(Boolean);
     const recent = window.tavernaRecent().map(byBase).filter(Boolean)
-      .filter((t) => !window.tavernaIsFav(t.base)); // não repetir o que já é favorito
+      .filter((t) => !window.tavernaIsFav(t.base));
 
     let html = `
       <div class="tv-hero">
         <p class="tv-hero-kicker">オールインワン・ツールボックス</p>
         <h1 class="tv-hero-title">必要なものすべて。<br>ブラウザの中に。</h1>
         <p class="tv-hero-sub">画像・動画・音声・ネットワーク・開発ツール。すべてここに。</p>
-        <button id="tv-search-btn" type="button">
+        <button id="tv-search-btn" type="button" class="js-tool-search">
           <span>🔍 ツールを検索…</span>
           <kbd>⌘K</kbd>
         </button>
@@ -63,39 +87,65 @@
 
     html += section('⭐ お気に入り', favs);
     html += section('🕑 最近使ったツール', recent);
-
     for (const key of CAT_ORDER) {
       const meta = cats[key];
       if (!meta) continue;
-      const tools = all.filter((t) => t.cat === key);
-      html += section(meta.label, tools, { color: meta.color });
+      html += section(meta.label, all.filter((t) => t.cat === key), { color: meta.color });
     }
 
-    root.innerHTML = html;
-    wire();
+    fullRoot.innerHTML = html;
+    wire(fullRoot);
   }
 
-  function wire() {
-    const btn = root.querySelector('#tv-search-btn');
+  // ---- Modo compacto (home) ----
+  function renderCompact() {
+    const all = catalog();
+    const favs = window.tavernaFavs().map(byBase).filter(Boolean);
+    const recent = window.tavernaRecent().map(byBase).filter(Boolean)
+      .filter((t) => !window.tavernaIsFav(t.base));
+
+    // Favoritos → recentes → começo do catálogo, sem repetir, até MINI_MAX.
+    const picked = [];
+    const seen = new Set();
+    const add = (t) => { if (t && !seen.has(t.base)) { seen.add(t.base); picked.push(t); } };
+    favs.forEach(add);
+    recent.forEach(add);
+    for (const t of all) { if (picked.length >= MINI_MAX) break; add(t); }
+
+    const html = `
+      <div class="tv-mini-head">
+        <h2 class="tv-mini-title">ツール</h2>
+        <button type="button" class="tv-mini-search js-tool-search"
+                title="ツールを検索" aria-label="ツールを検索">🔍 <kbd>⌘K</kbd></button>
+      </div>
+      <div class="tv-mini-list">${picked.slice(0, MINI_MAX).map(miniRow).join('')}</div>
+      <a class="tv-more" href="${toolsPrefix()}tools.html"><span>すべてのツール</span> →</a>`;
+
+    miniRoot.innerHTML = html;
+    wire(miniRoot);
+  }
+
+  function wire(scope) {
+    const btn = scope.querySelector('.js-tool-search');
     if (btn) btn.addEventListener('click', () => {
       if (typeof window.tavernaOpenLauncher === 'function') window.tavernaOpenLauncher();
     });
 
     // Estrela de favorito — não navega, só alterna e re-renderiza.
-    root.querySelectorAll('.tv-fav').forEach((b) => {
+    scope.querySelectorAll('.tv-fav').forEach((b) => {
       b.addEventListener('click', (e) => {
         e.preventDefault();
         e.stopPropagation();
         window.tavernaToggleFav(b.dataset.fav);
-        render();
+        (fullRoot ? renderFull : renderCompact)();
       });
     });
 
-    // Clicar no card registra como "recente" antes de navegar.
-    root.querySelectorAll('.tv-card').forEach((a) => {
+    // Clicar numa ferramenta registra como "recente" antes de navegar.
+    scope.querySelectorAll('.tv-card, .tv-mini').forEach((a) => {
       a.addEventListener('click', () => window.tavernaPushRecent(a.dataset.base));
     });
   }
 
-  render();
+  if (fullRoot) renderFull(); else renderCompact();
 })();

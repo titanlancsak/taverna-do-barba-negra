@@ -15,28 +15,35 @@
     <h1></h1>
   </header>
 
-  <main>
-    <!-- Dashboard de ferramentas (hero + categorias) montado por dashboard.js -->
-    <div id="tool-dashboard"></div>
+  <main class="home-main">
+    <div class="home-layout">
+      <!-- Coluna esquerda: ferramentas em destaque (compacto) + "ver mais" -->
+      <aside class="home-tools">
+        <div id="tool-dashboard"></div>
+      </aside>
 
-    <section id="feed-section">
-      <h2>コミュニティフィード</h2>
+      <!-- Coluna central: feed da comunidade -->
+      <div class="home-feed">
+        <section id="feed-section">
+          <h2>コミュニティフィード</h2>
 
-      <div id="post-form-box">
-        <textarea id="post-content-input" placeholder="いま何を考えていますか、海賊さん？" maxlength="1000" rows="1"></textarea>
-        <div class="post-form-actions">
-          <label for="post-media-input" class="file-label">📎 メディアを添付</label>
-          <input type="file" id="post-media-input" accept="image/*,video/*">
-          <span id="post-media-filename"></span>
-          <button id="post-submit-btn">投稿</button>
-        </div>
-        <p id="post-status-message"></p>
+          <div id="post-form-box">
+            <textarea id="post-content-input" placeholder="いま何を考えていますか、海賊さん？" maxlength="1000" rows="1"></textarea>
+            <div class="post-form-actions">
+              <label for="post-media-input" class="file-label">📎 メディアを添付</label>
+              <input type="file" id="post-media-input" accept="image/*,video/*">
+              <span id="post-media-filename"></span>
+              <button id="post-submit-btn">投稿</button>
+            </div>
+            <p id="post-status-message"></p>
+          </div>
+
+          <div id="posts-container">
+            <p>フィードを読み込み中...</p>
+          </div>
+        </section>
       </div>
-
-      <div id="posts-container">
-        <p>フィードを読み込み中...</p>
-      </div>
-    </section>
+    </div>
   </main>
 
   <footer>
