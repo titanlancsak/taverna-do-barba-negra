@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>フォントの組み合わせ - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🆎">フォントの組み合わせ</h2>
+    <p>見出しと本文のフォントの組み合わせを試します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow"><label for="fp-head">見出し</label>
+        <select id="fp-head">
+          <option value="georgia">Georgia</option>
+          <option value="helvetica">Helvetica</option>
+          <option value="system">System UI</option>
+          <option value="palatino">Palatino</option>
+          <option value="garamond">Garamond</option>
+          <option value="trebuchet">Trebuchet</option>
+          <option value="verdana">Verdana</option>
+          <option value="tahoma">Tahoma</option>
+          <option value="baskerville">Baskerville</option>
+          <option value="courier">Courier</option>
+        </select>
+      </div>
+      <div class="tool-field grow"><label for="fp-body">本文</label>
+        <select id="fp-body">
+          <option value="system">System UI</option>
+          <option value="helvetica">Helvetica</option>
+          <option value="georgia">Georgia</option>
+          <option value="verdana">Verdana</option>
+          <option value="tahoma">Tahoma</option>
+          <option value="trebuchet">Trebuchet</option>
+          <option value="palatino">Palatino</option>
+          <option value="garamond">Garamond</option>
+          <option value="baskerville">Baskerville</option>
+          <option value="courier">Courier</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label>プレビュー</label>
+      <div id="fp-demo">
+        <h3 id="fp-demo-h">Blackbeard Tavern</h3>
+        <p id="fp-demo-p">The quick brown fox jumps over the lazy dog. 素早い茶色の狐。0123456789</p>
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label for="fp-css">結果</label>
+      <textarea id="fp-css" rows="6" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="fp-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="fp-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/font-pairing.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

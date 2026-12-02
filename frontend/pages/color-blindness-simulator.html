@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>色覚シミュレーター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="👓">色覚シミュレーター</h2>
+    <p>画像が色覚特性のある人にどう見えるかを確認します。</p>
+
+    <div class="tool-field">
+      <label for="cbs-file">画像</label>
+      <input type="file" id="cbs-file" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="cbs-type">タイプ</label>
+      <select id="cbs-type">
+        <option value="normal">通常</option>
+        <option value="protanopia">1型（赤）</option>
+        <option value="deuteranopia">2型（緑）</option>
+        <option value="tritanopia">3型（青）</option>
+        <option value="achromatopsia">全色盲</option>
+      </select>
+    </div>
+
+    <canvas id="cbs-canvas" class="tool-canvas"></canvas>
+    <p class="tool-status" id="cbs-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/color-blindness-simulator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

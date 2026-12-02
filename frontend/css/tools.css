@@ -3086,3 +3086,10 @@ main.tool-page input[type="file"]::file-selector-button {
 #sv-preview, #so-preview { background: #fff; }
 #sv-preview svg { max-width: 100%; max-height: 260px; display: block; margin: 0 auto; }
 .svg-report .kv-row { font-family: var(--font-mono, monospace); }
+
+/* ----- Playground / fontes / daltonismo ----- */
+#pg-frame { width: 100%; height: 320px; border: none; border-radius: 10px; background: #fff; }
+#fo-preview, #fp-demo { background: #fff; color: #111; border-radius: 10px; padding: 16px 18px; }
+#fp-demo h3 { margin: 0 0 8px; color: #111; }
+#fp-demo p { margin: 0; color: #333; line-height: 1.5; }
+input[type="file"] { color: var(--text, #e6e1ff); font: inherit; }

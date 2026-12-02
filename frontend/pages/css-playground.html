@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSSプレイグラウンド - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🎛️">CSSプレイグラウンド</h2>
+    <p>HTMLとCSSを書いてすぐに結果を確認できます。</p>
+
+    <div class="tool-field">
+      <label for="pg-html">HTML</label>
+      <textarea id="pg-html" rows="4" class="tool-out" spellcheck="false"><div class="card">Hello Tavern 🏴‍☠️</div></textarea>
+    </div>
+    <div class="tool-field">
+      <label for="pg-css">CSS</label>
+      <textarea id="pg-css" rows="6" class="tool-out" spellcheck="false">.card {
+  padding: 24px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f2a65c, #e05780);
+  color: #fff;
+  font: 700 22px system-ui;
+}</textarea>
+    </div>
+    <div class="tool-field">
+      <label>プレビュー</label>
+      <iframe id="pg-frame" title="preview" sandbox="allow-same-origin"></iframe>
+    </div>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/css-playground.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

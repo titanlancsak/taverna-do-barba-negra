@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>フォントプレビュー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔡">フォントプレビュー</h2>
+    <p>ローカルのフォントファイルを読み込んで見本を表示します。</p>
+
+    <div class="tool-field">
+      <label for="fo-file">フォントファイル</label>
+      <input type="file" id="fo-file" accept=".ttf,.otf,.woff,.woff2,font/*">
+    </div>
+    <div class="tool-field">
+      <label for="fo-text">テキスト</label>
+      <input type="text" id="fo-text" placeholder="The quick brown fox 0123">
+    </div>
+
+    <div class="tool-field">
+      <label>プレビュー</label>
+      <div id="fo-preview"></div>
+    </div>
+    <p class="tool-status" id="fo-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/font-preview.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
