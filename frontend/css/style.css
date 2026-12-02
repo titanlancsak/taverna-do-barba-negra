@@ -225,6 +225,40 @@ header h1 {
   color: var(--accent);
 }
 
+/* Menu ツール agrupado por categoria (igual ao dashboard) */
+.nav-right .nav-panel.grouped {
+  min-width: 240px;
+  max-height: min(70vh, 560px);
+  overflow-y: auto;
+}
+.nav-cat-header {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.nav-cat-header:not(:first-child) {
+  margin-top: 2px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.nav-cat-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  box-shadow: 0 0 8px currentColor;
+}
+.nav-panel .nav-ico {
+  display: inline-block;
+  width: 1.5em;
+  text-align: center;
+}
+
 .nav-account {
   color: var(--text-faint);
   font-weight: normal;

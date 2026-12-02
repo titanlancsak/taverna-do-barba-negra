@@ -263,6 +263,57 @@ if (localStorage.getItem('taverna_token')) {
   document.body.appendChild(i18nScript);
 })();
 
+// Reorganiza o menu ツール (direita) agrupado por categoria, usando os
+// metadados de tools-data.js. Reconstrói só os filhos do painel (preserva o
+// elemento e seus listeners). Rótulos ficam em nós de texto limpos para o
+// i18n traduzir. Se não houver metadados, mantém a lista plana original.
+function groupToolsPanel() {
+  const META = window.TAVERNA_TOOLS_META;
+  const CATS = window.TAVERNA_CATEGORIES;
+  const NAV = window.TAVERNA_NAV;
+  if (!META || !CATS || !NAV) return;
+  const panel = document.querySelector('.nav-right .nav-panel');
+  if (!panel) return;
+
+  const order = ['media', 'network', 'dev', 'learn', 'utility', 'text', 'design'];
+  const byCat = {};
+  NAV.tools.forEach(([label, href]) => {
+    const b = window.tavernaBasename ? window.tavernaBasename(href) : href;
+    const meta = META[b] || {};
+    const cat = meta.cat || 'utility';
+    (byCat[cat] = byCat[cat] || []).push({ label, href, icon: meta.icon || '' });
+  });
+
+  panel.innerHTML = '';
+  panel.classList.add('grouped');
+  order.forEach((cat) => {
+    const items = byCat[cat];
+    if (!items) return;
+    const c = CATS[cat] || {};
+    const h = document.createElement('div');
+    h.className = 'nav-cat-header';
+    const dot = document.createElement('span');
+    dot.className = 'nav-cat-dot';
+    if (c.color) { dot.style.background = c.color; dot.style.color = c.color; }
+    h.appendChild(dot);
+    h.appendChild(document.createTextNode(c.label || cat));
+    panel.appendChild(h);
+    items.forEach((it) => {
+      const a = document.createElement('a');
+      a.href = it.href;
+      a.setAttribute('role', 'menuitem');
+      if (it.icon) {
+        const ic = document.createElement('span');
+        ic.className = 'nav-ico';
+        ic.textContent = it.icon;
+        a.appendChild(ic);
+      }
+      a.appendChild(document.createTextNode(it.label)); // nó limpo p/ i18n
+      panel.appendChild(a);
+    });
+  });
+}
+
 // Catálogo de ferramentas + command palette (⌘K) — em todas as páginas.
 // tools-data.js primeiro (define o catálogo/favoritos), launcher.js depois.
 (function () {
@@ -270,6 +321,7 @@ if (localStorage.getItem('taverna_token')) {
   const dataScript = document.createElement('script');
   dataScript.src = base + 'tools-data.js';
   dataScript.onload = () => {
+    groupToolsPanel(); // agrupa o menu ツール assim que os metadados chegam
     const launcher = document.createElement('script');
     launcher.src = base + 'launcher.js';
     document.body.appendChild(launcher);
