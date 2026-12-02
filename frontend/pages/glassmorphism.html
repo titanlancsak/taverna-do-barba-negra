@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>グラスモーフィズム - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🧊">グラスモーフィズム</h2>
+    <p>ガラス風（すりガラス）の効果を生成します。</p>
+
+    <div class="tool-preview glass-backdrop"><div class="glass-card" id="gm-preview">Aa</div></div>
+
+    <div class="tool-field">
+      <label for="gm-blur">ぼかし</label>
+      <div class="range-row"><input type="range" id="gm-blur" min="0" max="30" value="8"><span class="range-val" id="gm-blur-val">8px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="gm-opacity">不透明度</label>
+      <div class="range-row"><input type="range" id="gm-opacity" min="0" max="100" value="20"><span class="range-val" id="gm-opacity-val">20%</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="gm-color">色</label>
+      <input type="color" id="gm-color" value="#ffffff">
+    </div>
+
+    <div class="tool-field">
+      <label for="gm-css">結果</label>
+      <textarea id="gm-css" rows="4" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="gm-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="gm-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/glassmorphism.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

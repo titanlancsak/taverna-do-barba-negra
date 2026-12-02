@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSSフィルター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🎛️">CSSフィルター</h2>
+    <p>ぼかしや明るさなどのCSSフィルターを調整します。</p>
+
+    <div class="tool-preview"><div class="preview-box" id="cf-preview"></div></div>
+
+    <div class="tool-field">
+      <label for="cf-blur">ぼかし</label>
+      <div class="range-row"><input type="range" id="cf-blur" min="0" max="20" value="0"><span class="range-val" id="cf-blur-val">0px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="cf-bright">明るさ</label>
+      <div class="range-row"><input type="range" id="cf-bright" min="0" max="200" value="100"><span class="range-val" id="cf-bright-val">100%</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="cf-contrast">コントラスト</label>
+      <div class="range-row"><input type="range" id="cf-contrast" min="0" max="200" value="100"><span class="range-val" id="cf-contrast-val">100%</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="cf-gray">グレースケール</label>
+      <div class="range-row"><input type="range" id="cf-gray" min="0" max="100" value="0"><span class="range-val" id="cf-gray-val">0%</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="cf-sepia">セピア</label>
+      <div class="range-row"><input type="range" id="cf-sepia" min="0" max="100" value="0"><span class="range-val" id="cf-sepia-val">0%</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="cf-sat">彩度</label>
+      <div class="range-row"><input type="range" id="cf-sat" min="0" max="200" value="100"><span class="range-val" id="cf-sat-val">100%</span></div>
+    </div>
+
+    <div class="tool-field">
+      <label for="cf-css">結果</label>
+      <textarea id="cf-css" rows="2" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="cf-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="cf-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/css-filter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

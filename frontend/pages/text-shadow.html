@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>テキストシャドウ - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🅰️">テキストシャドウ</h2>
+    <p>text-shadow を調整してコードをコピーします。</p>
+
+    <div class="tool-preview"><span class="tsh-text" id="tsh-preview">Aa Bb Cc</span></div>
+
+    <div class="tool-field">
+      <label for="tsh-x">横位置</label>
+      <div class="range-row"><input type="range" id="tsh-x" min="-30" max="30" value="2"><span class="range-val" id="tsh-x-val">2px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="tsh-y">縦位置</label>
+      <div class="range-row"><input type="range" id="tsh-y" min="-30" max="30" value="2"><span class="range-val" id="tsh-y-val">2px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="tsh-blur">ぼかし</label>
+      <div class="range-row"><input type="range" id="tsh-blur" min="0" max="30" value="4"><span class="range-val" id="tsh-blur-val">4px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="tsh-color">色</label>
+      <input type="color" id="tsh-color" value="#1b1738">
+    </div>
+
+    <div class="tool-field">
+      <label for="tsh-css">結果</label>
+      <textarea id="tsh-css" rows="2" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="tsh-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="tsh-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/text-shadow.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

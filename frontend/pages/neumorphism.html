@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ニューモーフィズム - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🫧">ニューモーフィズム</h2>
+    <p>ニューモーフィズム風の影を生成します。</p>
+
+    <div class="tool-preview" id="nm-wrap"><div class="preview-box neu-box" id="nm-preview"></div></div>
+
+    <div class="tool-field">
+      <label for="nm-dist">距離</label>
+      <div class="range-row"><input type="range" id="nm-dist" min="2" max="40" value="12"><span class="range-val" id="nm-dist-val">12px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="nm-blur">ぼかし</label>
+      <div class="range-row"><input type="range" id="nm-blur" min="0" max="80" value="24"><span class="range-val" id="nm-blur-val">24px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="nm-intensity">強さ</label>
+      <div class="range-row"><input type="range" id="nm-intensity" min="1" max="50" value="15"><span class="range-val" id="nm-intensity-val">15%</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="nm-color">背景色</label>
+      <input type="color" id="nm-color" value="#e0e0e0">
+    </div>
+
+    <div class="tool-field">
+      <label for="nm-css">結果</label>
+      <textarea id="nm-css" rows="3" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+    <button type="button" id="nm-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="nm-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/neumorphism.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

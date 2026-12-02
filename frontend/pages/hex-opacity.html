@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HEX不透明度 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🫥">HEX不透明度</h2>
+    <p>色に不透明度を付けてHEX8・rgbaを生成します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field">
+        <label for="ho-color">色</label>
+        <input type="color" id="ho-color" value="#f2a65c">
+      </div>
+      <div class="tool-field grow">
+        <label for="ho-opacity">不透明度</label>
+        <div class="range-row"><input type="range" id="ho-opacity" min="0" max="100" value="50"><span class="range-val" id="ho-opacity-val">50%</span></div>
+      </div>
+    </div>
+
+    <div class="tool-preview ho-check"><div class="preview-box" id="ho-preview"></div></div>
+
+    <div class="tool-field">
+      <label for="ho-hex8">HEX8</label>
+      <input type="text" id="ho-hex8" readonly class="tool-out">
+    </div>
+    <div class="tool-field">
+      <label for="ho-rgba">RGBA</label>
+      <input type="text" id="ho-rgba" readonly class="tool-out">
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/hex-opacity.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

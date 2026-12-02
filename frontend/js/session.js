@@ -121,7 +121,13 @@ function buildNav() {
     ['JSONエスケープ', `${prefix}json-escape.html`],
     ['HTML→テキスト', `${prefix}html-to-text.html`],
     ['Unicodeインスペクター', `${prefix}unicode-inspector.html`],
-    ['JSONキーのソート', `${prefix}json-sort-keys.html`]
+    ['JSONキーのソート', `${prefix}json-sort-keys.html`],
+    ['カラーシェード', `${prefix}color-shades.html`],
+    ['CSSフィルター', `${prefix}css-filter.html`],
+    ['テキストシャドウ', `${prefix}text-shadow.html`],
+    ['ニューモーフィズム', `${prefix}neumorphism.html`],
+    ['グラスモーフィズム', `${prefix}glassmorphism.html`],
+    ['HEX不透明度', `${prefix}hex-opacity.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado

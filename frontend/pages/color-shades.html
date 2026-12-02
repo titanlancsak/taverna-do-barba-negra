@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カラーシェード - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🪜">カラーシェード</h2>
+    <p>ベースカラーから濃淡（ティント・シェード）を生成します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field">
+        <label for="cs-base">ベースカラー</label>
+        <input type="color" id="cs-base" value="#f2a65c">
+      </div>
+      <div class="tool-field">
+        <label for="cs-steps">ステップ数</label>
+        <input type="number" id="cs-steps" value="9" min="3" max="13">
+      </div>
+    </div>
+
+    <div class="pal-grid" id="cs-out"></div>
+    <p class="tool-status" id="cs-status">クリックでコピー</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/color-shades.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
