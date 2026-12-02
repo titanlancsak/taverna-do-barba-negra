@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>単語頻度 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🗒️">単語頻度</h2>
+    <p>単語ごとの出現回数を集計します。</p>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="wf-input">入力</label>
+        <textarea id="wf-input" rows="9" spellcheck="false"></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="wf-output">結果</label>
+        <textarea id="wf-output" rows="9" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="wf-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="wf-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="wf-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/word-frequency.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

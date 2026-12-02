@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>検索と置換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="♻️">検索と置換</h2>
+    <p>テキストを検索して置換します。</p>
+
+    <div class="tool-field">
+      <label for="fr-src">入力</label>
+      <textarea id="fr-src" rows="6" spellcheck="false"></textarea>
+    </div>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="fr-find">検索</label>
+        <input type="text" id="fr-find" spellcheck="false">
+      </div>
+      <div class="tool-field grow">
+        <label for="fr-repl">置換</label>
+        <input type="text" id="fr-repl" spellcheck="false">
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label>オプション</label>
+      <div class="flag-chips">
+        <label class="flag-chip"><input type="checkbox" id="fr-regex"> 正規表現</label>
+        <label class="flag-chip"><input type="checkbox" id="fr-ci"> 大文字小文字を区別しない</label>
+      </div>
+    </div>
+
+    <div class="tool-field">
+      <label for="fr-output">結果</label>
+      <textarea id="fr-output" rows="6" readonly class="tool-out" spellcheck="false"></textarea>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="fr-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="fr-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="fr-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/find-replace.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

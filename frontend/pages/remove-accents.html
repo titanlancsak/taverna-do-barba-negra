@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>アクセント除去 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="✍️">アクセント除去</h2>
+    <p>文字からアクセント記号を除去します。</p>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="ra-input">入力</label>
+        <textarea id="ra-input" rows="7" spellcheck="false" placeholder="café, naïve, São Paulo"></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="ra-output">結果</label>
+        <textarea id="ra-output" rows="7" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="ra-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="ra-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="ra-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/remove-accents.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

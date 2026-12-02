@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>テキスト繰り返し - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header>
+    <h1></h1>
+  </header>
+
+  <main class="tool-page">
+    <h2 data-icon="🔁">テキスト繰り返し</h2>
+    <p>テキストを指定回数繰り返します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field">
+        <label for="tr-count">回数</label>
+        <input type="number" id="tr-count" value="3" min="1" max="10000">
+      </div>
+      <div class="tool-field grow">
+        <label for="tr-sep">区切り文字</label>
+        <input type="text" id="tr-sep" placeholder="改行">
+      </div>
+    </div>
+
+    <div class="io-grid">
+      <div class="tool-field">
+        <label for="tr-input">入力</label>
+        <textarea id="tr-input" rows="7" spellcheck="false"></textarea>
+      </div>
+      <div class="tool-field">
+        <label for="tr-output">結果</label>
+        <textarea id="tr-output" rows="7" readonly class="tool-out" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="tool-actions">
+      <button type="button" id="tr-copy" class="btn-ghost">コピー</button>
+      <button type="button" id="tr-clear" class="btn-ghost">クリア</button>
+    </div>
+    <p class="tool-status" id="tr-status"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blackbeard Tavern</p>
+  </footer>
+
+  <script src="../js/text-repeat.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

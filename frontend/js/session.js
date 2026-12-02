@@ -109,7 +109,13 @@ function buildNav() {
     ['ファイルハッシュ', `${prefix}file-hash.html`],
     ['ファイル→Base64', `${prefix}file-to-base64.html`],
     ['Base64→ファイル', `${prefix}base64-to-file.html`],
-    ['テキスト→ファイル', `${prefix}text-to-file.html`]
+    ['テキスト→ファイル', `${prefix}text-to-file.html`],
+    ['スラッグ生成', `${prefix}slugify.html`],
+    ['単語頻度', `${prefix}word-frequency.html`],
+    ['アクセント除去', `${prefix}remove-accents.html`],
+    ['テキスト繰り返し', `${prefix}text-repeat.html`],
+    ['検索と置換', `${prefix}find-replace.html`],
+    ['空白の整理', `${prefix}whitespace-cleaner.html`]
   ];
 
   // SNS (menu da esquerda) — depende de estar logado
