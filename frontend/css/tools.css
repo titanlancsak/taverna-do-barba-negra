@@ -114,7 +114,7 @@ main.admin-page {
 }
 
 #post-form-box {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 14px;
   padding: 18px;
@@ -142,7 +142,7 @@ main.admin-page {
 }
 
 #post-content-input::placeholder {
-  color: #8a7a68;
+  color: #8882a6;
 }
 
 .post-form-actions {
@@ -176,7 +176,7 @@ main.admin-page {
 
 #post-media-filename {
   font-size: 12px;
-  color: #8a7a68;
+  color: #8882a6;
   margin-left: 6px;
 }
 
@@ -204,12 +204,12 @@ main.admin-page {
 
 #post-status-message {
   font-size: 13px;
-  color: #e0703f;
+  color: #e5565b;
   margin-top: 8px;
 }
 
 .post-card {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 14px;
   padding: 16px;
@@ -241,7 +241,7 @@ main.admin-page {
 
 .post-date {
   font-size: 12px;
-  color: #8a7a68;
+  color: #8882a6;
 }
 
 .post-content {
@@ -285,7 +285,7 @@ main.admin-page {
 }
 
 .post-actions button.liked {
-  color: #e0703f;
+  color: #e5565b;
   font-weight: bold;
 }
 .like-btn {
@@ -371,7 +371,7 @@ main.admin-page {
 .comment-delete-btn {
   background: none;
   border: none;
-  color: #8a7a68;
+  color: #8882a6;
   cursor: pointer;
   font-size: 12px;
   margin-left: 8px;
@@ -380,13 +380,13 @@ main.admin-page {
 }
 
 .comment-delete-btn:hover {
-  background-color: #e0703f;
+  background-color: #e5565b;
   color: #fff;
 }
 
 .post-delete-btn {
   margin-left: auto;
-  color: #8a7a68 !important;
+  color: #8882a6 !important;
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -400,7 +400,7 @@ main.admin-page {
 }
 
 .post-delete-btn:hover {
-  background-color: #e0703f !important;
+  background-color: #e5565b !important;
   color: #fff !important;
 }
 
@@ -434,14 +434,14 @@ main.admin-page {
 #add-friend-status {
   width: 100%;
   font-size: 13px;
-  color: #e0703f;
+  color: #e5565b;
 }
 
 .friend-card, .request-card {
   display: flex;
   align-items: center;
   gap: 12px;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 10px;
   padding: 12px;
@@ -467,7 +467,7 @@ main.admin-page {
 
 .friend-course {
   font-size: 12px;
-  color: #8a7a68;
+  color: #8882a6;
 }
 
 .request-actions {
@@ -508,7 +508,7 @@ main.admin-page {
   padding: 10px;
   border-radius: 10px;
   cursor: pointer;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   margin-bottom: 8px;
 }
@@ -538,7 +538,7 @@ main.admin-page {
 
 .conversation-preview {
   font-size: 12px;
-  color: #8a7a68;
+  color: #8882a6;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -561,7 +561,7 @@ main.admin-page {
   right: 20px;
   width: 320px;
   height: 440px;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 16px;
   display: flex;
@@ -659,7 +659,7 @@ main.admin-page {
   position: absolute;
   top: -6px;
   right: -6px;
-  background-color: #e0703f;
+  background-color: #e5565b;
   color: #fff;
   border: none;
   border-radius: 50%;
@@ -723,7 +723,7 @@ main.admin-page {
 
 .widget-empty-state {
   text-align: center;
-  color: #8a7a68;
+  color: #8882a6;
   font-size: 13px;
   margin-top: 40px;
 }
@@ -738,7 +738,7 @@ main.admin-page {
 }
 
 #create-group-box {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 12px;
   padding: 16px;
@@ -783,7 +783,7 @@ main.admin-page {
 
 #create-group-status {
   font-size: 13px;
-  color: #e0703f;
+  color: #e5565b;
   margin-top: 8px;
 }
 
@@ -791,7 +791,7 @@ main.admin-page {
   display: flex;
   align-items: center;
   gap: 12px;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 10px;
   padding: 12px;
@@ -829,7 +829,7 @@ main.admin-page {
 
 .group-meta {
   font-size: 12px;
-  color: #8a7a68;
+  color: #8882a6;
 }
 
 #chat-widget-members-btn {
@@ -863,7 +863,7 @@ main.admin-page {
 }
 
 #members-modal-content {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 14px;
   padding: 20px;
@@ -951,7 +951,7 @@ main.admin-page {
 .conversation-delete-btn {
   background: none;
   border: none;
-  color: #8a7a68;
+  color: #8882a6;
   font-size: 15px;
   cursor: pointer;
   padding: 4px 6px;
@@ -991,7 +991,7 @@ main.admin-page {
   position: absolute;
   top: -4px;
   right: -6px;
-  background-color: #e0703f;
+  background-color: #e5565b;
   color: #fff;
   font-size: 10px;
   font-weight: bold;
@@ -1009,7 +1009,7 @@ main.admin-page {
   left: 0;
   width: 300px;
   max-height: 400px;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 12px;
   box-shadow: 0 8px 24px rgba(0,0,0,0.4);
@@ -1034,7 +1034,7 @@ main.admin-page {
 #notif-mark-all-read {
   background: none;
   border: none;
-  color: #8a7a68;
+  color: #8882a6;
   font-size: 11px;
   cursor: pointer;
 }
@@ -1071,19 +1071,19 @@ main.admin-page {
 
 .notif-time {
   font-size: 11px;
-  color: #8a7a68;
+  color: #8882a6;
 }
 
 .notif-empty {
   padding: 20px;
   text-align: center;
-  color: #8a7a68;
+  color: #8882a6;
   font-size: 13px;
 }
 
 /* ===== Events ===== */
 #event-form-box {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 14px;
   padding: 18px;
@@ -1114,7 +1114,7 @@ main.admin-page {
 
 #event-form-box input::placeholder,
 #event-form-box textarea::placeholder {
-  color: #8a7a68;
+  color: #8882a6;
 }
 
 #event-form-box input:focus,
@@ -1158,7 +1158,7 @@ main.admin-page {
 
 #event-photo-filename {
   font-size: 12px;
-  color: #8a7a68;
+  color: #8882a6;
   flex: 1;
 }
 
@@ -1186,12 +1186,12 @@ main.admin-page {
 
 #event-status-message {
   font-size: 13px;
-  color: #e0703f;
+  color: #e5565b;
   margin-top: 8px;
 }
 
 .event-card {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 14px;
   overflow: hidden;
@@ -1233,7 +1233,7 @@ main.admin-page {
 
 .event-meta {
   font-size: 12px;
-  color: #8a7a68;
+  color: #8882a6;
   margin-bottom: 10px;
 }
 
@@ -1261,13 +1261,13 @@ main.admin-page {
 
 .event-attendees {
   font-size: 13px;
-  color: #8a7a68;
+  color: #8882a6;
 }
 
 .event-delete-btn {
   background: none;
   border: none;
-  color: #8a7a68;
+  color: #8882a6;
   font-size: 15px;
   cursor: pointer;
   padding: 4px 6px;
@@ -1287,7 +1287,7 @@ main.admin-page {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 10px;
   padding: 12px 16px;
@@ -1305,7 +1305,7 @@ main.admin-page {
 }
 .admin-user-meta {
   font-size: 12px;
-  color: #8a7a68;
+  color: #8882a6;
   margin-top: 3px;
 }
 .admin-badge {
@@ -1371,7 +1371,7 @@ main.admin-page {
   gap: 14px;
 }
 .status-card {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 10px;
   padding: 16px;
@@ -1520,7 +1520,7 @@ main.admin-page {
   align-items: center;
   gap: 8px;
   padding: 8px 12px;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 8px;
   cursor: pointer;
@@ -1531,7 +1531,7 @@ main.admin-page {
 .report-modal textarea {
   width: 100%;
   box-sizing: border-box;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 8px;
   color: #f5f0e6;
@@ -1576,7 +1576,7 @@ main.admin-page {
 /* ===== 通報モデレーション（管理パネル） ===== */
 #reports-section { margin-bottom: 32px; }
 .report-row {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 10px;
   padding: 14px 16px;
@@ -1608,7 +1608,7 @@ main.admin-page {
 .report-status-badge.s-pending { background-color: #b8860b; color: #1b1b1b; }
 .report-status-badge.s-resolved { background-color: #2e5d2e; color: #dfeedf; }
 .report-status-badge.s-dismissed { background-color: #444; color: #ddd; }
-.report-date { font-size: 11px; color: #8a7a68; margin-left: auto; }
+.report-date { font-size: 11px; color: #8882a6; margin-left: auto; }
 .report-content {
   background-color: #1b1b1b;
   border-radius: 8px;
@@ -1725,7 +1725,7 @@ main.friends-page {
   z-index: 2000;
 }
 #invite-modal-content {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #b8860b;
   border-radius: 14px;
   padding: 20px;
@@ -1899,7 +1899,7 @@ main.typing-page { max-width: min(900px, 94vw); width: 100%; }
   margin-bottom: 16px;
 }
 .typing-stat {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 10px;
   padding: 12px;
@@ -1917,7 +1917,7 @@ main.typing-page { max-width: min(900px, 94vw); width: 100%; }
   font-size: 20px;
   line-height: 1.8;
   letter-spacing: 1px;
-  color: #8a7a68;
+  color: #8882a6;
   cursor: text;
   outline: none;
   word-break: break-word;
@@ -1990,7 +1990,7 @@ main.typing-page { max-width: min(900px, 94vw); width: 100%; }
   display: flex;
   align-items: center;
   gap: 10px;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 10px;
   padding: 10px 14px;
@@ -2006,7 +2006,7 @@ main.typing-page { max-width: min(900px, 94vw); width: 100%; }
 .history-lang { color: #a89268; font-size: 12px; }
 .history-wpm { color: #f5d76e; font-weight: bold; }
 .history-acc { color: #a89268; font-size: 13px; width: 46px; text-align: right; }
-.history-when { color: #8a7a68; font-size: 12px; width: 80px; text-align: right; }
+.history-when { color: #8882a6; font-size: 12px; width: 80px; text-align: right; }
 
 .daily-snippet {
   display: inline-block;
@@ -2025,7 +2025,7 @@ main.typing-page { max-width: min(900px, 94vw); width: 100%; }
   gap: 12px;
 }
 .achievement {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 12px;
   padding: 16px;
@@ -2055,7 +2055,7 @@ main.typing-page { max-width: min(900px, 94vw); width: 100%; }
 }
 .typing-explain-btn:hover { background-color: #4a3a2a; }
 .typing-explain {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #b8860b;
   border-radius: 12px;
   padding: 16px 18px;
@@ -2166,7 +2166,7 @@ main.subnet-page {
 .sc-panel.active { display: block; }
 
 .sc-panel form {
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 12px;
   padding: 18px;
@@ -2199,7 +2199,7 @@ main.subnet-page {
 .sc-status {
   margin-top: 12px;
   font-weight: bold;
-  color: #e0703f;
+  color: #e5565b;
   min-height: 18px;
 }
 
@@ -2208,7 +2208,7 @@ main.subnet-page {
 .sc-table {
   width: 100%;
   border-collapse: collapse;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 10px;
   overflow: hidden;
@@ -2280,7 +2280,7 @@ main.subnet-page {
   justify-content: space-between;
   align-items: center;
   gap: 12px;
-  background-color: #23180f;
+  background-color: #241f45;
   border: 1px solid #3a2c1e;
   border-radius: 10px;
   padding: 12px 14px;
@@ -2296,7 +2296,7 @@ main.subnet-page {
 .sc-history-tag { font-size: 11px; color: #d4a017; }
 .sc-history-summary { font-size: 12px; color: #a89268; }
 .sc-history-side { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex-shrink: 0; }
-.sc-history-when { font-size: 11px; color: #8a7a68; white-space: nowrap; }
+.sc-history-when { font-size: 11px; color: #8882a6; white-space: nowrap; }
 .sc-history-reuse {
   background-color: #3a2c1e;
   color: #d4a017;
@@ -2308,7 +2308,7 @@ main.subnet-page {
   cursor: pointer;
 }
 .sc-history-reuse:hover { background-color: #4a3a2a; }
-.sc-empty { color: #8a7a68; font-size: 14px; text-align: center; padding: 20px; }
+.sc-empty { color: #8882a6; font-size: 14px; text-align: center; padding: 20px; }
 
 @media (max-width: 560px) {
   .sc-table tbody th { width: 48%; }
@@ -2365,7 +2365,7 @@ button:disabled { opacity: 0.55; cursor: not-allowed; box-shadow: none; }
 .decline-btn:hover,
 .remove-friend-btn:hover,
 .comment-form button:hover {
-  background: rgba(58, 44, 30, 0.8);
+  background: rgba(58, 50, 104, 0.8);
   border-color: var(--border-strong);
   color: var(--accent);
 }
@@ -2377,7 +2377,7 @@ select,
 textarea,
 .comment-form input,
 #add-friend-email {
-  background: rgba(15, 10, 6, 0.55);
+  background: rgba(19, 16, 38, 0.55);
   color: var(--text);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
@@ -2392,7 +2392,7 @@ textarea:focus,
 #add-friend-email:focus {
   border-color: var(--border-strong);
   box-shadow: var(--ring);
-  background: rgba(15, 10, 6, 0.72);
+  background: rgba(19, 16, 38, 0.72);
 }
 ::placeholder { color: var(--text-faint); }
 
