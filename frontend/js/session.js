@@ -74,6 +74,10 @@ function buildNav() {
     snsItems.push(['管理', `${prefix}admin.html`]);
   }
 
+  // Fonte única da lista de links (consumida pelo dashboard da home e pelo
+  // launcher ⌘K, via tools-data.js). Setado de forma síncrona aqui.
+  window.TAVERNA_NAV = { tools, snsItems };
+
   function buildPanel(items) {
     const panel = document.createElement('div');
     panel.className = 'nav-panel';
@@ -252,4 +256,18 @@ if (localStorage.getItem('taverna_token')) {
   const i18nScript = document.createElement('script');
   i18nScript.src = isInPages ? '../js/i18n.js' : 'js/i18n.js';
   document.body.appendChild(i18nScript);
+})();
+
+// Catálogo de ferramentas + command palette (⌘K) — em todas as páginas.
+// tools-data.js primeiro (define o catálogo/favoritos), launcher.js depois.
+(function () {
+  const base = window.location.pathname.includes('/pages/') ? '../js/' : 'js/';
+  const dataScript = document.createElement('script');
+  dataScript.src = base + 'tools-data.js';
+  dataScript.onload = () => {
+    const launcher = document.createElement('script');
+    launcher.src = base + 'launcher.js';
+    document.body.appendChild(launcher);
+  };
+  document.body.appendChild(dataScript);
 })();

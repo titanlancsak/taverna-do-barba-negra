@@ -1,0 +1,108 @@
+/* ============================================================================
+   Catálogo de ferramentas + metadados (categoria, ícone, descrição).
+   Fonte única consumida pelo dashboard (home) e pelo launcher ⌘K.
+   A lista de label/href em si vem de session.js (window.TAVERNA_NAV), para não
+   duplicar os nomes usados também na nav e nas chaves de i18n. Aqui só
+   adicionamos a camada de apresentação (categoria/ícone/descrição), indexada
+   pelo nome do arquivo (ex.: "qr-generator").
+   Idempotente: pode ser carregado mais de uma vez (via tag direta na home e via
+   session.js nas demais páginas) sem redefinir nada.
+   ========================================================================== */
+if (!window.TAVERNA_TOOLS_META) {
+  // Categorias — rótulo (JP, também chave de i18n) + cor de acento sobre o indigo.
+  window.TAVERNA_CATEGORIES = {
+    media:   { label: 'メディア',       color: '#f2a65c' }, // apricot
+    network: { label: 'ネットワーク',   color: '#6c8cff' }, // azul
+    dev:     { label: '開発・Linux',    color: '#b8f34a' }, // lima
+    learn:   { label: '学習',           color: '#c9b24a' }, // olive
+    utility: { label: 'ユーティリティ', color: '#b8a7ff' }, // lavanda
+    sns:     { label: 'コミュニティ',   color: '#ff7a6e' }, // coral
+  };
+
+  // Metadados por nome de arquivo (sem .html). cat precisa existir em CATEGORIES.
+  window.TAVERNA_TOOLS_META = {
+    'image-converter':   { cat: 'media',   icon: '🖼️', desc: '画像フォーマットを変換' },
+    'video-downloader':  { cat: 'media',   icon: '🎬', desc: '動画・音声をダウンロード' },
+    'audio-converter':   { cat: 'media',   icon: '🎵', desc: '音声フォーマットを変換' },
+    'music-player':      { cat: 'media',   icon: '🎧', desc: '音楽を再生' },
+    'qr-generator':      { cat: 'utility', icon: '🔳', desc: 'QRコードを作成' },
+    'subnet-calculator': { cat: 'network', icon: '🧮', desc: 'サブネットを計算' },
+    'cisco-lab':         { cat: 'network', icon: '🔌', desc: 'Ciscoを練習' },
+    'free-books':        { cat: 'learn',   icon: '📚', desc: '無料の本を探す' },
+    'linux-distros':     { cat: 'learn',   icon: '🐧', desc: 'Linuxディストロ一覧' },
+    'linux-lab':         { cat: 'dev',     icon: '💻', desc: 'ブラウザでLinux' },
+    'scripts':           { cat: 'dev',     icon: '📜', desc: '便利なスクリプト集' },
+    'friends':           { cat: 'sns',     icon: '💬', desc: 'フレンドとチャット' },
+    'events':            { cat: 'sns',     icon: '📅', desc: 'イベントを見る' },
+    'campus':            { cat: 'sns',     icon: '🏫', desc: 'バーチャルキャンパス' },
+    'typing':            { cat: 'learn',   icon: '⌨️', desc: 'タイピングゲーム' },
+    'profile':           { cat: 'sns',     icon: '👤', desc: 'マイプロフィール' },
+  };
+
+  // Páginas que não são "ferramentas" e ficam de fora do catálogo/launcher.
+  const EXCLUDE = new Set(['index', 'login', 'register', 'intro', 'admin', '']);
+
+  // Extrai "qr-generator" de "pages/qr-generator.html" / "../qr-generator.html".
+  window.tavernaBasename = function (href) {
+    const file = String(href).split('/').pop() || '';
+    return file.replace(/\.html(?:[?#].*)?$/i, '');
+  };
+
+  // Monta o catálogo juntando os links da nav (window.TAVERNA_NAV) com os
+  // metadados acima. Retorna [{ label, href, base, cat, icon, desc }].
+  window.tavernaGetCatalog = function () {
+    const nav = window.TAVERNA_NAV || {};
+    const rows = [...(nav.tools || []), ...(nav.snsItems || [])];
+    const seen = new Set();
+    const out = [];
+    for (const [label, href] of rows) {
+      const base = window.tavernaBasename(href);
+      if (EXCLUDE.has(base) || seen.has(base)) continue;
+      const meta = window.TAVERNA_TOOLS_META[base];
+      if (!meta) continue; // sem metadados = não listamos (ex.: サイト紹介)
+      seen.add(base);
+      out.push({ label, href, base, cat: meta.cat, icon: meta.icon, desc: meta.desc });
+    }
+    return out;
+  };
+
+  /* ---- Favoritos e recentes (local-first, igual ao Jellykit) ---- */
+  const FAV_KEY = 'taverna_fav_tools';
+  const RECENT_KEY = 'taverna_recent_tools';
+  const RECENT_MAX = 8;
+
+  function readList(key) {
+    try {
+      const v = JSON.parse(localStorage.getItem(key) || '[]');
+      return Array.isArray(v) ? v : [];
+    } catch (_) {
+      return [];
+    }
+  }
+  function writeList(key, list) {
+    try {
+      localStorage.setItem(key, JSON.stringify(list));
+    } catch (_) {
+      /* storage cheio/bloqueado: ignora silenciosamente */
+    }
+  }
+
+  window.tavernaFavs = () => readList(FAV_KEY);
+  window.tavernaIsFav = (base) => readList(FAV_KEY).includes(base);
+  window.tavernaToggleFav = function (base) {
+    const list = readList(FAV_KEY);
+    const i = list.indexOf(base);
+    if (i >= 0) list.splice(i, 1);
+    else list.push(base);
+    writeList(FAV_KEY, list);
+    return i < 0; // true = agora é favorito
+  };
+
+  window.tavernaRecent = () => readList(RECENT_KEY);
+  window.tavernaPushRecent = function (base) {
+    if (!base || !window.TAVERNA_TOOLS_META[base]) return;
+    const list = readList(RECENT_KEY).filter((b) => b !== base);
+    list.unshift(base);
+    writeList(RECENT_KEY, list.slice(0, RECENT_MAX));
+  };
+}

@@ -8,6 +8,7 @@
   <title>Blackbeard Tavern</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/tools.css">
+  <link rel="stylesheet" href="css/dashboard.css">
 </head>
 <body>
   <header>
@@ -15,7 +16,8 @@
   </header>
 
   <main>
-    <p>Blackbeard Tavern へようこそ — オールインワンのツールボックスです。</p>
+    <!-- Dashboard de ferramentas (hero + categorias) montado por dashboard.js -->
+    <div id="tool-dashboard"></div>
 
     <section id="feed-section">
       <h2>コミュニティフィード</h2>
@@ -42,5 +44,8 @@
   </footer>
   <script src="js/session.js"></script>
   <script src="js/feed.js"></script>
+  <!-- Catálogo (síncrono) + dashboard da home. session.js já setou TAVERNA_NAV. -->
+  <script src="js/tools-data.js"></script>
+  <script src="js/dashboard.js"></script>
 </body>
 </html>

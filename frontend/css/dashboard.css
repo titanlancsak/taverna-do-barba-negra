@@ -1,0 +1,155 @@
+/* ============================================================================
+   Dashboard da home (launcher de ferramentas). Usa os tokens de style.css.
+   ========================================================================== */
+#tool-dashboard {
+  max-width: 1100px;
+  margin: 0 auto 8px;
+  padding: 0 16px;
+}
+
+/* ----- Hero ----- */
+.tv-hero {
+  text-align: center;
+  padding: 40px 16px 30px;
+}
+.tv-hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+.tv-hero-title {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  line-height: 1.12;
+  font-weight: 900;
+  color: var(--text);
+  margin: 0 0 14px;
+}
+.tv-hero-sub {
+  color: var(--text-dim);
+  max-width: 40ch;
+  margin: 0 auto 24px;
+}
+#tv-search-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-width: min(440px, 90vw);
+  justify-content: space-between;
+  padding: 13px 18px;
+  background: var(--surface-strong);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--pill);
+  color: var(--text-dim);
+  font-family: inherit;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+#tv-search-btn:hover {
+  border-color: var(--accent);
+  box-shadow: var(--glow);
+  transform: translateY(-1px);
+}
+#tv-search-btn kbd {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.82rem;
+  color: var(--text);
+}
+
+/* ----- Seções / categorias ----- */
+.tv-sec { margin: 26px 0; }
+.tv-sec-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 14px;
+}
+.tv-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px currentColor;
+}
+.tv-count {
+  margin-left: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--on-accent);
+  background: var(--accent);
+}
+
+/* ----- Grid de cards ----- */
+.tv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 12px;
+}
+.tv-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 16px 15px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--text);
+  overflow: hidden;
+  transition: transform 0.14s, border-color 0.14s, box-shadow 0.14s;
+}
+.tv-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--card-accent, var(--accent));
+  opacity: 0.85;
+}
+.tv-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--card-accent, var(--accent));
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+}
+.tv-card-icon { font-size: 1.7rem; line-height: 1; margin-bottom: 4px; }
+.tv-card-label { font-weight: 700; font-size: 0.98rem; }
+.tv-card-desc { font-size: 0.8rem; color: var(--text-faint); }
+
+/* ----- Estrela de favorito ----- */
+.tv-fav {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font-size: 1.05rem;
+  line-height: 1;
+  color: var(--text-faint);
+  opacity: 0;
+  transition: opacity 0.14s, color 0.14s, transform 0.14s;
+}
+.tv-card:hover .tv-fav { opacity: 1; }
+.tv-fav:hover { transform: scale(1.2); color: var(--accent); }
+.tv-fav.on { opacity: 1; color: var(--accent); }
+
+/* Toque: estrela sempre visível (sem hover). */
+@media (hover: none) {
+  .tv-fav { opacity: 0.7; }
+}
