@@ -568,7 +568,7 @@ function groupToolsPanel() {
   const panel = document.querySelector('.nav-right .nav-panel');
   if (!panel) return;
 
-  const order = ['media', 'network', 'dev', 'learn', 'utility', 'security', 'text', 'data', 'files', 'design'];
+  const order = ['image', 'imgconv', 'social', 'design', 'media', 'text', 'utility', 'dev', 'security', 'data', 'network', 'files', 'learn', 'sns'];
   const byCat = {};
   NAV.tools.forEach(([label, href]) => {
     const b = window.tavernaBasename ? window.tavernaBasename(href) : href;
