@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>macOSウィンドウ枠 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🪟">macOSウィンドウ枠</h2>
+    <p>スクリーンショットを信号ボタン付きの枠に入れます。</p>
+
+    <div class="tool-field">
+      <label for="mf-file">画像</label>
+      <input type="file" id="mf-file" accept="image/*">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="mf-title">タイトル</label>
+        <input type="text" id="mf-title" placeholder="">
+      </div>
+      <div class="tool-field grow">
+        <label for="mf-bg">背景色</label>
+        <input type="color" id="mf-bg" value="#f2a65c">
+      </div>
+    </div>
+
+    <canvas id="mf-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="mf-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/macos-frame.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

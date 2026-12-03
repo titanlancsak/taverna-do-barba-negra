@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>キャプション追加 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="💬">キャプション追加</h2>
+    <p>画像の上または下に説明バーを付けます。</p>
+
+    <div class="tool-field">
+      <label for="ac-file">画像</label>
+      <input type="file" id="ac-file" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="ac-text">テキスト</label>
+      <input type="text" id="ac-text" placeholder="">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="ac-pos">位置</label>
+        <select id="ac-pos">
+          <option value="bottom">下</option>
+          <option value="top">上</option>
+        </select>
+      </div>
+      <div class="tool-field grow">
+        <label for="ac-bg">背景色</label>
+        <input type="color" id="ac-bg" value="#111111">
+      </div>
+      <div class="tool-field grow">
+        <label for="ac-fg">文字色</label>
+        <input type="color" id="ac-fg" value="#ffffff">
+      </div>
+    </div>
+
+    <canvas id="ac-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="ac-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/add-caption.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

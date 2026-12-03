@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ブラウザモックアップ - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🖥️">ブラウザモックアップ</h2>
+    <p>スクリーンショットをブラウザ風の枠に入れます。</p>
+
+    <div class="tool-field">
+      <label for="bm-file">画像</label>
+      <input type="file" id="bm-file" accept="image/*">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="bm-url">URL</label>
+        <input type="text" id="bm-url" placeholder="example.com">
+      </div>
+      <div class="tool-field grow">
+        <label for="bm-bg">背景色</label>
+        <input type="color" id="bm-bg" value="#6c8cff">
+      </div>
+    </div>
+
+    <canvas id="bm-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="bm-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/browser-mockup.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -3093,3 +3093,8 @@ main.tool-page input[type="file"]::file-selector-button {
 #fp-demo h3 { margin: 0 0 8px; color: #111; }
 #fp-demo p { margin: 0; color: #333; line-height: 1.5; }
 input[type="file"] { color: var(--text, #e6e1ff); font: inherit; }
+
+/* Grade de tiles do divisor de imagem (Lote 32) */
+.split-grid { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.split-grid .split-tile { display: inline-flex; border: 1px solid var(--border, #333); border-radius: 4px; overflow: hidden; }
+.split-grid .split-tile img { display: block; max-width: 90px; height: auto; }

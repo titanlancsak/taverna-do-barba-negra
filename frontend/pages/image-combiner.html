@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>画像結合 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🧩">画像結合</h2>
+    <p>複数の画像を横または縦に並べて1枚にします。</p>
+
+    <div class="tool-field">
+      <label for="cb-file">画像</label>
+      <input type="file" id="cb-file" accept="image/*" multiple>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="cb-dir">方向</label>
+        <select id="cb-dir">
+          <option value="h">横方向</option>
+          <option value="v">縦方向</option>
+        </select>
+      </div>
+      <div class="tool-field grow">
+        <label for="cb-gap">間隔</label>
+        <div class="range-row"><input type="range" id="cb-gap" min="0" max="100" value="0"><span class="range-val" id="cb-gap-val">0px</span></div>
+      </div>
+    </div>
+    <div class="tool-field">
+      <label for="cb-bg">背景色</label>
+      <input type="color" id="cb-bg" value="#ffffff">
+    </div>
+
+    <canvas id="cb-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="cb-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/image-combiner.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
