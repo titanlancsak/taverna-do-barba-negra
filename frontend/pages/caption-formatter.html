@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>キャプション整形 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="📝">キャプション整形</h2>
+    <p>Instagram向けに改行を整え、ハッシュタグをまとめます。</p>
+
+    <div class="tool-field">
+      <label for="cf-in">テキスト</label>
+      <textarea id="cf-in" rows="6"></textarea>
+    </div>
+    <div class="tool-field">
+      <label class="flag-chip"><input type="checkbox" id="cf-keepblank" checked> 空行を保持</label>
+      <label class="flag-chip"><input type="checkbox" id="cf-movetags" checked> ハッシュタグを末尾へ</label>
+    </div>
+
+    <textarea id="cf-out" class="tool-out" rows="6" readonly></textarea>
+    <button type="button" id="cf-copy">コピー</button>
+    <p class="tool-status" id="cf-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/caption-formatter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

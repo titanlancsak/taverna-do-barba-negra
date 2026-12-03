@@ -3148,3 +3148,9 @@ button.is-busy::after {
 .ut-row { display: flex; align-items: center; gap: 10px; background: var(--surface-hover); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
 .ut-row .ut-result { flex: 1; font-size: 1.05rem; word-break: break-word; }
 .ut-row .ut-copy { padding: 5px 12px; font-size: 0.8rem; flex-shrink: 0; }
+
+/* Thread splitter (Lote 43) */
+.ts-list { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.ts-post { background: var(--surface-hover); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }
+.ts-post .ts-text { white-space: pre-wrap; word-break: break-word; }
+.ts-post .ts-meta { font-size: 0.78rem; color: var(--text-dim); margin: 6px 0; }

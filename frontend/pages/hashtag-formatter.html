@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ハッシュタグ整形 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="#️⃣">ハッシュタグ整形</h2>
+    <p>単語を重複のないきれいな#CamelCaseハッシュタグにします。</p>
+
+    <div class="tool-field">
+      <label for="hf-in">テキスト</label>
+      <textarea id="hf-in" rows="5" placeholder="one per line / comma separated"></textarea>
+    </div>
+
+    <textarea id="hf-out" class="tool-out" rows="3" readonly></textarea>
+    <button type="button" id="hf-copy">コピー</button>
+    <p class="tool-status" id="hf-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/hashtag-formatter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UTMリンク作成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔗">UTMリンク作成</h2>
+    <p>utm_source・medium・campaignなどを付けた計測用URLを作ります。</p>
+
+    <div class="tool-field">
+      <label for="utm-url">URL</label>
+      <input type="text" id="utm-url" placeholder="https://example.com">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="utm-source">ソース</label>
+        <input type="text" id="utm-source" placeholder="google">
+      </div>
+      <div class="tool-field grow">
+        <label for="utm-medium">メディア</label>
+        <input type="text" id="utm-medium" placeholder="cpc">
+      </div>
+      <div class="tool-field grow">
+        <label for="utm-campaign">キャンペーン</label>
+        <input type="text" id="utm-campaign" placeholder="spring_sale">
+      </div>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="utm-term">キーワード</label>
+        <input type="text" id="utm-term">
+      </div>
+      <div class="tool-field grow">
+        <label for="utm-content">コンテンツ</label>
+        <input type="text" id="utm-content">
+      </div>
+    </div>
+
+    <textarea id="utm-out" class="tool-out" rows="3" readonly></textarea>
+    <button type="button" id="utm-copy">コピー</button>
+    <p class="tool-status" id="utm-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/utm-builder.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

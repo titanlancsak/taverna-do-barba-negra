@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>スレッド分割 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🧵">スレッド分割</h2>
+    <p>長文をX・Threads・Bluesky・Mastodon用の連番投稿に分割します。</p>
+
+    <div class="tool-field">
+      <label for="ts-in">テキスト</label>
+      <textarea id="ts-in" rows="6"></textarea>
+    </div>
+    <div class="tool-field">
+      <label for="ts-limit">文字数上限</label>
+      <input type="number" id="ts-limit" min="50" max="5000" value="280">
+    </div>
+
+    <button type="button" id="ts-copyall" disabled>すべてコピー</button>
+    <p class="tool-status" id="ts-status"></p>
+    <div class="ts-list" id="ts-out"></div>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/thread-splitter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
