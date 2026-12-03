@@ -3142,3 +3142,9 @@ button.is-busy::after {
 /* Grade de resultados: realce ao passar o mouse */
 .split-grid .split-tile { transition: transform .12s ease, border-color .12s ease; }
 .split-grid .split-tile:hover { transform: translateY(-2px); border-color: var(--accent); }
+
+/* Lista de estilos do gerador de texto fancy (Lote 42) */
+.ut-list { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.ut-row { display: flex; align-items: center; gap: 10px; background: var(--surface-hover); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+.ut-row .ut-result { flex: 1; font-size: 1.05rem; word-break: break-word; }
+.ut-row .ut-copy { padding: 5px 12px; font-size: 0.8rem; flex-shrink: 0; }
