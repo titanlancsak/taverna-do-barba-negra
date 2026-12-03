@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ハーフトーン - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="⚫">ハーフトーン</h2>
+    <p>網点のコミック風ドットにします。</p>
+
+    <div class="tool-field">
+      <label for="ht-file">画像</label>
+      <input type="file" id="ht-file" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="ht-size">ドットサイズ</label>
+      <div class="range-row"><input type="range" id="ht-size" min="3" max="20" value="6"><span class="range-val" id="ht-size-val">6px</span></div>
+    </div>
+
+    <canvas id="ht-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="ht-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/halftone-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

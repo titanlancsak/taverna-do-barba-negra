@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>シャープ化 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="✨">シャープ化</h2>
+    <p>輪郭をくっきりさせます。</p>
+
+    <div class="tool-field">
+      <label for="sh-file">画像</label>
+      <input type="file" id="sh-file" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="sh-strength">強さ</label>
+      <div class="range-row"><input type="range" id="sh-strength" min="0" max="100" value="100"><span class="range-val" id="sh-strength-val">100%</span></div>
+    </div>
+
+    <canvas id="sh-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="sh-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/sharpen-image.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
