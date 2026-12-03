@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>背景ジェネレーター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🌅">背景ジェネレーター</h2>
+    <p>グラデーションの壁紙を好きなサイズでPNG書き出し。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="bg-type">タイプ</label>
+        <select id="bg-type">
+          <option value="linear">線形</option>
+          <option value="radial">放射</option>
+        </select>
+      </div>
+      <div class="tool-field">
+        <label for="bg-c1">色1</label>
+        <input type="color" id="bg-c1" value="#6c8cff">
+      </div>
+      <div class="tool-field">
+        <label for="bg-c2">色2</label>
+        <input type="color" id="bg-c2" value="#ff8fc7">
+      </div>
+    </div>
+    <div class="tool-field">
+      <label for="bg-angle">角度</label>
+      <div class="range-row"><input type="range" id="bg-angle" min="0" max="360" value="45"><span class="range-val" id="bg-angle-val">45°</span></div>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="bg-w">幅</label>
+        <input type="number" id="bg-w" min="1" value="1920">
+      </div>
+      <div class="tool-field grow">
+        <label for="bg-h">高さ</label>
+        <input type="number" id="bg-h" min="1" value="1080">
+      </div>
+    </div>
+
+    <canvas id="bg-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="bg-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/background-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

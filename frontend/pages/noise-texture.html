@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ノイズテクスチャ - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🌫️">ノイズテクスチャ</h2>
+    <p>ざらついた粒子テクスチャをPNGで書き出します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field">
+        <label for="nt-bg">背景色</label>
+        <input type="color" id="nt-bg" value="#1a1a22">
+      </div>
+      <div class="tool-field grow">
+        <label for="nt-amount">量</label>
+        <div class="range-row"><input type="range" id="nt-amount" min="0" max="100" value="40"><span class="range-val" id="nt-amount-val">40%</span></div>
+      </div>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="nt-w">幅</label>
+        <input type="number" id="nt-w" min="1" value="600">
+      </div>
+      <div class="tool-field grow">
+        <label for="nt-h">高さ</label>
+        <input type="number" id="nt-h" min="1" value="400">
+      </div>
+    </div>
+
+    <canvas id="nt-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="nt-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/noise-texture.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

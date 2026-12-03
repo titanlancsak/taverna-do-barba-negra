@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>パターンジェネレーター - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔲">パターンジェネレーター</h2>
+    <p>ドット・グリッド・ストライプ・チェックをPNGで書き出し。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="pt-kind">種類</label>
+        <select id="pt-kind">
+          <option value="dots">ドット</option>
+          <option value="grid">グリッド</option>
+          <option value="stripes">ストライプ</option>
+          <option value="checks">チェック</option>
+        </select>
+      </div>
+      <div class="tool-field">
+        <label for="pt-fg">前景色</label>
+        <input type="color" id="pt-fg" value="#6c8cff">
+      </div>
+      <div class="tool-field">
+        <label for="pt-bg">背景色</label>
+        <input type="color" id="pt-bg" value="#0d0d12">
+      </div>
+    </div>
+    <div class="tool-field">
+      <label for="pt-size">サイズ</label>
+      <div class="range-row"><input type="range" id="pt-size" min="8" max="80" value="24"><span class="range-val" id="pt-size-val">24px</span></div>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="pt-w">幅</label>
+        <input type="number" id="pt-w" min="1" value="600">
+      </div>
+      <div class="tool-field grow">
+        <label for="pt-h">高さ</label>
+        <input type="number" id="pt-h" min="1" value="400">
+      </div>
+    </div>
+
+    <canvas id="pt-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="pt-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/pattern-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
