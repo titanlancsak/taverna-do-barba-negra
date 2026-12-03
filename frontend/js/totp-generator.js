@@ -59,6 +59,11 @@
       renderQr(buildOtpauth(p.secret.replace(/\s/g, '').toUpperCase(), lbl, iss));
     } catch (e) { codeEl.textContent = '——————'; status.textContent = '無効なシークレットです'; }
   }
+  const copyBtn = document.getElementById('totp-copy');
+  if (copyBtn) copyBtn.addEventListener('click', () => {
+    const code = (codeEl.textContent || '').replace(/[^0-9]/g, '');
+    if (code) navigator.clipboard.writeText(code).then(() => { status.textContent = 'コピーしました'; });
+  });
   [secretEl, label, issuer].forEach((e) => e.addEventListener('input', tick));
   if (timer) clearInterval(timer);
   timer = setInterval(tick, 1000);

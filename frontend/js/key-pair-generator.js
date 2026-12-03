@@ -34,4 +34,10 @@
     } catch (e) { status.textContent = '生成に失敗しました'; }
     gen.classList.remove('is-busy');
   });
+  document.querySelectorAll('.kp-copy').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const t = document.getElementById(btn.getAttribute('data-target'));
+      navigator.clipboard.writeText((t && t.value) || '').then(() => { status.textContent = 'コピーしました'; });
+    });
+  });
 })();

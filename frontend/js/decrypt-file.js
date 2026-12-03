@@ -14,7 +14,7 @@
   run.addEventListener('click', async () => {
     const f = file.files && file.files[0]; const p = pass.value;
     if (!f || !p) return;
-    status.textContent = '…';
+    status.textContent = '…'; run.classList.add('is-busy');
     try {
       const buf = new Uint8Array(await f.arrayBuffer());
       const magic = new TextDecoder().decode(buf.slice(0, 4));
@@ -32,5 +32,6 @@
       a.href = u; a.download = name || 'decrypted'; a.click(); URL.revokeObjectURL(u);
       status.textContent = '';
     } catch (e) { status.textContent = '復号に失敗しました（パスワードを確認）'; }
+    finally { run.classList.remove('is-busy'); }
   });
 })();

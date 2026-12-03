@@ -14,7 +14,7 @@
   run.addEventListener('click', async () => {
     const f = file.files && file.files[0]; const p = pass.value;
     if (!f || !p) { status.textContent = ''; return; }
-    status.textContent = '…';
+    status.textContent = '…'; run.classList.add('is-busy');
     try {
       const nameBytes = new TextEncoder().encode(f.name);
       const salt = crypto.getRandomValues(new Uint8Array(16));
@@ -32,5 +32,6 @@
       a.href = u; a.download = f.name + '.enc'; a.click(); URL.revokeObjectURL(u);
       status.textContent = '';
     } catch (e) { status.textContent = '暗号化に失敗しました'; }
+    run.classList.remove('is-busy');
   });
 })();

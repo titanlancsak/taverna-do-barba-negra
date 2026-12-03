@@ -646,3 +646,11 @@ function groupToolsPanel() {
     });
   });
 })();
+
+// Clicar numa saída somente-leitura seleciona todo o texto (copiar mais fácil).
+(function () {
+  document.querySelectorAll('.tool-out[readonly]').forEach((el) => {
+    el.addEventListener('focus', () => { try { el.select(); } catch (e) {} });
+    el.addEventListener('click', () => { try { el.select(); } catch (e) {} });
+  });
+})();
