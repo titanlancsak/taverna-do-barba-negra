@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JWT生成・署名 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🎫">JWT生成・署名</h2>
+    <p>HS256・RS256・PS256・ES256・EdDSAでJWTに署名します。</p>
+
+    <div class="tool-field">
+      <label for="jg-alg">アルゴリズム</label>
+      <select id="jg-alg">
+        <option value="HS256">HS256</option>
+        <option value="HS384">HS384</option>
+        <option value="HS512">HS512</option>
+        <option value="RS256">RS256</option>
+        <option value="PS256">PS256</option>
+        <option value="ES256">ES256</option>
+        <option value="EdDSA">EdDSA</option>
+      </select>
+    </div>
+    <div class="tool-field">
+      <label for="jg-key">シークレット / 秘密鍵</label>
+      <textarea id="jg-key" rows="3" placeholder="HS*: secret / その他: PKCS#8 PEM"></textarea>
+    </div>
+    <div class="tool-field">
+      <label for="jg-payload">ペイロード</label>
+      <textarea id="jg-payload" rows="5">{
+  "sub": "1234567890",
+  "name": "Blackbeard"
+}</textarea>
+    </div>
+
+    <button type="button" id="jg-run">生成</button>
+    <textarea id="jg-out" class="tool-out" rows="4" readonly></textarea>
+    <button type="button" id="jg-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="jg-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/jwt-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -3158,3 +3158,6 @@ button.is-busy::after {
 /* URL cleaner: tags removidas (Lote 44) */
 .uc-removed { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
 .uc-removed .uc-tag { font-size: 0.78rem; padding: 3px 8px; border-radius: var(--pill); background: rgba(252,165,165,0.14); color: #fca5a5; border: 1px solid rgba(252,165,165,0.3); text-decoration: line-through; }
+
+/* Código TOTP grande (Lote 45) */
+.totp-code { font-family: ui-monospace, Menlo, monospace; font-size: 2.6rem; letter-spacing: 0.12em; text-align: center; margin: 16px 0 4px; color: var(--accent); }

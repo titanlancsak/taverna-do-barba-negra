@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ファイル復号 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔓">ファイル復号</h2>
+    <p>ファイル暗号化で作った.encファイルを開きます。</p>
+
+    <div class="tool-field">
+      <label for="df-file">ファイル</label>
+      <input type="file" id="df-file" accept=".enc">
+    </div>
+    <div class="tool-field">
+      <label for="df-pass">パスワード</label>
+      <input type="password" id="df-pass">
+    </div>
+
+    <button type="button" id="df-run" disabled>復号</button>
+    <p class="tool-status" id="df-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/decrypt-file.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

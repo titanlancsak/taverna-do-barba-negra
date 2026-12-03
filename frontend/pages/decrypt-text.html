@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>テキスト復号 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔓">テキスト復号</h2>
+    <p>テキスト暗号化で作ったメッセージを読みます。</p>
+
+    <div class="tool-field">
+      <label for="dt-in">テキスト</label>
+      <textarea id="dt-in" rows="4"></textarea>
+    </div>
+    <div class="tool-field">
+      <label for="dt-pass">パスワード</label>
+      <input type="password" id="dt-pass">
+    </div>
+
+    <button type="button" id="dt-run">復号</button>
+    <textarea id="dt-out" class="tool-out" rows="4" readonly></textarea>
+    <button type="button" id="dt-copy" class="btn-ghost">コピー</button>
+    <p class="tool-status" id="dt-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/decrypt-text.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
