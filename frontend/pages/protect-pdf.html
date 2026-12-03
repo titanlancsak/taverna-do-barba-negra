@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDFを保護 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔒">PDFを保護</h2>
+    <p>PDFをパスワードで暗号化します（AES-256）。</p>
+
+    <div class="tool-field">
+      <label for="ppdf-file">PDF</label>
+      <input type="file" id="ppdf-file" accept="application/pdf,.pdf">
+    </div>
+    <div class="tool-field">
+      <label for="ppdf-pass">パスワード</label>
+      <input type="password" id="ppdf-pass">
+    </div>
+
+    <button type="button" id="ppdf-run" disabled>暗号化</button>
+    <p class="tool-status" id="ppdf-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/vendor/qpdf.js"></script>
+  <script src="../js/qpdf-run.js"></script>
+  <script src="../js/protect-pdf.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF墨消し（安全） - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🖍️">PDF墨消し（安全）</h2>
+    <p>ドラッグで黒塗りし、画像化して本当に削除します。</p>
+
+    <div class="tool-field">
+      <label for="red-file">PDF</label>
+      <input type="file" id="red-file" accept="application/pdf,.pdf">
+    </div>
+    <div class="tool-row">
+      <button type="button" id="red-reset" class="btn-ghost" disabled>リセット</button>
+      <button type="button" id="red-export" disabled>書き出し</button>
+    </div>
+    <p class="tool-status" id="red-status"></p>
+    <div class="redact-pages" id="red-pages"></div>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/vendor/pdf.min.js"></script>
+  <script src="../js/vendor/pdf-lib.min.js"></script>
+  <script src="../js/redact-pdf.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -3164,3 +3164,7 @@ button.is-busy::after {
 
 /* Hex dump do inspetor de arquivo (Lote 46) */
 .hex-dump { font-family: ui-monospace, Menlo, monospace; font-size: 11px; line-height: 1.5; white-space: pre; overflow: auto; max-height: 420px; background: #0d0d12; color: #cbd5e1; padding: 10px; border-radius: 8px; margin-top: 12px; }
+
+/* Redação de PDF: páginas empilhadas (Lote 48) */
+.redact-pages { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.redact-pages canvas { cursor: crosshair; touch-action: none; width: 100%; }

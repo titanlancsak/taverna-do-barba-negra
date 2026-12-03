@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDFメタデータ除去 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🧹">PDFメタデータ除去</h2>
+    <p>作成者・ソフトウェア・XMPメタデータを取り除きます。</p>
+
+    <div class="tool-field">
+      <label for="rmp-file">PDF</label>
+      <input type="file" id="rmp-file" accept="application/pdf,.pdf">
+    </div>
+
+    <button type="button" id="rmp-run" disabled>実行</button>
+    <p class="tool-status" id="rmp-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/vendor/pdf-lib.min.js"></script>
+  <script src="../js/remove-pdf-metadata.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

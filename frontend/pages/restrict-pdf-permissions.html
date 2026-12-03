@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF権限を制限 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🛡️">PDF権限を制限</h2>
+    <p>開くパスワードなしでコピー・編集・印刷を禁止します。</p>
+
+    <div class="tool-field">
+      <label for="rpp-file">PDF</label>
+      <input type="file" id="rpp-file" accept="application/pdf,.pdf">
+    </div>
+    <div class="tool-field">
+      <label for="rpp-owner">オーナーパスワード</label>
+      <input type="password" id="rpp-owner">
+    </div>
+    <div class="tool-field">
+      <label class="flag-chip"><input type="checkbox" id="rpp-print"> 印刷を許可</label>
+      <label class="flag-chip"><input type="checkbox" id="rpp-copy"> コピーを許可</label>
+      <label class="flag-chip"><input type="checkbox" id="rpp-modify"> 編集を許可</label>
+    </div>
+
+    <button type="button" id="rpp-run" disabled>適用</button>
+    <p class="tool-status" id="rpp-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/vendor/qpdf.js"></script>
+  <script src="../js/qpdf-run.js"></script>
+  <script src="../js/restrict-pdf-permissions.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
