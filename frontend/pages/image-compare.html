@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>画像比較 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔍">画像比較</h2>
+    <p>2枚の画像をスライダーまたは差分で比較します。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="cmp-a">画像A</label>
+        <input type="file" id="cmp-a" accept="image/*">
+      </div>
+      <div class="tool-field grow">
+        <label for="cmp-b">画像B</label>
+        <input type="file" id="cmp-b" accept="image/*">
+      </div>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="cmp-mode">モード</label>
+        <select id="cmp-mode">
+          <option value="slider">スライダー</option>
+          <option value="diff">差分</option>
+        </select>
+      </div>
+      <div class="tool-field grow">
+        <label for="cmp-pos">位置</label>
+        <div class="range-row"><input type="range" id="cmp-pos" min="0" max="100" value="50"></div>
+      </div>
+    </div>
+
+    <canvas id="cmp-canvas" class="tool-canvas"></canvas>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/image-compare.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

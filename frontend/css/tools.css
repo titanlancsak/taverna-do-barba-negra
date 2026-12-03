@@ -3102,3 +3102,8 @@ input[type="file"] { color: var(--text, #e6e1ff); font: inherit; }
 /* Tarja (arrastar) e saída ASCII (Lote 33) */
 .redact-canvas { cursor: crosshair; touch-action: none; }
 .ascii-out { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 6px; line-height: 6px; white-space: pre; overflow: auto; max-height: 520px; background: #0d0d12; color: #e8e8e8; padding: 10px; border-radius: 8px; }
+
+/* Paleta e canvas com transparência (Lote 36) */
+.pf-swatches { display: flex; gap: 8px; margin: 12px 0; flex-wrap: wrap; }
+.pf-swatches .pf-chip { width: 48px; height: 48px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.15); }
+.tool-canvas.alpha { background-image: linear-gradient(45deg,#4a4a52 25%,transparent 25%),linear-gradient(-45deg,#4a4a52 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#4a4a52 75%),linear-gradient(-45deg,transparent 75%,#4a4a52 75%); background-size: 20px 20px; background-position: 0 0,0 10px,10px -10px,-10px 0; }

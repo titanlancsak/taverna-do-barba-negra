@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>グリーンバック除去 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🟩">グリーンバック除去</h2>
+    <p>緑や青の背景をクロマキーで透明にします。</p>
+
+    <div class="tool-field">
+      <label for="gr-file">画像</label>
+      <input type="file" id="gr-file" accept="image/*">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="gr-key">キー色</label>
+        <select id="gr-key">
+          <option value="green">緑</option>
+          <option value="blue">青</option>
+        </select>
+      </div>
+      <div class="tool-field grow">
+        <label for="gr-thr">しきい値</label>
+        <div class="range-row"><input type="range" id="gr-thr" min="0" max="120" value="40"><span class="range-val" id="gr-thr-val">40</span></div>
+      </div>
+    </div>
+
+    <canvas id="gr-canvas" class="tool-canvas alpha"></canvas>
+    <button type="button" id="gr-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/green-screen-remover.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
