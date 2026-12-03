@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>白黒しきい値 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="⬛">白黒しきい値</h2>
+    <p>しきい値で純粋な白と黒に分けます。</p>
+
+    <div class="tool-field">
+      <label for="tb-file">画像</label>
+      <input type="file" id="tb-file" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="tb-th">しきい値</label>
+      <div class="range-row"><input type="range" id="tb-th" min="0" max="255" value="128"><span class="range-val" id="tb-th-val">128</span></div>
+    </div>
+
+    <canvas id="tb-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="tb-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/bw-threshold.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
