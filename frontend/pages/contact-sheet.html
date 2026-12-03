@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>コンタクトシート - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🗂️">コンタクトシート</h2>
+    <p>複数の画像を見出し付きのグリッドに並べます。</p>
+
+    <div class="tool-field">
+      <label for="cs-file">画像</label>
+      <input type="file" id="cs-file" accept="image/*" multiple>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="cs-cols">列</label>
+        <input type="number" id="cs-cols" min="1" max="12" value="3">
+      </div>
+      <div class="tool-field">
+        <label for="cs-bg">背景色</label>
+        <input type="color" id="cs-bg" value="#0d0d12">
+      </div>
+      <div class="tool-field">
+        <label>&nbsp;</label>
+        <label class="flag-chip"><input type="checkbox" id="cs-caption" checked> キャプション</label>
+      </div>
+    </div>
+
+    <canvas id="cs-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="cs-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/contact-sheet.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

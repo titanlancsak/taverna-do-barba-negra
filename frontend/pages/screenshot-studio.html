@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>スクリーンショットスタジオ - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🖼️">スクリーンショットスタジオ</h2>
+    <p>背景・影・角丸でスクリーンショットを装飾します。</p>
+
+    <div class="tool-field">
+      <label for="ss-file">画像</label>
+      <input type="file" id="ss-file" accept="image/*">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field">
+        <label for="ss-c1">色1</label>
+        <input type="color" id="ss-c1" value="#6c8cff">
+      </div>
+      <div class="tool-field">
+        <label for="ss-c2">色2</label>
+        <input type="color" id="ss-c2" value="#ff8fc7">
+      </div>
+      <div class="tool-field">
+        <label>&nbsp;</label>
+        <label class="flag-chip"><input type="checkbox" id="ss-shadow" checked> 影</label>
+      </div>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="ss-pad">余白</label>
+        <div class="range-row"><input type="range" id="ss-pad" min="0" max="200" value="64"><span class="range-val" id="ss-pad-val">64px</span></div>
+      </div>
+      <div class="tool-field grow">
+        <label for="ss-radius">半径</label>
+        <div class="range-row"><input type="range" id="ss-radius" min="0" max="60" value="16"><span class="range-val" id="ss-radius-val">16px</span></div>
+      </div>
+    </div>
+
+    <canvas id="ss-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="ss-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/screenshot-studio.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

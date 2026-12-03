@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Windowsウィンドウ枠 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🪟">Windowsウィンドウ枠</h2>
+    <p>スクリーンショットをWindows風のタイトルバーに入れます。</p>
+
+    <div class="tool-field">
+      <label for="wf-file">画像</label>
+      <input type="file" id="wf-file" accept="image/*">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="wf-title">タイトル</label>
+        <input type="text" id="wf-title" placeholder="">
+      </div>
+      <div class="tool-field grow">
+        <label for="wf-bg">背景色</label>
+        <input type="color" id="wf-bg" value="#0078d4">
+      </div>
+    </div>
+
+    <canvas id="wf-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="wf-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/windows-frame.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

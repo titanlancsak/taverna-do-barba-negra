@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ノートPCモックアップ - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="💻">ノートPCモックアップ</h2>
+    <p>スクリーンショットをノートPCの画面に入れます。</p>
+
+    <div class="tool-field">
+      <label for="lm-file">画像</label>
+      <input type="file" id="lm-file" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="lm-bg">背景色</label>
+      <input type="color" id="lm-bg" value="#b8a7ff">
+    </div>
+
+    <canvas id="lm-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="lm-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/laptop-mockup.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
