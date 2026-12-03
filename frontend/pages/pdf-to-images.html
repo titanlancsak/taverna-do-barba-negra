@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDFを画像に - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="📄">PDFを画像に</h2>
+    <p>PDFの各ページを好きな解像度でPNGに書き出します。</p>
+
+    <div class="tool-field">
+      <label for="p2i-file">PDF</label>
+      <input type="file" id="p2i-file" accept="application/pdf,.pdf">
+    </div>
+    <div class="tool-field">
+      <label for="p2i-dpi">解像度</label>
+      <select id="p2i-dpi">
+        <option value="72">72 DPI</option>
+        <option value="150" selected>150 DPI</option>
+        <option value="300">300 DPI</option>
+      </select>
+    </div>
+
+    <p class="tool-status" id="p2i-status"></p>
+    <div class="split-grid" id="p2i-out"></div>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/vendor/pdf.min.js"></script>
+  <script src="../js/pdf-to-images.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
