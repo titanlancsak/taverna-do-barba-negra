@@ -3161,3 +3161,6 @@ button.is-busy::after {
 
 /* Código TOTP grande (Lote 45) */
 .totp-code { font-family: ui-monospace, Menlo, monospace; font-size: 2.6rem; letter-spacing: 0.12em; text-align: center; margin: 16px 0 4px; color: var(--accent); }
+
+/* Hex dump do inspetor de arquivo (Lote 46) */
+.hex-dump { font-family: ui-monospace, Menlo, monospace; font-size: 11px; line-height: 1.5; white-space: pre; overflow: auto; max-height: 420px; background: #0d0d12; color: #cbd5e1; padding: 10px; border-radius: 8px; margin-top: 12px; }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RSA鍵生成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🗝️">RSA鍵生成</h2>
+    <p>2048〜4096ビットのRSA鍵をPEM（SPKI / PKCS#8）で生成します。</p>
+
+    <div class="tool-field">
+      <label for="rk-size">サイズ</label>
+      <select id="rk-size">
+        <option value="2048">2048 bit</option>
+        <option value="3072">3072 bit</option>
+        <option value="4096">4096 bit</option>
+      </select>
+    </div>
+    <button type="button" id="rk-gen">生成</button>
+    <p class="tool-status" id="rk-status"></p>
+
+    <div class="tool-field">
+      <label for="rk-pub">公開鍵</label>
+      <textarea id="rk-pub" class="tool-out" rows="5" readonly></textarea>
+    </div>
+    <button type="button" id="rk-copy-pub" class="btn-ghost">コピー</button>
+    <div class="tool-field">
+      <label for="rk-priv">秘密鍵</label>
+      <textarea id="rk-priv" class="tool-out" rows="7" readonly></textarea>
+    </div>
+    <button type="button" id="rk-copy-priv" class="btn-ghost">コピー</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/ssh-encode.js"></script>
+  <script src="../js/rsa-key-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>鍵ペア生成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🗝️">鍵ペア生成</h2>
+    <p>Ed25519・RSA・ECDSAの鍵をPEM・JWK・OpenSSHで出力します。</p>
+
+    <div class="tool-field">
+      <label for="kp-alg">アルゴリズム</label>
+      <select id="kp-alg">
+        <option value="Ed25519">Ed25519</option>
+        <option value="RSA">RSA 2048</option>
+        <option value="ECDSA">ECDSA P-256</option>
+      </select>
+    </div>
+    <button type="button" id="kp-gen">生成</button>
+    <p class="tool-status" id="kp-status"></p>
+
+    <div class="tool-field">
+      <label for="kp-pub">公開鍵</label>
+      <textarea id="kp-pub" class="tool-out" rows="4" readonly></textarea>
+    </div>
+    <div class="tool-field">
+      <label for="kp-priv">秘密鍵</label>
+      <textarea id="kp-priv" class="tool-out" rows="5" readonly></textarea>
+    </div>
+    <div class="tool-field">
+      <label for="kp-ssh">OpenSSH公開鍵</label>
+      <textarea id="kp-ssh" class="tool-out" rows="2" readonly></textarea>
+    </div>
+    <div class="tool-field">
+      <label for="kp-jwk">JWK</label>
+      <textarea id="kp-jwk" class="tool-out" rows="6" readonly></textarea>
+    </div>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/ssh-encode.js"></script>
+  <script src="../js/key-pair-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

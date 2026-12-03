@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSH鍵生成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔑">SSH鍵生成</h2>
+    <p>~/.ssh やGitHub用のid_ed25519 / id_rsa鍵ペアを作ります。</p>
+
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="sk-alg">アルゴリズム</label>
+        <select id="sk-alg">
+          <option value="ed25519">Ed25519</option>
+          <option value="rsa">RSA 3072</option>
+        </select>
+      </div>
+      <div class="tool-field grow">
+        <label for="sk-comment">コメント</label>
+        <input type="text" id="sk-comment" placeholder="user@blackbeard">
+      </div>
+    </div>
+    <button type="button" id="sk-gen">生成</button>
+    <p class="tool-status" id="sk-status"></p>
+
+    <div class="tool-field">
+      <label for="sk-pub">公開鍵</label>
+      <textarea id="sk-pub" class="tool-out" rows="2" readonly></textarea>
+    </div>
+    <button type="button" id="sk-copy-pub" class="btn-ghost">コピー</button>
+    <div class="tool-field">
+      <label for="sk-priv">秘密鍵</label>
+      <textarea id="sk-priv" class="tool-out" rows="8" readonly></textarea>
+    </div>
+    <button type="button" id="sk-copy-priv" class="btn-ghost">コピー</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/ssh-encode.js"></script>
+  <script src="../js/ssh-key-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
