@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URLクリーナー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🧼">URLクリーナー</h2>
+    <p>utm_・fbclid・gclidなどの追跡パラメータをリンクから除去します。</p>
+
+    <div class="tool-field">
+      <label for="uc-in">URL</label>
+      <input type="text" id="uc-in" placeholder="https://example.com/?utm_source=...">
+    </div>
+
+    <textarea id="uc-out" class="tool-out" rows="3" readonly></textarea>
+    <div class="uc-removed" id="uc-removed"></div>
+    <button type="button" id="uc-copy">コピー</button>
+    <p class="tool-status" id="uc-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/url-cleaner.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

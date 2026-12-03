@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ランダムHEX - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🎲">ランダムHEX</h2>
+    <p>安全な乱数から16進文字列を生成します。</p>
+
+    <div class="tool-field">
+      <label for="rh-len">長さ</label>
+      <div class="range-row"><input type="range" id="rh-len" min="1" max="64" value="16"><span class="range-val" id="rh-len-val">16 bytes</span></div>
+    </div>
+
+    <input type="text" id="rh-out" class="tool-out" readonly>
+    <div class="tool-row">
+      <button type="button" id="rh-gen">生成</button>
+      <button type="button" id="rh-copy" class="btn-ghost">コピー</button>
+    </div>
+    <p class="tool-status" id="rh-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/random-hex.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

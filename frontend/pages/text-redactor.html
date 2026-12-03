@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>テキスト墨消し - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🖍️">テキスト墨消し</h2>
+    <p>メール・電話番号・カード番号・指定した語を黒塗りします。</p>
+
+    <div class="tool-field">
+      <label for="tr-in">テキスト</label>
+      <textarea id="tr-in" rows="5"></textarea>
+    </div>
+    <div class="tool-field">
+      <label class="flag-chip"><input type="checkbox" id="tr-emails" checked> メール</label>
+      <label class="flag-chip"><input type="checkbox" id="tr-phones" checked> 電話番号</label>
+      <label class="flag-chip"><input type="checkbox" id="tr-cards" checked> カード番号</label>
+    </div>
+    <div class="tool-field">
+      <label for="tr-words">指定した語</label>
+      <textarea id="tr-words" rows="2" placeholder="one per line / comma separated"></textarea>
+    </div>
+
+    <textarea id="tr-out" class="tool-out" rows="5" readonly></textarea>
+    <button type="button" id="tr-copy">コピー</button>
+    <p class="tool-status" id="tr-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/text-redactor.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
