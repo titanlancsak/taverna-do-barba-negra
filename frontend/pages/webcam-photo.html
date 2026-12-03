@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ウェブカメラ撮影 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="📷">ウェブカメラ撮影</h2>
+    <p>カメラで写真を撮ります。カウントダウン付き。</p>
+
+    <div class="tool-row">
+      <button type="button" id="cam-start" class="btn-ghost">カメラ開始</button>
+      <button type="button" id="cam-shot" disabled>撮影</button>
+    </div>
+
+    <video id="cam-video" class="tool-canvas" playsinline></video>
+    <canvas id="cam-canvas" class="tool-canvas" hidden></canvas>
+    <p class="tool-status" id="cam-status"></p>
+    <button type="button" id="cam-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/webcam-photo.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ファビコン生成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="⭐">ファビコン生成</h2>
+    <p>ロゴから.ico・PNG・Appleタッチ・PWAアイコンを作成します。</p>
+
+    <div class="tool-field">
+      <label for="fv-file">画像</label>
+      <input type="file" id="fv-file" accept="image/*">
+    </div>
+
+    <div class="split-grid" id="fv-out"></div>
+    <textarea id="fv-code" class="tool-out" rows="5" readonly></textarea>
+    <button type="button" id="fv-copy" disabled>コピー</button>
+    <p class="tool-status" id="fv-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/favicon-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

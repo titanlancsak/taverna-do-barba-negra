@@ -3112,3 +3112,8 @@ input[type="file"] { color: var(--text, #e6e1ff); font: inherit; }
 .vw-stage { overflow: hidden; background: #0d0d12; border-radius: 8px; height: 60vh; display: flex; align-items: center; justify-content: center; touch-action: none; cursor: grab; }
 .vw-stage:active { cursor: grabbing; }
 .vw-stage img { max-width: 100%; max-height: 100%; transform-origin: center; will-change: transform; user-select: none; -webkit-user-drag: none; }
+
+/* Rótulo de tile e vídeo da webcam (Lote 39) */
+.split-grid .split-tile { flex-direction: column; align-items: center; padding: 4px; }
+.split-grid .tile-label { font-size: 11px; color: var(--muted, #9aa); margin-top: 2px; }
+#cam-video { width: 100%; max-height: 60vh; background: #0d0d12; border-radius: 8px; }

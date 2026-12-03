@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>スプライトシート - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🧷">スプライトシート</h2>
+    <p>複数の画像を1枚にまとめ、CSSとJSONを出力します。</p>
+
+    <div class="tool-field">
+      <label for="spr-file">画像</label>
+      <input type="file" id="spr-file" accept="image/*" multiple>
+    </div>
+    <div class="tool-field">
+      <label for="spr-gap">間隔</label>
+      <div class="range-row"><input type="range" id="spr-gap" min="0" max="40" value="2"><span class="range-val" id="spr-gap-val">2px</span></div>
+    </div>
+
+    <canvas id="spr-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="spr-download" disabled>ダウンロード</button>
+    <textarea id="spr-out" class="tool-out" rows="8" readonly></textarea>
+    <button type="button" id="spr-copy" disabled>コピー</button>
+    <p class="tool-status" id="spr-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/sprite-sheet-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
