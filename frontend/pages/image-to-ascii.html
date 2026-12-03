@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>画像をASCIIアートに - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔡">画像をASCIIアートに</h2>
+    <p>画像を文字で表現したアートに変換します。</p>
+
+    <div class="tool-field">
+      <label for="as-file">画像</label>
+      <input type="file" id="as-file" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="as-cols">幅</label>
+      <div class="range-row"><input type="range" id="as-cols" min="40" max="200" value="100"><span class="range-val" id="as-cols-val">100</span></div>
+    </div>
+
+    <pre id="as-out" class="ascii-out"></pre>
+    <button type="button" id="as-copy" disabled>コピー</button>
+    <p class="tool-status" id="as-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/image-to-ascii.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

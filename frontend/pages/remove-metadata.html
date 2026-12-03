@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>メタデータ除去 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🧹">メタデータ除去</h2>
+    <p>EXIFやGPS情報を取り除いて書き出します。</p>
+
+    <div class="tool-field">
+      <label for="rm-file">画像</label>
+      <input type="file" id="rm-file" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="rm-fmt">フォーマット</label>
+      <select id="rm-fmt">
+        <option value="png">PNG</option>
+        <option value="jpg">JPG</option>
+      </select>
+    </div>
+
+    <canvas id="rm-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="rm-download" disabled>ダウンロード</button>
+    <p class="tool-status" id="rm-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/remove-metadata.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

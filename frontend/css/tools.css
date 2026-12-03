@@ -3098,3 +3098,7 @@ input[type="file"] { color: var(--text, #e6e1ff); font: inherit; }
 .split-grid { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .split-grid .split-tile { display: inline-flex; border: 1px solid var(--border, #333); border-radius: 4px; overflow: hidden; }
 .split-grid .split-tile img { display: block; max-width: 90px; height: auto; }
+
+/* Tarja (arrastar) e saída ASCII (Lote 33) */
+.redact-canvas { cursor: crosshair; touch-action: none; }
+.ascii-out { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 6px; line-height: 6px; white-space: pre; overflow: auto; max-height: 520px; background: #0d0d12; color: #e8e8e8; padding: 10px; border-radius: 8px; }

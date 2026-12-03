@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ウォーターマーク - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔖">ウォーターマーク</h2>
+    <p>画像全体に透かし文字を敷き詰めます。</p>
+
+    <div class="tool-field">
+      <label for="wm-file">画像</label>
+      <input type="file" id="wm-file" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="wm-text">テキスト</label>
+      <input type="text" id="wm-text" value="SAMPLE">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="wm-size">サイズ</label>
+        <div class="range-row"><input type="range" id="wm-size" min="10" max="120" value="36"><span class="range-val" id="wm-size-val">36px</span></div>
+      </div>
+      <div class="tool-field grow">
+        <label for="wm-opacity">不透明度</label>
+        <div class="range-row"><input type="range" id="wm-opacity" min="0" max="100" value="25"><span class="range-val" id="wm-opacity-val">25%</span></div>
+      </div>
+      <div class="tool-field">
+        <label for="wm-color">色</label>
+        <input type="color" id="wm-color" value="#ffffff">
+      </div>
+    </div>
+
+    <canvas id="wm-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="wm-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/image-watermark.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ぼかし・黒塗り - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🙈">ぼかし・黒塗り</h2>
+    <p>ドラッグした範囲を隠します。共有前の顔・名前・番号に。</p>
+
+    <div class="tool-field">
+      <label for="rd-file">画像</label>
+      <input type="file" id="rd-file" accept="image/*">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="rd-mode">モード</label>
+        <select id="rd-mode">
+          <option value="blur">ぼかし</option>
+          <option value="pixelate">モザイク</option>
+          <option value="black">黒塗り</option>
+        </select>
+      </div>
+      <div class="tool-field">
+        <label>&nbsp;</label>
+        <button type="button" id="rd-clear" class="btn-ghost">リセット</button>
+      </div>
+    </div>
+
+    <canvas id="rd-canvas" class="tool-canvas redact-canvas"></canvas>
+    <button type="button" id="rd-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/blur-redact.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ミーム作成 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="😂">ミーム作成</h2>
+    <p>画像の上下に定番のミーム文字を入れます。</p>
+
+    <div class="tool-field">
+      <label for="me-file">画像</label>
+      <input type="file" id="me-file" accept="image/*">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="me-top">上</label>
+        <input type="text" id="me-top">
+      </div>
+      <div class="tool-field grow">
+        <label for="me-bottom">下</label>
+        <input type="text" id="me-bottom">
+      </div>
+    </div>
+
+    <canvas id="me-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="me-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/meme-generator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
