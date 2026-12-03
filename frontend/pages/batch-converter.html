@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一括変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="📦">一括変換</h2>
+    <p>複数の画像を1つの形式にまとめて変換し、ZIPで保存します。</p>
+
+    <div class="tool-field">
+      <label for="bcv-file">画像</label>
+      <input type="file" id="bcv-file" accept="image/*" multiple>
+    </div>
+    <div class="tool-field">
+      <label for="bcv-fmt">フォーマット</label>
+      <select id="bcv-fmt">
+        <option value="png">PNG</option>
+        <option value="jpg">JPG</option>
+        <option value="webp">WebP</option>
+      </select>
+    </div>
+
+    <button type="button" id="bcv-run" disabled>実行</button>
+    <p class="tool-status" id="bcv-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/zip-store.js"></script>
+  <script src="../js/batch-converter.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

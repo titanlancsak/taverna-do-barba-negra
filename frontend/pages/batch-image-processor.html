@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一括画像処理 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="⚙️">一括画像処理</h2>
+    <p>リサイズ・変換・圧縮をまとめて行い、ZIPで保存します。</p>
+
+    <div class="tool-field">
+      <label for="bip-file">画像</label>
+      <input type="file" id="bip-file" accept="image/*" multiple>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="bip-maxw">最大幅</label>
+        <input type="number" id="bip-maxw" min="1" value="1200">
+      </div>
+      <div class="tool-field grow">
+        <label for="bip-fmt">フォーマット</label>
+        <select id="bip-fmt">
+          <option value="webp">WebP</option>
+          <option value="jpg">JPG</option>
+          <option value="png">PNG</option>
+        </select>
+      </div>
+      <div class="tool-field grow">
+        <label for="bip-quality">品質</label>
+        <div class="range-row"><input type="range" id="bip-quality" min="10" max="100" value="80"><span class="range-val" id="bip-quality-val">80%</span></div>
+      </div>
+    </div>
+
+    <button type="button" id="bip-run" disabled>実行</button>
+    <p class="tool-status" id="bip-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/zip-store.js"></script>
+  <script src="../js/batch-image-processor.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

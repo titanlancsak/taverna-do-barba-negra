@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一括トリミング - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="📦">一括トリミング</h2>
+    <p>複数の画像を1:1や16:9などにまとめて切り抜きます。</p>
+
+    <div class="tool-field">
+      <label for="bcr-file">画像</label>
+      <input type="file" id="bcr-file" accept="image/*" multiple>
+    </div>
+    <div class="tool-field">
+      <label for="bcr-ratio">比率</label>
+      <select id="bcr-ratio">
+        <option value="1:1">1:1</option>
+        <option value="4:5">4:5</option>
+        <option value="16:9">16:9</option>
+        <option value="4:3">4:3</option>
+        <option value="3:2">3:2</option>
+        <option value="9:16">9:16</option>
+      </select>
+    </div>
+
+    <button type="button" id="bcr-run" disabled>実行</button>
+    <p class="tool-status" id="bcr-status"></p>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/zip-store.js"></script>
+  <script src="../js/batch-crop-to-ratio.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
