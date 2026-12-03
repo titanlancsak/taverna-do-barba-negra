@@ -3168,3 +3168,7 @@ button.is-busy::after {
 /* Redação de PDF: páginas empilhadas (Lote 48) */
 .redact-pages { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
 .redact-pages canvas { cursor: crosshair; touch-action: none; width: 100%; }
+
+/* Nota de privacidade nas ferramentas sensíveis (Lote 49) */
+.privacy-note { font-size: 0.82rem; color: var(--text-dim); background: rgba(52,211,153,0.08); border: 1px solid rgba(52,211,153,0.25); border-radius: 8px; padding: 8px 12px; margin: 0 0 16px; }
+.privacy-note::before { content: "🔒 "; }
