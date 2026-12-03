@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>画像回転 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔄">画像回転</h2>
+    <p>画像を回転・反転します。</p>
+
+    <div class="tool-field">
+      <label for="ro-file">画像</label>
+      <input type="file" id="ro-file" accept="image/*">
+    </div>
+    <div class="tool-row">
+      <button type="button" id="ro-left" class="btn-ghost">左回転</button>
+      <button type="button" id="ro-right" class="btn-ghost">右回転</button>
+      <button type="button" id="ro-fliph" class="btn-ghost">左右反転</button>
+      <button type="button" id="ro-flipv" class="btn-ghost">上下反転</button>
+    </div>
+
+    <canvas id="ro-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="ro-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/image-rotator.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

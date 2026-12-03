@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>枠を追加 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🖼️">枠を追加</h2>
+    <p>枠・余白・背景を付けます。</p>
+
+    <div class="tool-field">
+      <label for="ab-file">画像</label>
+      <input type="file" id="ab-file" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="ab-pad">余白</label>
+      <div class="range-row"><input type="range" id="ab-pad" min="0" max="200" value="40"><span class="range-val" id="ab-pad-val">40px</span></div>
+    </div>
+    <div class="tool-field">
+      <label for="ab-bg">背景色</label>
+      <input type="color" id="ab-bg" value="#ffffff">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="ab-bw">枠線</label>
+        <div class="range-row"><input type="range" id="ab-bw" min="0" max="40" value="0"><span class="range-val" id="ab-bw-val">0px</span></div>
+      </div>
+      <div class="tool-field grow">
+        <label for="ab-bc">色</label>
+        <input type="color" id="ab-bc" value="#333333">
+      </div>
+    </div>
+
+    <canvas id="ab-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="ab-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/add-border.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
