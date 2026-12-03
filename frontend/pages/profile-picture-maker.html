@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プロフィール画像メーカー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🙂">プロフィール画像メーカー</h2>
+    <p>どんな写真からも四角や丸のアバターを作ります。</p>
+
+    <div class="tool-field">
+      <label for="pp-file">画像</label>
+      <input type="file" id="pp-file" accept="image/*">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="pp-shape">形</label>
+        <select id="pp-shape"><option value="square">正方形</option><option value="circle">円</option></select>
+      </div>
+      <div class="tool-field">
+        <label for="pp-bg">背景色</label>
+        <input type="color" id="pp-bg" value="#6c8cff">
+      </div>
+      <div class="tool-field grow">
+        <label for="pp-zoom">ズーム</label>
+        <div class="range-row"><input type="range" id="pp-zoom" min="100" max="300" value="100"><span class="range-val" id="pp-zoom-val">100%</span></div>
+      </div>
+    </div>
+
+    <canvas id="pp-canvas" class="tool-canvas alpha"></canvas>
+    <button type="button" id="pp-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/profile-picture-maker.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

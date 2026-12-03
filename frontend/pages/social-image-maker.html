@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ソーシャル画像メーカー - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🎨">ソーシャル画像メーカー</h2>
+    <p>背景・写真・見出しで各プラットフォーム用の投稿画像を作ります。</p>
+
+    <div class="tool-field">
+      <label for="sm-size">サイズ</label>
+      <select id="sm-size">
+        <option value="1080x1080">1080×1080</option>
+        <option value="1200x630">1200×630</option>
+        <option value="1920x1080">1920×1080</option>
+        <option value="1080x1920">1080×1920</option>
+      </select>
+    </div>
+    <div class="tool-row">
+      <div class="tool-field"><label for="sm-c1">色1</label><input type="color" id="sm-c1" value="#6c8cff"></div>
+      <div class="tool-field"><label for="sm-c2">色2</label><input type="color" id="sm-c2" value="#2b2b55"></div>
+      <div class="tool-field"><label for="sm-fg">文字色</label><input type="color" id="sm-fg" value="#ffffff"></div>
+    </div>
+    <div class="tool-field">
+      <label for="sm-photo">画像</label>
+      <input type="file" id="sm-photo" accept="image/*">
+    </div>
+    <div class="tool-field">
+      <label for="sm-headline">見出し</label>
+      <textarea id="sm-headline" rows="2">Blackbeard Tavern</textarea>
+    </div>
+
+    <canvas id="sm-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="sm-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/social-image-maker.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>

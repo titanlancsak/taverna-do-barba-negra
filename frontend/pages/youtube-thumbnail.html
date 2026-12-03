@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTubeサムネ（1280×720） - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page" data-sr data-w="1280" data-h="720">
+    <h2 data-icon="▶️">YouTubeサムネ（1280×720）</h2>
+    <p>目立つYouTubeサムネイルに合わせます。</p>
+
+    <div class="tool-field">
+      <label for="sr-file">画像</label>
+      <input type="file" id="sr-file" accept="image/*">
+    </div>
+    <div class="tool-row">
+      <div class="tool-field grow">
+        <label for="sr-fit">フィット</label>
+        <select id="sr-fit"><option value="cover">カバー</option><option value="contain">含める</option></select>
+      </div>
+      <div class="tool-field">
+        <label for="sr-bg">背景色</label>
+        <input type="color" id="sr-bg" value="#0d0d12">
+      </div>
+    </div>
+
+    <canvas id="sr-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="sr-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/social-resize.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
