@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JPG→PNG変換 - Blackbeard Tavern</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+  <header><h1></h1></header>
+  <main class="tool-page">
+    <h2 data-icon="🔄">JPG→PNG変換</h2>
+    <p>JPG画像をPNGに変換します。</p>
+
+    <div class="tool-field">
+      <label for="j2p-file">画像</label>
+      <input type="file" id="j2p-file" accept="image/jpeg,.jpg,.jpeg">
+    </div>
+
+    <canvas id="j2p-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="j2p-download" disabled>ダウンロード</button>
+  </main>
+  <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
+  <script src="../js/jpg-to-png.js"></script>
+  <script src="../js/session.js"></script>
+</body>
+</html>
