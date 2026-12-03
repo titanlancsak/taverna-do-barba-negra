@@ -9,20 +9,20 @@
 </head>
 <body>
   <header><h1></h1></header>
-  <main class="tool-page">
+  <main class="tool-page" data-fc data-mime="image/png" data-ext="png">
     <h2 data-icon="🔄">JPG→PNG変換</h2>
     <p>JPG画像をPNGに変換します。</p>
 
     <div class="tool-field">
-      <label for="j2p-file">画像</label>
-      <input type="file" id="j2p-file" accept="image/jpeg,.jpg,.jpeg">
+      <label for="fc-file">画像</label>
+      <input type="file" id="fc-file" accept="image/jpeg,.jpg,.jpeg">
     </div>
 
-    <canvas id="j2p-canvas" class="tool-canvas"></canvas>
-    <button type="button" id="j2p-download" disabled>ダウンロード</button>
+    <canvas id="fc-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="fc-download" disabled>ダウンロード</button>
   </main>
   <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
-  <script src="../js/jpg-to-png.js"></script>
+  <script src="../js/format-convert.js"></script>
   <script src="../js/session.js"></script>
 </body>
 </html>

@@ -9,20 +9,20 @@
 </head>
 <body>
   <header><h1></h1></header>
-  <main class="tool-page">
+  <main class="tool-page" data-fc data-mime="image/jpeg" data-ext="jpg" data-quality="0.92">
     <h2 data-icon="🔄">AVIF→JPG変換</h2>
     <p>AVIF画像をJPGに変換します。</p>
 
     <div class="tool-field">
-      <label for="a2j-file">画像</label>
-      <input type="file" id="a2j-file" accept="image/avif,.avif">
+      <label for="fc-file">画像</label>
+      <input type="file" id="fc-file" accept="image/avif,.avif">
     </div>
 
-    <canvas id="a2j-canvas" class="tool-canvas"></canvas>
-    <button type="button" id="a2j-download" disabled>ダウンロード</button>
+    <canvas id="fc-canvas" class="tool-canvas"></canvas>
+    <button type="button" id="fc-download" disabled>ダウンロード</button>
   </main>
   <footer><p>&copy; 2026 Blackbeard Tavern</p></footer>
-  <script src="../js/avif-to-jpg.js"></script>
+  <script src="../js/format-convert.js"></script>
   <script src="../js/session.js"></script>
 </body>
 </html>
