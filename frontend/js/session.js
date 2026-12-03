@@ -573,3 +573,28 @@ function groupToolsPanel() {
   };
   document.body.appendChild(dataScript);
 })();
+
+// Arrastar-e-soltar em qualquer input de arquivo das ferramentas, com realce.
+// Cada .tool-field é uma zona de drop independente (mapeia ao seu próprio input),
+// então páginas com dois inputs (ex.: comparar imagens) funcionam certo.
+(function () {
+  document.querySelectorAll('.tool-field').forEach((field) => {
+    const input = field.querySelector('input[type="file"]');
+    if (!input) return;
+    field.classList.add('drop-zone');
+    ['dragenter', 'dragover'].forEach((ev) => field.addEventListener(ev, (e) => {
+      e.preventDefault(); field.classList.add('drag-over');
+    }));
+    ['dragleave', 'dragend', 'drop'].forEach((ev) => field.addEventListener(ev, () => field.classList.remove('drag-over')));
+    field.addEventListener('drop', (e) => {
+      e.preventDefault();
+      const files = e.dataTransfer && e.dataTransfer.files;
+      if (!files || !files.length) return;
+      const dt = new DataTransfer();
+      const max = input.multiple ? files.length : 1;
+      for (let i = 0; i < max && files[i]; i++) dt.items.add(files[i]);
+      input.files = dt.files;
+      input.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+  });
+})();

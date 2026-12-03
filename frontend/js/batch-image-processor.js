@@ -30,7 +30,7 @@
       const scale = Math.min(1, mw / it.img.naturalWidth);
       const w = Math.round(it.img.naturalWidth * scale), h = Math.round(it.img.naturalHeight * scale);
       const c = document.createElement('canvas'); c.width = w; c.height = h;
-      const x = c.getContext('2d');
+      const x = c.getContext('2d'); x.imageSmoothingQuality = 'high';
       if (mime === 'image/jpeg') { x.fillStyle = '#fff'; x.fillRect(0, 0, w, h); }
       x.drawImage(it.img, 0, 0, w, h);
       const blob = await new Promise((r) => c.toBlob(r, mime, quality));

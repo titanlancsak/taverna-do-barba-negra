@@ -24,7 +24,8 @@
       const scale = Math.min(1, mw / it.img.naturalWidth);
       const w = Math.round(it.img.naturalWidth * scale), h = Math.round(it.img.naturalHeight * scale);
       const c = document.createElement('canvas'); c.width = w; c.height = h;
-      c.getContext('2d').drawImage(it.img, 0, 0, w, h);
+      const cx = c.getContext('2d'); cx.imageSmoothingQuality = 'high';
+      cx.drawImage(it.img, 0, 0, w, h);
       const blob = await new Promise((r) => c.toBlob(r, 'image/png'));
       out.push({ name: baseName(it.name) + '-' + w + 'x' + h + '.png', data: new Uint8Array(await blob.arrayBuffer()) });
     }

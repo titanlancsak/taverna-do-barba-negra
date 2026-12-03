@@ -37,7 +37,9 @@
       preview.src = u; preview.hidden = false;
       const a = document.createElement('a'); a.href = u; a.download = 'animation.gif'; a.click();
       status.textContent = imgs.length + ' / ' + imgs.length;
+      run.classList.remove('is-busy');
     });
+    run.classList.add('is-busy');
     gif.render();
   });
 })();

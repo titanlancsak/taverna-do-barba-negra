@@ -9,7 +9,7 @@
   const SIZES = [16, 32, 48, 180, 192, 512];
   let img = null;
 
-  function scaled(s) { const c = document.createElement('canvas'); c.width = s; c.height = s; c.getContext('2d').drawImage(img, 0, 0, s, s); return c; }
+  function scaled(s) { const c = document.createElement('canvas'); c.width = s; c.height = s; const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(img, 0, 0, s, s); return c; }
   function buildIco(pngBytes, size) {
     const h = new Uint8Array(22), dv = new DataView(h.buffer);
     dv.setUint16(2, 1, true); dv.setUint16(4, 1, true);

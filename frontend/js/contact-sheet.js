@@ -19,6 +19,7 @@
     const W = canvas.width = cols * cell + (cols + 1) * gap;
     const H = canvas.height = rows * (cell + cap) + (rows + 1) * gap;
     ctx.fillStyle = bg.value; ctx.fillRect(0, 0, W, H);
+    ctx.imageSmoothingQuality = 'high';
     items.forEach((it, i) => {
       const r = Math.floor(i / cols), c = i % cols;
       const x = gap + c * (cell + gap), y = gap + r * (cell + cap + gap);

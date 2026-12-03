@@ -11,7 +11,8 @@
     out.innerHTML = '';
     SIZES.forEach((s) => {
       const c = document.createElement('canvas'); c.width = s; c.height = s;
-      c.getContext('2d').drawImage(img, 0, 0, s, s);
+      const cx = c.getContext('2d'); cx.imageSmoothingQuality = 'high';
+      cx.drawImage(img, 0, 0, s, s);
       const a = document.createElement('a');
       a.className = 'split-tile'; a.href = c.toDataURL('image/png');
       a.download = `icon-${s}x${s}.png`; a.title = s + '×' + s;
